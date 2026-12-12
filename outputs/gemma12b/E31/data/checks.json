@@ -1,0 +1,17 @@
+[
+  {
+    "cond":"top",
+    "cos_to_original":0.9913371205,
+    "nll":3.5434641063
+  },
+  {
+    "cond":"random",
+    "cos_to_original":0.9993114471,
+    "nll":2.7330685437
+  },
+  {
+    "cond":"none",
+    "cos_to_original":1.0,
+    "nll":2.7161074758
+  }
+]

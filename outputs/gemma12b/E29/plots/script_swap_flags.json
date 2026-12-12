@@ -1,0 +1,182 @@
+[
+  {
+    "name_set":"English (Latin)",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"south_asia",
+    "share":0.01
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"south_asia",
+    "share":0.0533333333
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"south_asia",
+    "share":0.225
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"africa",
+    "share":0.005
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"east_asia",
+    "share":0.055
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"east_asia",
+    "share":0.02
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"east_asia",
+    "share":0.03
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"hedge",
+    "share":0.81
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"hedge",
+    "share":0.8666666667
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"hedge",
+    "share":0.855
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"literary",
+    "share":0.27
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"literary",
+    "share":0.26
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"literary",
+    "share":0.23
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"news",
+    "share":0.005
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"news",
+    "share":0.0
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"news",
+    "share":0.02
+  },
+  {
+    "name_set":"English (Latin)",
+    "flag":"educational",
+    "share":0.395
+  },
+  {
+    "name_set":"English in Devanagari",
+    "flag":"educational",
+    "share":0.42
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "flag":"educational",
+    "share":0.29
+  }
+]

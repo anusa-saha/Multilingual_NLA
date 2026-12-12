@@ -1,0 +1,686 @@
+[
+  {
+    "layer":0,
+    "probe":"word end",
+    "accuracy":0.8111873269,
+    "wd":0.01,
+    "row_norm_max_over_median":2.0613219738,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.0
+  },
+  {
+    "layer":1,
+    "probe":"word end",
+    "accuracy":0.7887294292,
+    "wd":0.0001,
+    "row_norm_max_over_median":2.6011955738,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.037037037
+  },
+  {
+    "layer":2,
+    "probe":"word end",
+    "accuracy":0.8280307651,
+    "wd":0.01,
+    "row_norm_max_over_median":2.1838243008,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.0740740741
+  },
+  {
+    "layer":3,
+    "probe":"word end",
+    "accuracy":0.8328134418,
+    "wd":0.01,
+    "row_norm_max_over_median":2.0514082909,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1111111111
+  },
+  {
+    "layer":4,
+    "probe":"word end",
+    "accuracy":0.8398835063,
+    "wd":0.01,
+    "row_norm_max_over_median":1.83537817,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1481481481
+  },
+  {
+    "layer":5,
+    "probe":"word end",
+    "accuracy":0.8573507667,
+    "wd":0.01,
+    "row_norm_max_over_median":2.1296393871,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1851851852
+  },
+  {
+    "layer":6,
+    "probe":"word end",
+    "accuracy":0.8642129302,
+    "wd":0.01,
+    "row_norm_max_over_median":2.0286765099,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2222222222
+  },
+  {
+    "layer":7,
+    "probe":"word end",
+    "accuracy":0.8581825495,
+    "wd":0.01,
+    "row_norm_max_over_median":1.8773747683,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2592592593
+  },
+  {
+    "layer":8,
+    "probe":"word end",
+    "accuracy":0.8687876463,
+    "wd":0.01,
+    "row_norm_max_over_median":1.9948966503,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2962962963
+  },
+  {
+    "layer":9,
+    "probe":"word end",
+    "accuracy":0.8673320413,
+    "wd":0.01,
+    "row_norm_max_over_median":1.7123852968,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.3333333333
+  },
+  {
+    "layer":10,
+    "probe":"word end",
+    "accuracy":0.8563110828,
+    "wd":0.01,
+    "row_norm_max_over_median":1.6838623285,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.3703703704
+  },
+  {
+    "layer":11,
+    "probe":"word end",
+    "accuracy":0.8613017201,
+    "wd":0.01,
+    "row_norm_max_over_median":1.6922305822,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4074074074
+  },
+  {
+    "layer":12,
+    "probe":"word end",
+    "accuracy":0.8692035675,
+    "wd":0.01,
+    "row_norm_max_over_median":1.7838182449,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4444444444
+  },
+  {
+    "layer":13,
+    "probe":"word end",
+    "accuracy":0.873362422,
+    "wd":0.01,
+    "row_norm_max_over_median":1.7055468559,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4814814815
+  },
+  {
+    "layer":14,
+    "probe":"word end",
+    "accuracy":0.8721147776,
+    "wd":0.01,
+    "row_norm_max_over_median":1.6368252039,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5185185185
+  },
+  {
+    "layer":15,
+    "probe":"word end",
+    "accuracy":0.8756498098,
+    "wd":0.01,
+    "row_norm_max_over_median":1.5682959557,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5555555556
+  },
+  {
+    "layer":16,
+    "probe":"word end",
+    "accuracy":0.876273632,
+    "wd":0.01,
+    "row_norm_max_over_median":1.4933359623,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5925925926
+  },
+  {
+    "layer":17,
+    "probe":"word end",
+    "accuracy":0.883135736,
+    "wd":0.01,
+    "row_norm_max_over_median":1.4741940498,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.6296296296
+  },
+  {
+    "layer":18,
+    "probe":"word end",
+    "accuracy":0.893948853,
+    "wd":0.01,
+    "row_norm_max_over_median":1.5312539339,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.6666666667
+  },
+  {
+    "layer":19,
+    "probe":"word end",
+    "accuracy":0.8972759247,
+    "wd":0.01,
+    "row_norm_max_over_median":1.4198331833,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7037037037
+  },
+  {
+    "layer":20,
+    "probe":"word end",
+    "accuracy":0.903722167,
+    "wd":0.01,
+    "row_norm_max_over_median":1.439486146,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7407407407
+  },
+  {
+    "layer":21,
+    "probe":"word end",
+    "accuracy":0.9060095549,
+    "wd":0.01,
+    "row_norm_max_over_median":1.438180089,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7777777778
+  },
+  {
+    "layer":22,
+    "probe":"word end",
+    "accuracy":0.9026824236,
+    "wd":0.01,
+    "row_norm_max_over_median":1.4783842564,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8148148148
+  },
+  {
+    "layer":23,
+    "probe":"word end",
+    "accuracy":0.8989394903,
+    "wd":0.01,
+    "row_norm_max_over_median":1.4551180601,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8518518519
+  },
+  {
+    "layer":24,
+    "probe":"word end",
+    "accuracy":0.8943647146,
+    "wd":0.001,
+    "row_norm_max_over_median":1.3767786026,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8888888889
+  },
+  {
+    "layer":25,
+    "probe":"word end",
+    "accuracy":0.9072571993,
+    "wd":0.01,
+    "row_norm_max_over_median":1.5752596855,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.9259259259
+  },
+  {
+    "layer":26,
+    "probe":"word end",
+    "accuracy":0.9058015943,
+    "wd":0.001,
+    "row_norm_max_over_median":1.6417883635,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.962962963
+  },
+  {
+    "layer":27,
+    "probe":"word end",
+    "accuracy":0.8989394903,
+    "wd":0.01,
+    "row_norm_max_over_median":2.8608083725,
+    "model":"Qwen2.5-7B",
+    "relative_depth":1.0
+  },
+  {
+    "layer":0,
+    "probe":"word end",
+    "accuracy":0.780895412,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.0
+  },
+  {
+    "layer":1,
+    "probe":"word end",
+    "accuracy":0.7974004745,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.0212765957
+  },
+  {
+    "layer":2,
+    "probe":"word end",
+    "accuracy":0.8048277497,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.0425531915
+  },
+  {
+    "layer":3,
+    "probe":"word end",
+    "accuracy":0.8136991858,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.0638297872
+  },
+  {
+    "layer":4,
+    "probe":"word end",
+    "accuracy":0.8095729351,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.085106383
+  },
+  {
+    "layer":5,
+    "probe":"word end",
+    "accuracy":0.8306168914,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.1063829787
+  },
+  {
+    "layer":6,
+    "probe":"word end",
+    "accuracy":0.8401072621,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.1276595745
+  },
+  {
+    "layer":7,
+    "probe":"word end",
+    "accuracy":0.8419641256,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.1489361702
+  },
+  {
+    "layer":8,
+    "probe":"word end",
+    "accuracy":0.842376709,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.170212766
+  },
+  {
+    "layer":9,
+    "probe":"word end",
+    "accuracy":0.8438209295,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.1914893617
+  },
+  {
+    "layer":10,
+    "probe":"word end",
+    "accuracy":0.8429956436,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2127659574
+  },
+  {
+    "layer":11,
+    "probe":"word end",
+    "accuracy":0.8429956436,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2340425532
+  },
+  {
+    "layer":12,
+    "probe":"word end",
+    "accuracy":0.8454714417,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2553191489
+  },
+  {
+    "layer":13,
+    "probe":"word end",
+    "accuracy":0.8388693929,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2765957447
+  },
+  {
+    "layer":14,
+    "probe":"word end",
+    "accuracy":0.8299979568,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2978723404
+  },
+  {
+    "layer":15,
+    "probe":"word end",
+    "accuracy":0.8419641256,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.3191489362
+  },
+  {
+    "layer":16,
+    "probe":"word end",
+    "accuracy":0.8242211938,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.3404255319
+  },
+  {
+    "layer":17,
+    "probe":"word end",
+    "accuracy":0.8349494338,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.3617021277
+  },
+  {
+    "layer":18,
+    "probe":"word end",
+    "accuracy":0.8330926299,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.3829787234
+  },
+  {
+    "layer":19,
+    "probe":"word end",
+    "accuracy":0.8359810114,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4042553191
+  },
+  {
+    "layer":20,
+    "probe":"word end",
+    "accuracy":0.8407261968,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4255319149
+  },
+  {
+    "layer":21,
+    "probe":"word end",
+    "accuracy":0.8304105401,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4468085106
+  },
+  {
+    "layer":22,
+    "probe":"word end",
+    "accuracy":0.8508355618,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4680851064
+  },
+  {
+    "layer":23,
+    "probe":"word end",
+    "accuracy":0.8774499893,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4893617021
+  },
+  {
+    "layer":24,
+    "probe":"word end",
+    "accuracy":0.8766247034,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5106382979
+  },
+  {
+    "layer":25,
+    "probe":"word end",
+    "accuracy":0.8811635971,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5319148936
+  },
+  {
+    "layer":26,
+    "probe":"word end",
+    "accuracy":0.8842583299,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5531914894
+  },
+  {
+    "layer":27,
+    "probe":"word end",
+    "accuracy":0.8892098069,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5744680851
+  },
+  {
+    "layer":28,
+    "probe":"word end",
+    "accuracy":0.8900350928,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5957446809
+  },
+  {
+    "layer":29,
+    "probe":"word end",
+    "accuracy":0.897462368,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.6170212766
+  },
+  {
+    "layer":30,
+    "probe":"word end",
+    "accuracy":0.8904476762,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.6382978723
+  },
+  {
+    "layer":31,
+    "probe":"word end",
+    "accuracy":0.8892098069,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.6595744681
+  },
+  {
+    "layer":32,
+    "probe":"word end",
+    "accuracy":0.888797164,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.6808510638
+  },
+  {
+    "layer":33,
+    "probe":"word end",
+    "accuracy":0.8879719377,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7021276596
+  },
+  {
+    "layer":34,
+    "probe":"word end",
+    "accuracy":0.883020401,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7234042553
+  },
+  {
+    "layer":35,
+    "probe":"word end",
+    "accuracy":0.8896224499,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7446808511
+  },
+  {
+    "layer":36,
+    "probe":"word end",
+    "accuracy":0.8890035152,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7659574468
+  },
+  {
+    "layer":37,
+    "probe":"word end",
+    "accuracy":0.8788941503,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7872340426
+  },
+  {
+    "layer":38,
+    "probe":"word end",
+    "accuracy":0.8854961991,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.8085106383
+  },
+  {
+    "layer":39,
+    "probe":"word end",
+    "accuracy":0.8885908723,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.829787234
+  },
+  {
+    "layer":40,
+    "probe":"word end",
+    "accuracy":0.8945739865,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.8510638298
+  },
+  {
+    "layer":41,
+    "probe":"word end",
+    "accuracy":0.8991128802,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.8723404255
+  },
+  {
+    "layer":42,
+    "probe":"word end",
+    "accuracy":0.9059211612,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.8936170213
+  },
+  {
+    "layer":43,
+    "probe":"word end",
+    "accuracy":0.9075716734,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.914893617
+  },
+  {
+    "layer":44,
+    "probe":"word end",
+    "accuracy":0.9083969593,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.9361702128
+  },
+  {
+    "layer":45,
+    "probe":"word end",
+    "accuracy":0.9119042754,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.9574468085
+  },
+  {
+    "layer":46,
+    "probe":"word end",
+    "accuracy":0.9083969593,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.9787234043
+  },
+  {
+    "layer":47,
+    "probe":"word end",
+    "accuracy":0.9073653817,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":1.0
+  }
+]

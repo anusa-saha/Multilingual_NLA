@@ -1,0 +1,102 @@
+==== E37.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/av_mech.py", line 128, in analyze
+    share = pd.DataFrame({"script": vs[top]}).value_counts(normalize=True).rename("top_changed").reset_index()
+                                    ~~^^^^^
+IndexError: index 151815 is out of bounds for axis 0 with size 151665
+
+==== E24.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in analyze
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/series.py", line 5190, in map
+    new_values = self._map_values(func, na_action=na_action)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/base.py", line 1076, in _map_values
+    return arr.map(mapper, na_action=na_action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/arrays/base.py", line 3006, in map
+    result = map_array(self, mapper, na_action=na_action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/algorithms.py", line 2007, in map_array
+    return lib.map_infer(values, mapper)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3390, in pandas._libs.lib.map_infer
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in <lambda>
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+                                                           ^^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 55, in norm
+    return re.sub(r"[\W_]+", "", clean(t))
+                                 ^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 51, in clean
+    return unicodedata.normalize("NFC", t or "").lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: normalize() argument 2 must be str, not float
+
+==== E24.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in analyze
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/series.py", line 5190, in map
+    new_values = self._map_values(func, na_action=na_action)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/base.py", line 1076, in _map_values
+    return arr.map(mapper, na_action=na_action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/arrays/base.py", line 3006, in map
+    result = map_array(self, mapper, na_action=na_action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/algorithms.py", line 2007, in map_array
+    return lib.map_infer(values, mapper)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3390, in pandas._libs.lib.map_infer
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in <lambda>
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+                                                           ^^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 55, in norm
+    return re.sub(r"[\W_]+", "", clean(t))
+                                 ^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 51, in clean
+    return unicodedata.normalize("NFC", t or "").lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: normalize() argument 2 must be str, not float
+
+==== E24.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in analyze
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/series.py", line 5190, in map
+    new_values = self._map_values(func, na_action=na_action)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/base.py", line 1076, in _map_values
+    return arr.map(mapper, na_action=na_action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/arrays/base.py", line 3006, in map
+    result = map_array(self, mapper, na_action=na_action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/algorithms.py", line 2007, in map_array
+    return lib.map_infer(values, mapper)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3390, in pandas._libs.lib.map_infer
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in <lambda>
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+                                                           ^^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 55, in norm
+    return re.sub(r"[\W_]+", "", clean(t))
+                                 ^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 51, in clean
+    return unicodedata.normalize("NFC", t or "").lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: normalize() argument 2 must be str, not float
+

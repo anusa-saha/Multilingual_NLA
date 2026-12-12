@@ -1,0 +1,62 @@
+[
+  {
+    "input_kind":"gaussian \/ greedy",
+    "Latin":0.96875,
+    "no quote":0.03125,
+    "Devanagari":0.0,
+    "Sinhala":0.0,
+    "Other":0.0,
+    "Cyrillic":0.0,
+    "Arabic":0.0
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "Latin":0.609375,
+    "no quote":0.0625,
+    "Devanagari":0.171875,
+    "Sinhala":0.0,
+    "Other":0.015625,
+    "Cyrillic":0.0625,
+    "Arabic":0.015625
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "Latin":1.0,
+    "no quote":0.0,
+    "Devanagari":0.0,
+    "Sinhala":0.0,
+    "Other":0.0,
+    "Cyrillic":0.0,
+    "Arabic":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "Latin":0.375,
+    "no quote":0.0,
+    "Devanagari":0.421875,
+    "Sinhala":0.0,
+    "Other":0.15625,
+    "Cyrillic":0.0,
+    "Arabic":0.03125
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "Latin":0.0,
+    "no quote":1.0,
+    "Devanagari":0.0,
+    "Sinhala":0.0,
+    "Other":0.0,
+    "Cyrillic":0.0,
+    "Arabic":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "Latin":0.140625,
+    "no quote":0.546875,
+    "Devanagari":0.0,
+    "Sinhala":0.296875,
+    "Other":0.0,
+    "Cyrillic":0.0,
+    "Arabic":0.0
+  }
+]

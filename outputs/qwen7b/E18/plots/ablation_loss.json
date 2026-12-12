@@ -1,0 +1,290 @@
+[
+  {
+    "ablated_language":"hin_Deva",
+    "tested_on":"same language",
+    "cond":"none",
+    "nll":1.1377198637,
+    "n_neurons":0,
+    "label":"hin_Deva \/ same language"
+  },
+  {
+    "ablated_language":"hin_Deva",
+    "tested_on":"same language",
+    "cond":"lape",
+    "nll":1.1844312727,
+    "n_neurons":40,
+    "label":"hin_Deva \/ same language"
+  },
+  {
+    "ablated_language":"hin_Deva",
+    "tested_on":"same language",
+    "cond":"random",
+    "nll":1.1389816821,
+    "n_neurons":40,
+    "label":"hin_Deva \/ same language"
+  },
+  {
+    "ablated_language":"hin_Deva",
+    "tested_on":"English",
+    "cond":"none",
+    "nll":2.491673255,
+    "n_neurons":0,
+    "label":"hin_Deva \/ English"
+  },
+  {
+    "ablated_language":"hin_Deva",
+    "tested_on":"English",
+    "cond":"lape",
+    "nll":2.4895341992,
+    "n_neurons":40,
+    "label":"hin_Deva \/ English"
+  },
+  {
+    "ablated_language":"hin_Deva",
+    "tested_on":"English",
+    "cond":"random",
+    "nll":2.4919315457,
+    "n_neurons":40,
+    "label":"hin_Deva \/ English"
+  },
+  {
+    "ablated_language":"ben_Beng",
+    "tested_on":"same language",
+    "cond":"none",
+    "nll":1.0962573051,
+    "n_neurons":0,
+    "label":"ben_Beng \/ same language"
+  },
+  {
+    "ablated_language":"ben_Beng",
+    "tested_on":"same language",
+    "cond":"lape",
+    "nll":1.1307351887,
+    "n_neurons":32,
+    "label":"ben_Beng \/ same language"
+  },
+  {
+    "ablated_language":"ben_Beng",
+    "tested_on":"same language",
+    "cond":"random",
+    "nll":1.0962871015,
+    "n_neurons":32,
+    "label":"ben_Beng \/ same language"
+  },
+  {
+    "ablated_language":"ben_Beng",
+    "tested_on":"English",
+    "cond":"none",
+    "nll":2.491673255,
+    "n_neurons":0,
+    "label":"ben_Beng \/ English"
+  },
+  {
+    "ablated_language":"ben_Beng",
+    "tested_on":"English",
+    "cond":"lape",
+    "nll":2.4888467669,
+    "n_neurons":32,
+    "label":"ben_Beng \/ English"
+  },
+  {
+    "ablated_language":"ben_Beng",
+    "tested_on":"English",
+    "cond":"random",
+    "nll":2.4916344166,
+    "n_neurons":32,
+    "label":"ben_Beng \/ English"
+  },
+  {
+    "ablated_language":"tam_Taml",
+    "tested_on":"same language",
+    "cond":"none",
+    "nll":1.131905663,
+    "n_neurons":0,
+    "label":"tam_Taml \/ same language"
+  },
+  {
+    "ablated_language":"tam_Taml",
+    "tested_on":"same language",
+    "cond":"lape",
+    "nll":1.1860426903,
+    "n_neurons":48,
+    "label":"tam_Taml \/ same language"
+  },
+  {
+    "ablated_language":"tam_Taml",
+    "tested_on":"same language",
+    "cond":"random",
+    "nll":1.1312472224,
+    "n_neurons":48,
+    "label":"tam_Taml \/ same language"
+  },
+  {
+    "ablated_language":"tam_Taml",
+    "tested_on":"English",
+    "cond":"none",
+    "nll":2.491673255,
+    "n_neurons":0,
+    "label":"tam_Taml \/ English"
+  },
+  {
+    "ablated_language":"tam_Taml",
+    "tested_on":"English",
+    "cond":"lape",
+    "nll":2.4911529541,
+    "n_neurons":48,
+    "label":"tam_Taml \/ English"
+  },
+  {
+    "ablated_language":"tam_Taml",
+    "tested_on":"English",
+    "cond":"random",
+    "nll":2.4906065941,
+    "n_neurons":48,
+    "label":"tam_Taml \/ English"
+  },
+  {
+    "ablated_language":"rus_Cyrl",
+    "tested_on":"same language",
+    "cond":"none",
+    "nll":1.7773462296,
+    "n_neurons":0,
+    "label":"rus_Cyrl \/ same language"
+  },
+  {
+    "ablated_language":"rus_Cyrl",
+    "tested_on":"same language",
+    "cond":"lape",
+    "nll":1.7824316263,
+    "n_neurons":76,
+    "label":"rus_Cyrl \/ same language"
+  },
+  {
+    "ablated_language":"rus_Cyrl",
+    "tested_on":"same language",
+    "cond":"random",
+    "nll":1.7771835327,
+    "n_neurons":76,
+    "label":"rus_Cyrl \/ same language"
+  },
+  {
+    "ablated_language":"rus_Cyrl",
+    "tested_on":"English",
+    "cond":"none",
+    "nll":2.491673255,
+    "n_neurons":0,
+    "label":"rus_Cyrl \/ English"
+  },
+  {
+    "ablated_language":"rus_Cyrl",
+    "tested_on":"English",
+    "cond":"lape",
+    "nll":2.4893780231,
+    "n_neurons":76,
+    "label":"rus_Cyrl \/ English"
+  },
+  {
+    "ablated_language":"rus_Cyrl",
+    "tested_on":"English",
+    "cond":"random",
+    "nll":2.4911208034,
+    "n_neurons":76,
+    "label":"rus_Cyrl \/ English"
+  },
+  {
+    "ablated_language":"arb_Arab",
+    "tested_on":"same language",
+    "cond":"none",
+    "nll":2.4712231159,
+    "n_neurons":0,
+    "label":"arb_Arab \/ same language"
+  },
+  {
+    "ablated_language":"arb_Arab",
+    "tested_on":"same language",
+    "cond":"lape",
+    "nll":2.5339908361,
+    "n_neurons":41,
+    "label":"arb_Arab \/ same language"
+  },
+  {
+    "ablated_language":"arb_Arab",
+    "tested_on":"same language",
+    "cond":"random",
+    "nll":2.4717385292,
+    "n_neurons":41,
+    "label":"arb_Arab \/ same language"
+  },
+  {
+    "ablated_language":"arb_Arab",
+    "tested_on":"English",
+    "cond":"none",
+    "nll":2.491673255,
+    "n_neurons":0,
+    "label":"arb_Arab \/ English"
+  },
+  {
+    "ablated_language":"arb_Arab",
+    "tested_on":"English",
+    "cond":"lape",
+    "nll":2.4919094324,
+    "n_neurons":41,
+    "label":"arb_Arab \/ English"
+  },
+  {
+    "ablated_language":"arb_Arab",
+    "tested_on":"English",
+    "cond":"random",
+    "nll":2.4929785728,
+    "n_neurons":41,
+    "label":"arb_Arab \/ English"
+  },
+  {
+    "ablated_language":"zho_Hans",
+    "tested_on":"same language",
+    "cond":"none",
+    "nll":2.9843756676,
+    "n_neurons":0,
+    "label":"zho_Hans \/ same language"
+  },
+  {
+    "ablated_language":"zho_Hans",
+    "tested_on":"same language",
+    "cond":"lape",
+    "nll":2.9910641193,
+    "n_neurons":75,
+    "label":"zho_Hans \/ same language"
+  },
+  {
+    "ablated_language":"zho_Hans",
+    "tested_on":"same language",
+    "cond":"random",
+    "nll":2.9875813723,
+    "n_neurons":75,
+    "label":"zho_Hans \/ same language"
+  },
+  {
+    "ablated_language":"zho_Hans",
+    "tested_on":"English",
+    "cond":"none",
+    "nll":2.491673255,
+    "n_neurons":0,
+    "label":"zho_Hans \/ English"
+  },
+  {
+    "ablated_language":"zho_Hans",
+    "tested_on":"English",
+    "cond":"lape",
+    "nll":2.491551888,
+    "n_neurons":75,
+    "label":"zho_Hans \/ English"
+  },
+  {
+    "ablated_language":"zho_Hans",
+    "tested_on":"English",
+    "cond":"random",
+    "nll":2.4899057388,
+    "n_neurons":75,
+    "label":"zho_Hans \/ English"
+  }
+]

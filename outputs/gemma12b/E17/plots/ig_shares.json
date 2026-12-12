@@ -1,0 +1,32 @@
+[
+  {
+    "target":"language",
+    "part":"language_subspace_share",
+    "share":0.162523607
+  },
+  {
+    "target":"quote",
+    "part":"language_subspace_share",
+    "share":0.3049331283
+  },
+  {
+    "target":"language",
+    "part":"random_subspace_share",
+    "share":-0.024779121
+  },
+  {
+    "target":"quote",
+    "part":"random_subspace_share",
+    "share":0.0066559913
+  },
+  {
+    "target":"language",
+    "part":"language_mean_direction_share",
+    "share":0.4950267455
+  },
+  {
+    "target":"quote",
+    "part":"language_mean_direction_share",
+    "share":0.4163577975
+  }
+]

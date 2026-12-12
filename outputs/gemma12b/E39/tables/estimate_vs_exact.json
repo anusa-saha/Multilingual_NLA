@@ -1,0 +1,18 @@
+[
+  {
+    "part":"context",
+    "correlation":0.2618192451
+  },
+  {
+    "part":"final",
+    "correlation":0.1091969262
+  },
+  {
+    "part":"frame",
+    "correlation":0.2182587102
+  },
+  {
+    "part":"quote",
+    "correlation":0.1544299765
+  }
+]

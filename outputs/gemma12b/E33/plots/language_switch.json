@@ -1,0 +1,42 @@
+[
+  {
+    "method":"DAS",
+    "names":"names_source",
+    "share":0.00390625
+  },
+  {
+    "method":"LDA",
+    "names":"names_source",
+    "share":0.02734375
+  },
+  {
+    "method":"random",
+    "names":"names_source",
+    "share":0.0078125
+  },
+  {
+    "method":"full swap",
+    "names":"names_source",
+    "share":0.34765625
+  },
+  {
+    "method":"DAS",
+    "names":"names_base",
+    "share":0.1015625
+  },
+  {
+    "method":"LDA",
+    "names":"names_base",
+    "share":0.10546875
+  },
+  {
+    "method":"random",
+    "names":"names_base",
+    "share":0.2734375
+  },
+  {
+    "method":"full swap",
+    "names":"names_base",
+    "share":0.015625
+  }
+]

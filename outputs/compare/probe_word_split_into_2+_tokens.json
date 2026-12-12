@@ -1,0 +1,686 @@
+[
+  {
+    "layer":0,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9457267523,
+    "wd":0.001,
+    "row_norm_max_over_median":2.0613219738,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.0
+  },
+  {
+    "layer":1,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9457267523,
+    "wd":0.01,
+    "row_norm_max_over_median":2.6011955738,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.037037037
+  },
+  {
+    "layer":2,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.943647325,
+    "wd":0.001,
+    "row_norm_max_over_median":2.1838243008,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.0740740741
+  },
+  {
+    "layer":3,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9415678978,
+    "wd":0.001,
+    "row_norm_max_over_median":2.0514082909,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1111111111
+  },
+  {
+    "layer":4,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9434393644,
+    "wd":0.01,
+    "row_norm_max_over_median":1.83537817,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1481481481
+  },
+  {
+    "layer":5,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9478061795,
+    "wd":0.0001,
+    "row_norm_max_over_median":2.1296393871,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1851851852
+  },
+  {
+    "layer":6,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9372010827,
+    "wd":0.01,
+    "row_norm_max_over_median":2.0286765099,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2222222222
+  },
+  {
+    "layer":7,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9218132496,
+    "wd":0.0001,
+    "row_norm_max_over_median":1.8773747683,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2592592593
+  },
+  {
+    "layer":8,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9172384739,
+    "wd":0.01,
+    "row_norm_max_over_median":1.9948966503,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2962962963
+  },
+  {
+    "layer":9,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9116240144,
+    "wd":0.01,
+    "row_norm_max_over_median":1.7123852968,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.3333333333
+  },
+  {
+    "layer":10,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9085048437,
+    "wd":0.01,
+    "row_norm_max_over_median":1.6838623285,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.3703703704
+  },
+  {
+    "layer":11,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9078810215,
+    "wd":0.01,
+    "row_norm_max_over_median":1.6922305822,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4074074074
+  },
+  {
+    "layer":12,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9107922316,
+    "wd":0.01,
+    "row_norm_max_over_median":1.7838182449,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4444444444
+  },
+  {
+    "layer":13,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.910584271,
+    "wd":0.01,
+    "row_norm_max_over_median":1.7055468559,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4814814815
+  },
+  {
+    "layer":14,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.912039876,
+    "wd":0.0001,
+    "row_norm_max_over_median":1.6368252039,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5185185185
+  },
+  {
+    "layer":15,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.91037637,
+    "wd":0.0001,
+    "row_norm_max_over_median":1.5682959557,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5555555556
+  },
+  {
+    "layer":16,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.914743185,
+    "wd":0.01,
+    "row_norm_max_over_median":1.4933359623,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5925925926
+  },
+  {
+    "layer":17,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9155749679,
+    "wd":0.0001,
+    "row_norm_max_over_median":1.4741940498,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.6296296296
+  },
+  {
+    "layer":18,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9228529334,
+    "wd":0.0001,
+    "row_norm_max_over_median":1.5312539339,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.6666666667
+  },
+  {
+    "layer":19,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9396963716,
+    "wd":0.01,
+    "row_norm_max_over_median":1.4198331833,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7037037037
+  },
+  {
+    "layer":20,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9384487271,
+    "wd":0.01,
+    "row_norm_max_over_median":1.439486146,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7407407407
+  },
+  {
+    "layer":21,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9426075816,
+    "wd":0.01,
+    "row_norm_max_over_median":1.438180089,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7777777778
+  },
+  {
+    "layer":22,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9405281544,
+    "wd":0.01,
+    "row_norm_max_over_median":1.4783842564,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8148148148
+  },
+  {
+    "layer":23,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9372010827,
+    "wd":0.001,
+    "row_norm_max_over_median":1.4551180601,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8518518519
+  },
+  {
+    "layer":24,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9419837594,
+    "wd":0.01,
+    "row_norm_max_over_median":1.3767786026,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8888888889
+  },
+  {
+    "layer":25,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9365772009,
+    "wd":0.001,
+    "row_norm_max_over_median":1.5752596855,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.9259259259
+  },
+  {
+    "layer":26,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9292992353,
+    "wd":0.0001,
+    "row_norm_max_over_median":1.6417883635,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.962962963
+  },
+  {
+    "layer":27,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9178622961,
+    "wd":0.01,
+    "row_norm_max_over_median":2.8608083725,
+    "model":"Qwen2.5-7B",
+    "relative_depth":1.0
+  },
+  {
+    "layer":0,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8953992128,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.0
+  },
+  {
+    "layer":1,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9034454226,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.0212765957
+  },
+  {
+    "layer":2,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9017949104,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.0425531915
+  },
+  {
+    "layer":3,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8945739865,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.0638297872
+  },
+  {
+    "layer":4,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8976686597,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.085106383
+  },
+  {
+    "layer":5,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.897462368,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.1063829787
+  },
+  {
+    "layer":6,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8937487006,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.1276595745
+  },
+  {
+    "layer":7,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8929234743,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.1489361702
+  },
+  {
+    "layer":8,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8824014664,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.170212766
+  },
+  {
+    "layer":9,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8848772645,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.1914893617
+  },
+  {
+    "layer":10,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8760057688,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2127659574
+  },
+  {
+    "layer":11,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8671343327,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2340425532
+  },
+  {
+    "layer":12,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8656901121,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2553191489
+  },
+  {
+    "layer":13,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.852073431,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2765957447
+  },
+  {
+    "layer":14,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8522797823,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.2978723404
+  },
+  {
+    "layer":15,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8493914008,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.3191489362
+  },
+  {
+    "layer":16,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.856406033,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.3404255319
+  },
+  {
+    "layer":17,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8500103354,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.3617021277
+  },
+  {
+    "layer":18,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8440272212,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.3829787234
+  },
+  {
+    "layer":19,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8330926299,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4042553191
+  },
+  {
+    "layer":20,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.836599946,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4255319149
+  },
+  {
+    "layer":21,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8380441666,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4468085106
+  },
+  {
+    "layer":22,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8458840251,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4680851064
+  },
+  {
+    "layer":23,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8898287416,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.4893617021
+  },
+  {
+    "layer":24,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8912729621,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5106382979
+  },
+  {
+    "layer":25,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.887353003,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5319148936
+  },
+  {
+    "layer":26,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8850835562,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5531914894
+  },
+  {
+    "layer":27,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9022075534,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5744680851
+  },
+  {
+    "layer":28,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8993191719,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.5957446809
+  },
+  {
+    "layer":29,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8978749514,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.6170212766
+  },
+  {
+    "layer":30,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8803383708,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.6382978723
+  },
+  {
+    "layer":31,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8935424089,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.6595744681
+  },
+  {
+    "layer":32,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8937487006,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.6808510638
+  },
+  {
+    "layer":33,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8920981884,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7021276596
+  },
+  {
+    "layer":34,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8900350928,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7234042553
+  },
+  {
+    "layer":35,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8925108314,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7446808511
+  },
+  {
+    "layer":36,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8914792538,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7659574468
+  },
+  {
+    "layer":37,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8863214254,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.7872340426
+  },
+  {
+    "layer":38,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8881782293,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.8085106383
+  },
+  {
+    "layer":39,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.887765646,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.829787234
+  },
+  {
+    "layer":40,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.891685605,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.8510638298
+  },
+  {
+    "layer":41,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.892717123,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.8723404255
+  },
+  {
+    "layer":42,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8956055045,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.8936170213
+  },
+  {
+    "layer":43,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9001443982,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.914893617
+  },
+  {
+    "layer":44,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.898493886,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.9361702128
+  },
+  {
+    "layer":45,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8999381065,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.9574468085
+  },
+  {
+    "layer":46,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.9015886188,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":0.9787234043
+  },
+  {
+    "layer":47,
+    "probe":"word split into 2+ tokens",
+    "accuracy":0.8528987169,
+    "wd":null,
+    "row_norm_max_over_median":null,
+    "model":"Gemma-3-12B",
+    "relative_depth":1.0
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "name_set":"English (Latin)",
+    "none":0.83,
+    "Hindi":0.0,
+    "English":0.04,
+    "Chinese":0.055,
+    "French":0.04,
+    "German":0.01,
+    "Spanish":0.02,
+    "Russian":0.0
+  },
+  {
+    "name_set":"English in Devanagari",
+    "none":0.8066666667,
+    "Hindi":0.0266666667,
+    "English":0.0733333333,
+    "Chinese":0.02,
+    "French":0.0133333333,
+    "German":0.0266666667,
+    "Spanish":0.0,
+    "Russian":0.0133333333
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "none":0.77,
+    "Hindi":0.17,
+    "English":0.01,
+    "Chinese":0.03,
+    "French":0.01,
+    "German":0.0,
+    "Spanish":0.0,
+    "Russian":0.005
+  }
+]

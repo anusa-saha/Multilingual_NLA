@@ -1,0 +1,50 @@
+[
+  {
+    "ablated":"random",
+    "subset":"all tokens",
+    "metric":"identify_top1",
+    "delta":-0.034,
+    "lo":-0.0560272948,
+    "hi":-0.0104749739
+  },
+  {
+    "ablated":"random",
+    "subset":"last piece of 2+ piece word",
+    "metric":"identify_top1",
+    "delta":-0.0303030303,
+    "lo":-0.0816410171,
+    "hi":0.0213932494
+  },
+  {
+    "ablated":"random",
+    "subset":"single-token word",
+    "metric":"identify_top1",
+    "delta":-0.064516129,
+    "lo":-0.125,
+    "hi":-0.0047607817
+  },
+  {
+    "ablated":"top",
+    "subset":"all tokens",
+    "metric":"identify_top1",
+    "delta":-0.074,
+    "lo":-0.1016691532,
+    "hi":-0.0491753095
+  },
+  {
+    "ablated":"top",
+    "subset":"last piece of 2+ piece word",
+    "metric":"identify_top1",
+    "delta":-0.1363636364,
+    "lo":-0.2018827994,
+    "hi":-0.0748367577
+  },
+  {
+    "ablated":"top",
+    "subset":"single-token word",
+    "metric":"identify_top1",
+    "delta":0.0184331797,
+    "lo":-0.0318291789,
+    "hi":0.0661215777
+  }
+]

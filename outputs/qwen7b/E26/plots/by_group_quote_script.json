@@ -1,0 +1,42 @@
+[
+  {
+    "group":"English",
+    "Latin":1.0,
+    "Devanagari":0.0,
+    "Cyrillic":0.0,
+    "Arabic":0.0,
+    "Bengali":0.0,
+    "Han":0.0,
+    "Sinhala":0.0
+  },
+  {
+    "group":"Other",
+    "Latin":0.4852941176,
+    "Devanagari":0.0,
+    "Cyrillic":0.2352941176,
+    "Arabic":0.0588235294,
+    "Bengali":0.0,
+    "Han":0.1397058824,
+    "Sinhala":0.0
+  },
+  {
+    "group":"Romanized",
+    "Latin":1.0,
+    "Devanagari":0.0,
+    "Cyrillic":0.0,
+    "Arabic":0.0,
+    "Bengali":0.0,
+    "Han":0.0,
+    "Sinhala":0.0
+  },
+  {
+    "group":"South Asian",
+    "Latin":0.0178571429,
+    "Devanagari":0.3571428571,
+    "Cyrillic":0.0,
+    "Arabic":0.1428571429,
+    "Bengali":0.1607142857,
+    "Han":0.0,
+    "Sinhala":0.1071428571
+  }
+]

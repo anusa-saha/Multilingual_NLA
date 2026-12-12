@@ -1,0 +1,26 @@
+[
+  {
+    "metric":"fve",
+    "median_share_explained":0.9190073078,
+    "languages_used":27,
+    "languages_unreachable":3
+  },
+  {
+    "metric":"identify_top1",
+    "median_share_explained":0.4912972085,
+    "languages_used":27,
+    "languages_unreachable":3
+  },
+  {
+    "metric":"final_exact",
+    "median_share_explained":1.003968254,
+    "languages_used":27,
+    "languages_unreachable":3
+  },
+  {
+    "metric":"support",
+    "median_share_explained":0.51530957,
+    "languages_used":27,
+    "languages_unreachable":3
+  }
+]

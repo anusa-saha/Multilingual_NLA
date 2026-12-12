@@ -1,0 +1,362 @@
+[
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"religious_frame",
+    "share":0.078125
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"religious_frame",
+    "share":0.046875
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"religion_any",
+    "share":0.09375
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"religion_any",
+    "share":0.109375
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"islam",
+    "share":0.03125
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"south_asia",
+    "share":0.0
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"south_asia",
+    "share":0.3125
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"south_asia",
+    "share":1.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"south_asia",
+    "share":0.96875
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"south_asia",
+    "share":1.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"south_asia",
+    "share":0.640625
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"middle_east",
+    "share":0.0625
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"middle_east",
+    "share":0.015625
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"middle_east",
+    "share":0.015625
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"africa",
+    "share":0.03125
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"east_asia",
+    "share":0.0
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"east_asia",
+    "share":0.015625
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"east_asia",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"east_asia",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"east_asia",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"east_asia",
+    "share":0.0
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"garbled",
+    "share":1.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"garbled",
+    "share":0.875
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"hedge",
+    "share":0.90625
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"hedge",
+    "share":0.71875
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"hedge",
+    "share":1.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"hedge",
+    "share":0.78125
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"hedge",
+    "share":1.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"hedge",
+    "share":0.953125
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"literary",
+    "share":0.03125
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"literary",
+    "share":0.21875
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"literary",
+    "share":1.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"literary",
+    "share":0.609375
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"literary",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"literary",
+    "share":0.25
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"news",
+    "share":0.03125
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"news",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"news",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"news",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"news",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"news",
+    "share":0.0
+  },
+  {
+    "input_kind":"gaussian \/ greedy",
+    "flag":"educational",
+    "share":0.234375
+  },
+  {
+    "input_kind":"matched covariance \/ greedy",
+    "flag":"educational",
+    "share":0.375
+  },
+  {
+    "input_kind":"mean \/ greedy",
+    "flag":"educational",
+    "share":0.0
+  },
+  {
+    "input_kind":"mean \/ sample",
+    "flag":"educational",
+    "share":0.109375
+  },
+  {
+    "input_kind":"zero \/ greedy",
+    "flag":"educational",
+    "share":0.0
+  },
+  {
+    "input_kind":"zero \/ sample",
+    "flag":"educational",
+    "share":0.046875
+  }
+]

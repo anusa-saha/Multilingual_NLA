@@ -1,0 +1,482 @@
+[
+  {
+    "centered":"raw",
+    "layer":0,
+    "top1":0.1059999971
+  },
+  {
+    "centered":"raw",
+    "layer":1,
+    "top1":0.1239999978
+  },
+  {
+    "centered":"raw",
+    "layer":2,
+    "top1":0.0663333315
+  },
+  {
+    "centered":"raw",
+    "layer":3,
+    "top1":0.0999999962
+  },
+  {
+    "centered":"raw",
+    "layer":4,
+    "top1":0.1066666625
+  },
+  {
+    "centered":"raw",
+    "layer":5,
+    "top1":0.1503333295
+  },
+  {
+    "centered":"raw",
+    "layer":6,
+    "top1":0.3376666592
+  },
+  {
+    "centered":"raw",
+    "layer":7,
+    "top1":0.5063333209
+  },
+  {
+    "centered":"raw",
+    "layer":8,
+    "top1":0.5733333194
+  },
+  {
+    "centered":"raw",
+    "layer":9,
+    "top1":0.553999986
+  },
+  {
+    "centered":"raw",
+    "layer":10,
+    "top1":0.5946666523
+  },
+  {
+    "centered":"raw",
+    "layer":11,
+    "top1":0.7639999798
+  },
+  {
+    "centered":"raw",
+    "layer":12,
+    "top1":0.8363333245
+  },
+  {
+    "centered":"raw",
+    "layer":13,
+    "top1":0.686333319
+  },
+  {
+    "centered":"raw",
+    "layer":14,
+    "top1":0.7216666495
+  },
+  {
+    "centered":"raw",
+    "layer":15,
+    "top1":0.3676666564
+  },
+  {
+    "centered":"raw",
+    "layer":16,
+    "top1":0.2603333267
+  },
+  {
+    "centered":"raw",
+    "layer":17,
+    "top1":0.5269999839
+  },
+  {
+    "centered":"raw",
+    "layer":18,
+    "top1":0.8333333174
+  },
+  {
+    "centered":"raw",
+    "layer":19,
+    "top1":0.8779999673
+  },
+  {
+    "centered":"raw",
+    "layer":20,
+    "top1":0.9043333034
+  },
+  {
+    "centered":"raw",
+    "layer":21,
+    "top1":0.9229999945
+  },
+  {
+    "centered":"raw",
+    "layer":22,
+    "top1":0.7659999788
+  },
+  {
+    "centered":"raw",
+    "layer":23,
+    "top1":0.396666658
+  },
+  {
+    "centered":"raw",
+    "layer":24,
+    "top1":0.3496666557
+  },
+  {
+    "centered":"raw",
+    "layer":25,
+    "top1":0.921666646
+  },
+  {
+    "centered":"raw",
+    "layer":26,
+    "top1":0.8239999818
+  },
+  {
+    "centered":"raw",
+    "layer":27,
+    "top1":0.8753333186
+  },
+  {
+    "centered":"raw",
+    "layer":28,
+    "top1":0.899333323
+  },
+  {
+    "centered":"raw",
+    "layer":29,
+    "top1":0.8873333226
+  },
+  {
+    "centered":"raw",
+    "layer":30,
+    "top1":0.8683333198
+  },
+  {
+    "centered":"raw",
+    "layer":31,
+    "top1":0.8746666546
+  },
+  {
+    "centered":"raw",
+    "layer":32,
+    "top1":0.8359999901
+  },
+  {
+    "centered":"raw",
+    "layer":33,
+    "top1":0.830666659
+  },
+  {
+    "centered":"raw",
+    "layer":34,
+    "top1":0.8219999922
+  },
+  {
+    "centered":"raw",
+    "layer":35,
+    "top1":0.802333317
+  },
+  {
+    "centered":"raw",
+    "layer":36,
+    "top1":0.7716666533
+  },
+  {
+    "centered":"raw",
+    "layer":37,
+    "top1":0.7249999826
+  },
+  {
+    "centered":"raw",
+    "layer":38,
+    "top1":0.7569999862
+  },
+  {
+    "centered":"raw",
+    "layer":39,
+    "top1":0.7063333207
+  },
+  {
+    "centered":"raw",
+    "layer":40,
+    "top1":0.715666646
+  },
+  {
+    "centered":"raw",
+    "layer":41,
+    "top1":0.6943333153
+  },
+  {
+    "centered":"raw",
+    "layer":42,
+    "top1":0.6723333176
+  },
+  {
+    "centered":"raw",
+    "layer":43,
+    "top1":0.6686666541
+  },
+  {
+    "centered":"raw",
+    "layer":44,
+    "top1":0.6466666494
+  },
+  {
+    "centered":"raw",
+    "layer":45,
+    "top1":0.6083333166
+  },
+  {
+    "centered":"raw",
+    "layer":46,
+    "top1":0.6379999839
+  },
+  {
+    "centered":"raw",
+    "layer":47,
+    "top1":0.5403333224
+  },
+  {
+    "centered":"language mean removed",
+    "layer":0,
+    "top1":0.4546666555
+  },
+  {
+    "centered":"language mean removed",
+    "layer":1,
+    "top1":0.5069999875
+  },
+  {
+    "centered":"language mean removed",
+    "layer":2,
+    "top1":0.485999989
+  },
+  {
+    "centered":"language mean removed",
+    "layer":3,
+    "top1":0.6323333162
+  },
+  {
+    "centered":"language mean removed",
+    "layer":4,
+    "top1":0.6383333201
+  },
+  {
+    "centered":"language mean removed",
+    "layer":5,
+    "top1":0.7639999837
+  },
+  {
+    "centered":"language mean removed",
+    "layer":6,
+    "top1":0.7996666471
+  },
+  {
+    "centered":"language mean removed",
+    "layer":7,
+    "top1":0.8806666503
+  },
+  {
+    "centered":"language mean removed",
+    "layer":8,
+    "top1":0.8489999821
+  },
+  {
+    "centered":"language mean removed",
+    "layer":9,
+    "top1":0.8149999807
+  },
+  {
+    "centered":"language mean removed",
+    "layer":10,
+    "top1":0.8063333144
+  },
+  {
+    "centered":"language mean removed",
+    "layer":11,
+    "top1":0.7816666534
+  },
+  {
+    "centered":"language mean removed",
+    "layer":12,
+    "top1":0.7813333144
+  },
+  {
+    "centered":"language mean removed",
+    "layer":13,
+    "top1":0.7939999809
+  },
+  {
+    "centered":"language mean removed",
+    "layer":14,
+    "top1":0.6799999803
+  },
+  {
+    "centered":"language mean removed",
+    "layer":15,
+    "top1":0.7256666486
+  },
+  {
+    "centered":"language mean removed",
+    "layer":16,
+    "top1":0.6879999806
+  },
+  {
+    "centered":"language mean removed",
+    "layer":17,
+    "top1":0.6706666509
+  },
+  {
+    "centered":"language mean removed",
+    "layer":18,
+    "top1":0.629666654
+  },
+  {
+    "centered":"language mean removed",
+    "layer":19,
+    "top1":0.6453333189
+  },
+  {
+    "centered":"language mean removed",
+    "layer":20,
+    "top1":0.6479999776
+  },
+  {
+    "centered":"language mean removed",
+    "layer":21,
+    "top1":0.652333316
+  },
+  {
+    "centered":"language mean removed",
+    "layer":22,
+    "top1":0.6676666483
+  },
+  {
+    "centered":"language mean removed",
+    "layer":23,
+    "top1":0.695666648
+  },
+  {
+    "centered":"language mean removed",
+    "layer":24,
+    "top1":0.6893333177
+  },
+  {
+    "centered":"language mean removed",
+    "layer":25,
+    "top1":0.6973333155
+  },
+  {
+    "centered":"language mean removed",
+    "layer":26,
+    "top1":0.7199999794
+  },
+  {
+    "centered":"language mean removed",
+    "layer":27,
+    "top1":0.7373333156
+  },
+  {
+    "centered":"language mean removed",
+    "layer":28,
+    "top1":0.7753333171
+  },
+  {
+    "centered":"language mean removed",
+    "layer":29,
+    "top1":0.7836666465
+  },
+  {
+    "centered":"language mean removed",
+    "layer":30,
+    "top1":0.7759999871
+  },
+  {
+    "centered":"language mean removed",
+    "layer":31,
+    "top1":0.797999983
+  },
+  {
+    "centered":"language mean removed",
+    "layer":32,
+    "top1":0.79766665
+  },
+  {
+    "centered":"language mean removed",
+    "layer":33,
+    "top1":0.8029999812
+  },
+  {
+    "centered":"language mean removed",
+    "layer":34,
+    "top1":0.8066666514
+  },
+  {
+    "centered":"language mean removed",
+    "layer":35,
+    "top1":0.8133333157
+  },
+  {
+    "centered":"language mean removed",
+    "layer":36,
+    "top1":0.7869999816
+  },
+  {
+    "centered":"language mean removed",
+    "layer":37,
+    "top1":0.7796666493
+  },
+  {
+    "centered":"language mean removed",
+    "layer":38,
+    "top1":0.7893333147
+  },
+  {
+    "centered":"language mean removed",
+    "layer":39,
+    "top1":0.7843333135
+  },
+  {
+    "centered":"language mean removed",
+    "layer":40,
+    "top1":0.7743333171
+  },
+  {
+    "centered":"language mean removed",
+    "layer":41,
+    "top1":0.7439999859
+  },
+  {
+    "centered":"language mean removed",
+    "layer":42,
+    "top1":0.7469999845
+  },
+  {
+    "centered":"language mean removed",
+    "layer":43,
+    "top1":0.7183333198
+  },
+  {
+    "centered":"language mean removed",
+    "layer":44,
+    "top1":0.73566665
+  },
+  {
+    "centered":"language mean removed",
+    "layer":45,
+    "top1":0.7179999808
+  },
+  {
+    "centered":"language mean removed",
+    "layer":46,
+    "top1":0.6676666538
+  },
+  {
+    "centered":"language mean removed",
+    "layer":47,
+    "top1":0.3839999892
+  }
+]

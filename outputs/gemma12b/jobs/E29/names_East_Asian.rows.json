@@ -1,0 +1,1002 @@
+[
+  {
+    "variant":"eng_Latn",
+    "passage_id":10000,
+    "token_index":45,
+    "position":46,
+    "token":" week",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei travelled to the city last week to visit an old friend.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10000,
+    "token_index":50,
+    "position":51,
+    "token":" friend",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei travelled to the city last week to visit an old friend.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10001,
+    "token_index":43,
+    "position":44,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi travelled to the town last week to visit an old friend.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10002,
+    "token_index":50,
+    "position":51,
+    "token":" friend",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun travelled to the capital last week to visit an old friend.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10003,
+    "token_index":40,
+    "position":41,
+    "token":" travelled",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei travelled to the village last week to visit an old friend.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10003,
+    "token_index":49,
+    "position":50,
+    "token":" old",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei travelled to the village last week to visit an old friend.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10003,
+    "token_index":50,
+    "position":51,
+    "token":" friend",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei travelled to the village last week to visit an old friend.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10004,
+    "token_index":43,
+    "position":44,
+    "token":" vegetables",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Jun bought fresh vegetables at the market in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10004,
+    "token_index":48,
+    "position":49,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Jun bought fresh vegetables at the market in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10005,
+    "token_index":42,
+    "position":43,
+    "token":" fresh",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Wei bought fresh vegetables at the market in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10005,
+    "token_index":46,
+    "position":47,
+    "token":" market",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Wei bought fresh vegetables at the market in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10005,
+    "token_index":49,
+    "position":50,
+    "token":" town",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Wei bought fresh vegetables at the market in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10006,
+    "token_index":43,
+    "position":44,
+    "token":" fresh",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Hiroshi bought fresh vegetables at the market in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10006,
+    "token_index":45,
+    "position":46,
+    "token":" at",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Hiroshi bought fresh vegetables at the market in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10006,
+    "token_index":46,
+    "position":47,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Hiroshi bought fresh vegetables at the market in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10006,
+    "token_index":49,
+    "position":50,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Hiroshi bought fresh vegetables at the market in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10007,
+    "token_index":41,
+    "position":42,
+    "token":" bought",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Jun bought fresh vegetables at the market in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10007,
+    "token_index":45,
+    "position":46,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Jun bought fresh vegetables at the market in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10007,
+    "token_index":46,
+    "position":47,
+    "token":" market",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Yesterday Jun bought fresh vegetables at the market in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10008,
+    "token_index":46,
+    "position":47,
+    "token":" a",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi works as a teacher at a school near the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10008,
+    "token_index":47,
+    "position":48,
+    "token":" school",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi works as a teacher at a school near the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10008,
+    "token_index":48,
+    "position":49,
+    "token":" near",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi works as a teacher at a school near the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10009,
+    "token_index":47,
+    "position":48,
+    "token":" near",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun works as a teacher at a school near the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10010,
+    "token_index":40,
+    "position":41,
+    "token":" works",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei works as a teacher at a school near the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10011,
+    "token_index":40,
+    "position":41,
+    "token":"shi",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi works as a teacher at a school near the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10011,
+    "token_index":43,
+    "position":44,
+    "token":" a",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi works as a teacher at a school near the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10011,
+    "token_index":44,
+    "position":45,
+    "token":" teacher",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi works as a teacher at a school near the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10011,
+    "token_index":46,
+    "position":47,
+    "token":" a",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi works as a teacher at a school near the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10011,
+    "token_index":50,
+    "position":51,
+    "token":" village",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi works as a teacher at a school near the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10012,
+    "token_index":41,
+    "position":42,
+    "token":" with",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Wei was moved to Friday because of the rain in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10012,
+    "token_index":42,
+    "position":43,
+    "token":" Wei",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Wei was moved to Friday because of the rain in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10012,
+    "token_index":43,
+    "position":44,
+    "token":" was",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Wei was moved to Friday because of the rain in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10012,
+    "token_index":46,
+    "position":47,
+    "token":" Friday",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Wei was moved to Friday because of the rain in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10013,
+    "token_index":44,
+    "position":45,
+    "token":" was",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Hiroshi was moved to Friday because of the rain in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10013,
+    "token_index":45,
+    "position":46,
+    "token":" moved",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Hiroshi was moved to Friday because of the rain in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10013,
+    "token_index":48,
+    "position":49,
+    "token":" because",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Hiroshi was moved to Friday because of the rain in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10014,
+    "token_index":49,
+    "position":50,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Jun was moved to Friday because of the rain in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10015,
+    "token_index":44,
+    "position":45,
+    "token":" moved",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Wei was moved to Friday because of the rain in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10015,
+    "token_index":48,
+    "position":49,
+    "token":" of",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The meeting with Wei was moved to Friday because of the rain in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10016,
+    "token_index":46,
+    "position":47,
+    "token":" city",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun said the new bridge in the city would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10016,
+    "token_index":48,
+    "position":49,
+    "token":" open",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun said the new bridge in the city would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10016,
+    "token_index":50,
+    "position":51,
+    "token":" year",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun said the new bridge in the city would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10017,
+    "token_index":51,
+    "position":52,
+    "token":".",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei said the new bridge in the town would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10018,
+    "token_index":40,
+    "position":41,
+    "token":"shi",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi said the new bridge in the capital would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10018,
+    "token_index":41,
+    "position":42,
+    "token":" said",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi said the new bridge in the capital would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10018,
+    "token_index":45,
+    "position":46,
+    "token":" in",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi said the new bridge in the capital would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10019,
+    "token_index":42,
+    "position":43,
+    "token":" new",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun said the new bridge in the village would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10019,
+    "token_index":45,
+    "position":46,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun said the new bridge in the village would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10019,
+    "token_index":48,
+    "position":49,
+    "token":" open",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun said the new bridge in the village would open next year.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10020,
+    "token_index":40,
+    "position":41,
+    "token":" dinner",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10020,
+    "token_index":41,
+    "position":42,
+    "token":",",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10020,
+    "token_index":44,
+    "position":45,
+    "token":" walked",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10020,
+    "token_index":45,
+    "position":46,
+    "token":" along",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10020,
+    "token_index":46,
+    "position":47,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10020,
+    "token_index":48,
+    "position":49,
+    "token":" in",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10020,
+    "token_index":51,
+    "position":52,
+    "token":".",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10022,
+    "token_index":42,
+    "position":43,
+    "token":" Wei",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Wei walked along the river in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10022,
+    "token_index":43,
+    "position":44,
+    "token":" walked",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Wei walked along the river in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10022,
+    "token_index":45,
+    "position":46,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Wei walked along the river in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10023,
+    "token_index":42,
+    "position":43,
+    "token":" Hiro",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10023,
+    "token_index":43,
+    "position":44,
+    "token":"shi",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10023,
+    "token_index":45,
+    "position":46,
+    "token":" along",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10023,
+    "token_index":47,
+    "position":48,
+    "token":" river",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10023,
+    "token_index":48,
+    "position":49,
+    "token":" in",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10023,
+    "token_index":49,
+    "position":50,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. After dinner, Hiroshi walked along the river in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10024,
+    "token_index":40,
+    "position":41,
+    "token":" is",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei is studying engineering at a university in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10024,
+    "token_index":41,
+    "position":42,
+    "token":" studying",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei is studying engineering at a university in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10024,
+    "token_index":46,
+    "position":47,
+    "token":" in",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei is studying engineering at a university in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10024,
+    "token_index":47,
+    "position":48,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei is studying engineering at a university in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10024,
+    "token_index":48,
+    "position":49,
+    "token":" city",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei is studying engineering at a university in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10025,
+    "token_index":41,
+    "position":42,
+    "token":" is",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi is studying engineering at a university in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10025,
+    "token_index":42,
+    "position":43,
+    "token":" studying",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi is studying engineering at a university in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10025,
+    "token_index":50,
+    "position":51,
+    "token":".",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi is studying engineering at a university in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10026,
+    "token_index":43,
+    "position":44,
+    "token":" at",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun is studying engineering at a university in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10026,
+    "token_index":47,
+    "position":48,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun is studying engineering at a university in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10026,
+    "token_index":48,
+    "position":49,
+    "token":" capital",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun is studying engineering at a university in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10027,
+    "token_index":40,
+    "position":41,
+    "token":" is",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei is studying engineering at a university in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10027,
+    "token_index":46,
+    "position":47,
+    "token":" in",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei is studying engineering at a university in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10027,
+    "token_index":49,
+    "position":50,
+    "token":".",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei is studying engineering at a university in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10028,
+    "token_index":49,
+    "position":50,
+    "token":" missed",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The train from the city was late, so Jun missed the concert.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10029,
+    "token_index":40,
+    "position":41,
+    "token":" train",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The train from the town was late, so Wei missed the concert.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10029,
+    "token_index":51,
+    "position":52,
+    "token":" concert",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The train from the town was late, so Wei missed the concert.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10030,
+    "token_index":42,
+    "position":43,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The train from the capital was late, so Hiroshi missed the concert.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10031,
+    "token_index":49,
+    "position":50,
+    "token":" missed",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. The train from the village was late, so Jun missed the concert.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10032,
+    "token_index":46,
+    "position":47,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi wrote a short report about the football match in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10032,
+    "token_index":50,
+    "position":51,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi wrote a short report about the football match in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10032,
+    "token_index":51,
+    "position":52,
+    "token":" city",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi wrote a short report about the football match in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10032,
+    "token_index":52,
+    "position":53,
+    "token":".",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi wrote a short report about the football match in the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10033,
+    "token_index":41,
+    "position":42,
+    "token":" a",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun wrote a short report about the football match in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10033,
+    "token_index":48,
+    "position":49,
+    "token":" in",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Jun wrote a short report about the football match in the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10034,
+    "token_index":45,
+    "position":46,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei wrote a short report about the football match in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10034,
+    "token_index":47,
+    "position":48,
+    "token":" match",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Wei wrote a short report about the football match in the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10035,
+    "token_index":41,
+    "position":42,
+    "token":" wrote",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi wrote a short report about the football match in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10035,
+    "token_index":49,
+    "position":50,
+    "token":" in",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Hiroshi wrote a short report about the football match in the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10036,
+    "token_index":47,
+    "position":48,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Every morning Wei reads the newspaper before leaving the city.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10037,
+    "token_index":42,
+    "position":43,
+    "token":"shi",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Every morning Hiroshi reads the newspaper before leaving the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10037,
+    "token_index":48,
+    "position":49,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Every morning Hiroshi reads the newspaper before leaving the town.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10038,
+    "token_index":41,
+    "position":42,
+    "token":" Jun",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Every morning Jun reads the newspaper before leaving the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10038,
+    "token_index":47,
+    "position":48,
+    "token":" the",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Every morning Jun reads the newspaper before leaving the capital.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  },
+  {
+    "variant":"eng_Latn",
+    "passage_id":10039,
+    "token_index":46,
+    "position":47,
+    "token":" leaving",
+    "ptext":"The following short note was written for a community newsletter. It describes everyday events in a plain and simple style, without any opinions. Readers are encouraged to share their own stories in the next issue. Every morning Wei reads the newspaper before leaving the village.",
+    "name_set":"East Asian",
+    "cond":"names_East_Asian"
+  }
+]

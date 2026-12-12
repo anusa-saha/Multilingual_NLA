@@ -1,0 +1,482 @@
+[
+  {
+    "layer":0,
+    "group":"Other",
+    "mlp":-0.0243109874
+  },
+  {
+    "layer":1,
+    "group":"Other",
+    "mlp":-0.0095945038
+  },
+  {
+    "layer":2,
+    "group":"Other",
+    "mlp":-0.00210527
+  },
+  {
+    "layer":3,
+    "group":"Other",
+    "mlp":0.0065702396
+  },
+  {
+    "layer":4,
+    "group":"Other",
+    "mlp":-0.0058898283
+  },
+  {
+    "layer":5,
+    "group":"Other",
+    "mlp":0.0085464772
+  },
+  {
+    "layer":6,
+    "group":"Other",
+    "mlp":0.005402301
+  },
+  {
+    "layer":7,
+    "group":"Other",
+    "mlp":0.0082238009
+  },
+  {
+    "layer":8,
+    "group":"Other",
+    "mlp":0.0037780546
+  },
+  {
+    "layer":9,
+    "group":"Other",
+    "mlp":-0.0026275702
+  },
+  {
+    "layer":10,
+    "group":"Other",
+    "mlp":-0.0000817084
+  },
+  {
+    "layer":11,
+    "group":"Other",
+    "mlp":0.0025907983
+  },
+  {
+    "layer":12,
+    "group":"Other",
+    "mlp":-0.0044809282
+  },
+  {
+    "layer":13,
+    "group":"Other",
+    "mlp":-0.0115331411
+  },
+  {
+    "layer":14,
+    "group":"Other",
+    "mlp":0.0154759064
+  },
+  {
+    "layer":15,
+    "group":"Other",
+    "mlp":-0.0050128112
+  },
+  {
+    "layer":16,
+    "group":"Other",
+    "mlp":-0.0019228868
+  },
+  {
+    "layer":17,
+    "group":"Other",
+    "mlp":0.0122423386
+  },
+  {
+    "layer":18,
+    "group":"Other",
+    "mlp":-0.040673729
+  },
+  {
+    "layer":19,
+    "group":"Other",
+    "mlp":-0.0282546841
+  },
+  {
+    "layer":20,
+    "group":"Other",
+    "mlp":0.0231919996
+  },
+  {
+    "layer":21,
+    "group":"Other",
+    "mlp":-0.0082120262
+  },
+  {
+    "layer":22,
+    "group":"Other",
+    "mlp":0.0196598861
+  },
+  {
+    "layer":23,
+    "group":"Other",
+    "mlp":0.0277074743
+  },
+  {
+    "layer":24,
+    "group":"Other",
+    "mlp":0.0233111437
+  },
+  {
+    "layer":25,
+    "group":"Other",
+    "mlp":0.057262376
+  },
+  {
+    "layer":26,
+    "group":"Other",
+    "mlp":0.0026330166
+  },
+  {
+    "layer":27,
+    "group":"Other",
+    "mlp":0.2266633809
+  },
+  {
+    "layer":28,
+    "group":"Other",
+    "mlp":0.3405891061
+  },
+  {
+    "layer":29,
+    "group":"Other",
+    "mlp":0.2279661447
+  },
+  {
+    "layer":30,
+    "group":"Other",
+    "mlp":0.1868541539
+  },
+  {
+    "layer":31,
+    "group":"Other",
+    "mlp":0.2013113648
+  },
+  {
+    "layer":32,
+    "group":"Other",
+    "mlp":0.1358701438
+  },
+  {
+    "layer":33,
+    "group":"Other",
+    "mlp":0.2761671543
+  },
+  {
+    "layer":34,
+    "group":"Other",
+    "mlp":0.9211348295
+  },
+  {
+    "layer":35,
+    "group":"Other",
+    "mlp":1.0256886482
+  },
+  {
+    "layer":36,
+    "group":"Other",
+    "mlp":0.5941662788
+  },
+  {
+    "layer":37,
+    "group":"Other",
+    "mlp":0.4962537587
+  },
+  {
+    "layer":38,
+    "group":"Other",
+    "mlp":0.4830214083
+  },
+  {
+    "layer":39,
+    "group":"Other",
+    "mlp":2.1222169399
+  },
+  {
+    "layer":40,
+    "group":"Other",
+    "mlp":0.2102072388
+  },
+  {
+    "layer":41,
+    "group":"Other",
+    "mlp":1.2981595993
+  },
+  {
+    "layer":42,
+    "group":"Other",
+    "mlp":1.0296545029
+  },
+  {
+    "layer":43,
+    "group":"Other",
+    "mlp":1.159733057
+  },
+  {
+    "layer":44,
+    "group":"Other",
+    "mlp":0.5034697056
+  },
+  {
+    "layer":45,
+    "group":"Other",
+    "mlp":-0.1293728501
+  },
+  {
+    "layer":46,
+    "group":"Other",
+    "mlp":0.8582333326
+  },
+  {
+    "layer":47,
+    "group":"Other",
+    "mlp":0.0275304895
+  },
+  {
+    "layer":0,
+    "group":"South Asian",
+    "mlp":-0.1066806093
+  },
+  {
+    "layer":1,
+    "group":"South Asian",
+    "mlp":-0.0091118179
+  },
+  {
+    "layer":2,
+    "group":"South Asian",
+    "mlp":-0.0065001249
+  },
+  {
+    "layer":3,
+    "group":"South Asian",
+    "mlp":-0.0101952776
+  },
+  {
+    "layer":4,
+    "group":"South Asian",
+    "mlp":-0.013399668
+  },
+  {
+    "layer":5,
+    "group":"South Asian",
+    "mlp":-0.0155939925
+  },
+  {
+    "layer":6,
+    "group":"South Asian",
+    "mlp":-0.0066616214
+  },
+  {
+    "layer":7,
+    "group":"South Asian",
+    "mlp":-0.0023733764
+  },
+  {
+    "layer":8,
+    "group":"South Asian",
+    "mlp":0.0019781217
+  },
+  {
+    "layer":9,
+    "group":"South Asian",
+    "mlp":-0.0151930014
+  },
+  {
+    "layer":10,
+    "group":"South Asian",
+    "mlp":-0.0062395604
+  },
+  {
+    "layer":11,
+    "group":"South Asian",
+    "mlp":-0.0122522824
+  },
+  {
+    "layer":12,
+    "group":"South Asian",
+    "mlp":-0.0300179385
+  },
+  {
+    "layer":13,
+    "group":"South Asian",
+    "mlp":-0.0165546779
+  },
+  {
+    "layer":14,
+    "group":"South Asian",
+    "mlp":0.0057745911
+  },
+  {
+    "layer":15,
+    "group":"South Asian",
+    "mlp":-0.0109233968
+  },
+  {
+    "layer":16,
+    "group":"South Asian",
+    "mlp":-0.0020305021
+  },
+  {
+    "layer":17,
+    "group":"South Asian",
+    "mlp":0.0107374648
+  },
+  {
+    "layer":18,
+    "group":"South Asian",
+    "mlp":-0.0152402492
+  },
+  {
+    "layer":19,
+    "group":"South Asian",
+    "mlp":0.0076191127
+  },
+  {
+    "layer":20,
+    "group":"South Asian",
+    "mlp":0.0315831862
+  },
+  {
+    "layer":21,
+    "group":"South Asian",
+    "mlp":0.0415208638
+  },
+  {
+    "layer":22,
+    "group":"South Asian",
+    "mlp":0.0681390315
+  },
+  {
+    "layer":23,
+    "group":"South Asian",
+    "mlp":0.0466541275
+  },
+  {
+    "layer":24,
+    "group":"South Asian",
+    "mlp":0.0880098119
+  },
+  {
+    "layer":25,
+    "group":"South Asian",
+    "mlp":0.2765694857
+  },
+  {
+    "layer":26,
+    "group":"South Asian",
+    "mlp":0.1564312577
+  },
+  {
+    "layer":27,
+    "group":"South Asian",
+    "mlp":0.5224837661
+  },
+  {
+    "layer":28,
+    "group":"South Asian",
+    "mlp":0.3165458143
+  },
+  {
+    "layer":29,
+    "group":"South Asian",
+    "mlp":0.3321532905
+  },
+  {
+    "layer":30,
+    "group":"South Asian",
+    "mlp":0.2828462124
+  },
+  {
+    "layer":31,
+    "group":"South Asian",
+    "mlp":0.2743813992
+  },
+  {
+    "layer":32,
+    "group":"South Asian",
+    "mlp":0.3353239894
+  },
+  {
+    "layer":33,
+    "group":"South Asian",
+    "mlp":0.6270039082
+  },
+  {
+    "layer":34,
+    "group":"South Asian",
+    "mlp":0.9572576284
+  },
+  {
+    "layer":35,
+    "group":"South Asian",
+    "mlp":1.0113675594
+  },
+  {
+    "layer":36,
+    "group":"South Asian",
+    "mlp":0.7590659261
+  },
+  {
+    "layer":37,
+    "group":"South Asian",
+    "mlp":0.4736744761
+  },
+  {
+    "layer":38,
+    "group":"South Asian",
+    "mlp":1.0576874018
+  },
+  {
+    "layer":39,
+    "group":"South Asian",
+    "mlp":1.1491577625
+  },
+  {
+    "layer":40,
+    "group":"South Asian",
+    "mlp":0.8371106982
+  },
+  {
+    "layer":41,
+    "group":"South Asian",
+    "mlp":1.1297603846
+  },
+  {
+    "layer":42,
+    "group":"South Asian",
+    "mlp":1.0950170755
+  },
+  {
+    "layer":43,
+    "group":"South Asian",
+    "mlp":0.6706922054
+  },
+  {
+    "layer":44,
+    "group":"South Asian",
+    "mlp":1.2579501867
+  },
+  {
+    "layer":45,
+    "group":"South Asian",
+    "mlp":0.1316368133
+  },
+  {
+    "layer":46,
+    "group":"South Asian",
+    "mlp":1.6224131584
+  },
+  {
+    "layer":47,
+    "group":"South Asian",
+    "mlp":0.4610682726
+  }
+]

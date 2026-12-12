@@ -1,0 +1,14 @@
+[
+  {
+    "variant":"original activation",
+    "accuracy":0.9843548536
+  },
+  {
+    "variant":"reconstruction",
+    "accuracy":0.7358064651
+  },
+  {
+    "variant":"original, language subspace removed",
+    "accuracy":0.4845161438
+  }
+]

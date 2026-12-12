@@ -1,0 +1,1346 @@
+[
+  {
+    "layer":0,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.0546875,
+    "n":256
+  },
+  {
+    "layer":0,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0156862745,
+    "n":255
+  },
+  {
+    "layer":0,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0286885246,
+    "n":244
+  },
+  {
+    "layer":0,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0257142857,
+    "n":350
+  },
+  {
+    "layer":1,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.05078125,
+    "n":256
+  },
+  {
+    "layer":1,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0156862745,
+    "n":255
+  },
+  {
+    "layer":1,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0368852459,
+    "n":244
+  },
+  {
+    "layer":1,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0342857143,
+    "n":350
+  },
+  {
+    "layer":2,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.0546875,
+    "n":256
+  },
+  {
+    "layer":2,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0117647059,
+    "n":255
+  },
+  {
+    "layer":2,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0409836066,
+    "n":244
+  },
+  {
+    "layer":2,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0285714286,
+    "n":350
+  },
+  {
+    "layer":3,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.046875,
+    "n":256
+  },
+  {
+    "layer":3,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0196078431,
+    "n":255
+  },
+  {
+    "layer":3,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0368852459,
+    "n":244
+  },
+  {
+    "layer":3,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0342857143,
+    "n":350
+  },
+  {
+    "layer":4,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.0703125,
+    "n":256
+  },
+  {
+    "layer":4,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0156862745,
+    "n":255
+  },
+  {
+    "layer":4,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0450819672,
+    "n":244
+  },
+  {
+    "layer":4,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0285714286,
+    "n":350
+  },
+  {
+    "layer":5,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.078125,
+    "n":256
+  },
+  {
+    "layer":5,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0156862745,
+    "n":255
+  },
+  {
+    "layer":5,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0573770492,
+    "n":244
+  },
+  {
+    "layer":5,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0285714286,
+    "n":350
+  },
+  {
+    "layer":6,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.0703125,
+    "n":256
+  },
+  {
+    "layer":6,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0196078431,
+    "n":255
+  },
+  {
+    "layer":6,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0655737705,
+    "n":244
+  },
+  {
+    "layer":6,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0342857143,
+    "n":350
+  },
+  {
+    "layer":7,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.0859375,
+    "n":256
+  },
+  {
+    "layer":7,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0235294118,
+    "n":255
+  },
+  {
+    "layer":7,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0860655738,
+    "n":244
+  },
+  {
+    "layer":7,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0428571429,
+    "n":350
+  },
+  {
+    "layer":8,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.11328125,
+    "n":256
+  },
+  {
+    "layer":8,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0392156863,
+    "n":255
+  },
+  {
+    "layer":8,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0860655738,
+    "n":244
+  },
+  {
+    "layer":8,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0457142857,
+    "n":350
+  },
+  {
+    "layer":9,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.140625,
+    "n":256
+  },
+  {
+    "layer":9,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0392156863,
+    "n":255
+  },
+  {
+    "layer":9,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0901639344,
+    "n":244
+  },
+  {
+    "layer":9,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0485714286,
+    "n":350
+  },
+  {
+    "layer":10,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.1328125,
+    "n":256
+  },
+  {
+    "layer":10,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0392156863,
+    "n":255
+  },
+  {
+    "layer":10,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0942622951,
+    "n":244
+  },
+  {
+    "layer":10,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0485714286,
+    "n":350
+  },
+  {
+    "layer":11,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.125,
+    "n":256
+  },
+  {
+    "layer":11,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0392156863,
+    "n":255
+  },
+  {
+    "layer":11,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0983606557,
+    "n":244
+  },
+  {
+    "layer":11,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0428571429,
+    "n":350
+  },
+  {
+    "layer":12,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.109375,
+    "n":256
+  },
+  {
+    "layer":12,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0431372549,
+    "n":255
+  },
+  {
+    "layer":12,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0942622951,
+    "n":244
+  },
+  {
+    "layer":12,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.04,
+    "n":350
+  },
+  {
+    "layer":13,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.12109375,
+    "n":256
+  },
+  {
+    "layer":13,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0470588235,
+    "n":255
+  },
+  {
+    "layer":13,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1229508197,
+    "n":244
+  },
+  {
+    "layer":13,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0714285714,
+    "n":350
+  },
+  {
+    "layer":14,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.1171875,
+    "n":256
+  },
+  {
+    "layer":14,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0431372549,
+    "n":255
+  },
+  {
+    "layer":14,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1229508197,
+    "n":244
+  },
+  {
+    "layer":14,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0571428571,
+    "n":350
+  },
+  {
+    "layer":15,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.109375,
+    "n":256
+  },
+  {
+    "layer":15,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0470588235,
+    "n":255
+  },
+  {
+    "layer":15,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1147540984,
+    "n":244
+  },
+  {
+    "layer":15,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0542857143,
+    "n":350
+  },
+  {
+    "layer":16,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.1015625,
+    "n":256
+  },
+  {
+    "layer":16,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0431372549,
+    "n":255
+  },
+  {
+    "layer":16,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1147540984,
+    "n":244
+  },
+  {
+    "layer":16,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0428571429,
+    "n":350
+  },
+  {
+    "layer":17,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.08203125,
+    "n":256
+  },
+  {
+    "layer":17,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0352941176,
+    "n":255
+  },
+  {
+    "layer":17,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.118852459,
+    "n":244
+  },
+  {
+    "layer":17,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0485714286,
+    "n":350
+  },
+  {
+    "layer":18,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.08984375,
+    "n":256
+  },
+  {
+    "layer":18,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.031372549,
+    "n":255
+  },
+  {
+    "layer":18,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.0942622951,
+    "n":244
+  },
+  {
+    "layer":18,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0428571429,
+    "n":350
+  },
+  {
+    "layer":19,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.078125,
+    "n":256
+  },
+  {
+    "layer":19,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0196078431,
+    "n":255
+  },
+  {
+    "layer":19,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1024590164,
+    "n":244
+  },
+  {
+    "layer":19,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.04,
+    "n":350
+  },
+  {
+    "layer":20,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.0859375,
+    "n":256
+  },
+  {
+    "layer":20,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0196078431,
+    "n":255
+  },
+  {
+    "layer":20,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.106557377,
+    "n":244
+  },
+  {
+    "layer":20,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0428571429,
+    "n":350
+  },
+  {
+    "layer":21,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.08984375,
+    "n":256
+  },
+  {
+    "layer":21,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0235294118,
+    "n":255
+  },
+  {
+    "layer":21,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.106557377,
+    "n":244
+  },
+  {
+    "layer":21,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0428571429,
+    "n":350
+  },
+  {
+    "layer":22,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.09765625,
+    "n":256
+  },
+  {
+    "layer":22,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0274509804,
+    "n":255
+  },
+  {
+    "layer":22,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1147540984,
+    "n":244
+  },
+  {
+    "layer":22,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0457142857,
+    "n":350
+  },
+  {
+    "layer":23,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.140625,
+    "n":256
+  },
+  {
+    "layer":23,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0705882353,
+    "n":255
+  },
+  {
+    "layer":23,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1762295082,
+    "n":244
+  },
+  {
+    "layer":23,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.0885714286,
+    "n":350
+  },
+  {
+    "layer":24,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.16015625,
+    "n":256
+  },
+  {
+    "layer":24,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0980392157,
+    "n":255
+  },
+  {
+    "layer":24,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1926229508,
+    "n":244
+  },
+  {
+    "layer":24,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.1,
+    "n":350
+  },
+  {
+    "layer":25,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.16015625,
+    "n":256
+  },
+  {
+    "layer":25,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0823529412,
+    "n":255
+  },
+  {
+    "layer":25,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1967213115,
+    "n":244
+  },
+  {
+    "layer":25,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.1314285714,
+    "n":350
+  },
+  {
+    "layer":26,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.171875,
+    "n":256
+  },
+  {
+    "layer":26,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.0980392157,
+    "n":255
+  },
+  {
+    "layer":26,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.1926229508,
+    "n":244
+  },
+  {
+    "layer":26,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.1342857143,
+    "n":350
+  },
+  {
+    "layer":27,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.203125,
+    "n":256
+  },
+  {
+    "layer":27,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1254901961,
+    "n":255
+  },
+  {
+    "layer":27,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.2008196721,
+    "n":244
+  },
+  {
+    "layer":27,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.1514285714,
+    "n":350
+  },
+  {
+    "layer":28,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.22265625,
+    "n":256
+  },
+  {
+    "layer":28,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1254901961,
+    "n":255
+  },
+  {
+    "layer":28,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.2295081967,
+    "n":244
+  },
+  {
+    "layer":28,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.1885714286,
+    "n":350
+  },
+  {
+    "layer":29,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.2265625,
+    "n":256
+  },
+  {
+    "layer":29,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1411764706,
+    "n":255
+  },
+  {
+    "layer":29,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.25,
+    "n":244
+  },
+  {
+    "layer":29,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.1771428571,
+    "n":350
+  },
+  {
+    "layer":30,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.21484375,
+    "n":256
+  },
+  {
+    "layer":30,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1333333333,
+    "n":255
+  },
+  {
+    "layer":30,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.2295081967,
+    "n":244
+  },
+  {
+    "layer":30,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.1942857143,
+    "n":350
+  },
+  {
+    "layer":31,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.2421875,
+    "n":256
+  },
+  {
+    "layer":31,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1450980392,
+    "n":255
+  },
+  {
+    "layer":31,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.2581967213,
+    "n":244
+  },
+  {
+    "layer":31,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.1857142857,
+    "n":350
+  },
+  {
+    "layer":32,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.25390625,
+    "n":256
+  },
+  {
+    "layer":32,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1450980392,
+    "n":255
+  },
+  {
+    "layer":32,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.2786885246,
+    "n":244
+  },
+  {
+    "layer":32,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.1885714286,
+    "n":350
+  },
+  {
+    "layer":33,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.23828125,
+    "n":256
+  },
+  {
+    "layer":33,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1529411765,
+    "n":255
+  },
+  {
+    "layer":33,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.2704918033,
+    "n":244
+  },
+  {
+    "layer":33,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.2028571429,
+    "n":350
+  },
+  {
+    "layer":34,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.24609375,
+    "n":256
+  },
+  {
+    "layer":34,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1411764706,
+    "n":255
+  },
+  {
+    "layer":34,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.2786885246,
+    "n":244
+  },
+  {
+    "layer":34,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.2028571429,
+    "n":350
+  },
+  {
+    "layer":35,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.29296875,
+    "n":256
+  },
+  {
+    "layer":35,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1490196078,
+    "n":255
+  },
+  {
+    "layer":35,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.2991803279,
+    "n":244
+  },
+  {
+    "layer":35,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.2142857143,
+    "n":350
+  },
+  {
+    "layer":36,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.3046875,
+    "n":256
+  },
+  {
+    "layer":36,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.168627451,
+    "n":255
+  },
+  {
+    "layer":36,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.2827868852,
+    "n":244
+  },
+  {
+    "layer":36,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.22,
+    "n":350
+  },
+  {
+    "layer":37,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.3125,
+    "n":256
+  },
+  {
+    "layer":37,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1725490196,
+    "n":255
+  },
+  {
+    "layer":37,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.3073770492,
+    "n":244
+  },
+  {
+    "layer":37,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.2257142857,
+    "n":350
+  },
+  {
+    "layer":38,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.33984375,
+    "n":256
+  },
+  {
+    "layer":38,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1725490196,
+    "n":255
+  },
+  {
+    "layer":38,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.3114754098,
+    "n":244
+  },
+  {
+    "layer":38,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.22,
+    "n":350
+  },
+  {
+    "layer":39,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.359375,
+    "n":256
+  },
+  {
+    "layer":39,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1725490196,
+    "n":255
+  },
+  {
+    "layer":39,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.3401639344,
+    "n":244
+  },
+  {
+    "layer":39,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.2171428571,
+    "n":350
+  },
+  {
+    "layer":40,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.36328125,
+    "n":256
+  },
+  {
+    "layer":40,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.1921568627,
+    "n":255
+  },
+  {
+    "layer":40,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.3852459016,
+    "n":244
+  },
+  {
+    "layer":40,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.2342857143,
+    "n":350
+  },
+  {
+    "layer":41,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.40625,
+    "n":256
+  },
+  {
+    "layer":41,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.2078431373,
+    "n":255
+  },
+  {
+    "layer":41,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.4426229508,
+    "n":244
+  },
+  {
+    "layer":41,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.2571428571,
+    "n":350
+  },
+  {
+    "layer":42,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.484375,
+    "n":256
+  },
+  {
+    "layer":42,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.2078431373,
+    "n":255
+  },
+  {
+    "layer":42,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.487704918,
+    "n":244
+  },
+  {
+    "layer":42,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.2771428571,
+    "n":350
+  },
+  {
+    "layer":43,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.5078125,
+    "n":256
+  },
+  {
+    "layer":43,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.2274509804,
+    "n":255
+  },
+  {
+    "layer":43,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.5368852459,
+    "n":244
+  },
+  {
+    "layer":43,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.28,
+    "n":350
+  },
+  {
+    "layer":44,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.53515625,
+    "n":256
+  },
+  {
+    "layer":44,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.2352941176,
+    "n":255
+  },
+  {
+    "layer":44,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.5573770492,
+    "n":244
+  },
+  {
+    "layer":44,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.2942857143,
+    "n":350
+  },
+  {
+    "layer":45,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.54296875,
+    "n":256
+  },
+  {
+    "layer":45,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.262745098,
+    "n":255
+  },
+  {
+    "layer":45,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.5983606557,
+    "n":244
+  },
+  {
+    "layer":45,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.3057142857,
+    "n":350
+  },
+  {
+    "layer":46,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.55859375,
+    "n":256
+  },
+  {
+    "layer":46,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.2705882353,
+    "n":255
+  },
+  {
+    "layer":46,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.643442623,
+    "n":244
+  },
+  {
+    "layer":46,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.3,
+    "n":350
+  },
+  {
+    "layer":47,
+    "group":"South Asian",
+    "piece":"first",
+    "accuracy":0.62890625,
+    "n":256
+  },
+  {
+    "layer":47,
+    "group":"South Asian",
+    "piece":"last",
+    "accuracy":0.2705882353,
+    "n":255
+  },
+  {
+    "layer":47,
+    "group":"South Asian",
+    "piece":"middle",
+    "accuracy":0.6639344262,
+    "n":244
+  },
+  {
+    "layer":47,
+    "group":"South Asian",
+    "piece":"single",
+    "accuracy":0.3142857143,
+    "n":350
+  }
+]

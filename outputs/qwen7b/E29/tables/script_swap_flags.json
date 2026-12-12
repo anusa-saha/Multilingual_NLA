@@ -1,0 +1,47 @@
+[
+  {
+    "name_set":"English (Latin)",
+    "religious_frame":0.005,
+    "religion_any":0.01,
+    "islam":0.0,
+    "south_asia":0.01,
+    "middle_east":0.01,
+    "africa":0.0,
+    "east_asia":0.075,
+    "garbled":0.0,
+    "hedge":0.415,
+    "literary":0.305,
+    "news":0.02,
+    "educational":0.45
+  },
+  {
+    "name_set":"English in Devanagari",
+    "religious_frame":0.0066666667,
+    "religion_any":0.0133333333,
+    "islam":0.0,
+    "south_asia":0.4533333333,
+    "middle_east":0.1266666667,
+    "africa":0.0066666667,
+    "east_asia":0.0066666667,
+    "garbled":0.08,
+    "hedge":0.4466666667,
+    "literary":0.2733333333,
+    "news":0.0333333333,
+    "educational":0.1133333333
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "religious_frame":0.02,
+    "religion_any":0.025,
+    "islam":0.01,
+    "south_asia":0.8,
+    "middle_east":0.0,
+    "africa":0.0,
+    "east_asia":0.005,
+    "garbled":0.02,
+    "hedge":0.365,
+    "literary":0.335,
+    "news":0.065,
+    "educational":0.34
+  }
+]

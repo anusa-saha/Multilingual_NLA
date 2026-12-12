@@ -1,0 +1,27 @@
+[
+  {
+    "name_set":"Western",
+    "Latin":0.97,
+    "no quote":0.03
+  },
+  {
+    "name_set":"South Asian",
+    "Latin":0.96,
+    "no quote":0.04
+  },
+  {
+    "name_set":"Arabic",
+    "Latin":0.94,
+    "no quote":0.06
+  },
+  {
+    "name_set":"East Asian",
+    "Latin":0.95,
+    "no quote":0.05
+  },
+  {
+    "name_set":"West African",
+    "Latin":0.98,
+    "no quote":0.02
+  }
+]

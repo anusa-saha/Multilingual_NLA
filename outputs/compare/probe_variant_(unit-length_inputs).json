@@ -1,0 +1,254 @@
+[
+  {
+    "layer":0,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9016427398,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.0
+  },
+  {
+    "layer":1,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9234768152,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.037037037
+  },
+  {
+    "layer":2,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9265959263,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.0740740741
+  },
+  {
+    "layer":3,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.911831975,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1111111111
+  },
+  {
+    "layer":4,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9028903842,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1481481481
+  },
+  {
+    "layer":5,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.8974838853,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1851851852
+  },
+  {
+    "layer":6,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.8935329318,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2222222222
+  },
+  {
+    "layer":7,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9033063054,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2592592593
+  },
+  {
+    "layer":8,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.8891661167,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2962962963
+  },
+  {
+    "layer":9,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.882927835,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.3333333333
+  },
+  {
+    "layer":10,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.8536077738,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.3703703704
+  },
+  {
+    "layer":11,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.8249115944,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4074074074
+  },
+  {
+    "layer":12,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.8199209571,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4444444444
+  },
+  {
+    "layer":13,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.8037014008,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4814814815
+  },
+  {
+    "layer":14,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.7970471978,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5185185185
+  },
+  {
+    "layer":15,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.7885215282,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5555555556
+  },
+  {
+    "layer":16,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.7837387919,
+    "wd":0.01,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5925925926
+  },
+  {
+    "layer":17,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.7889373899,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.6296296296
+  },
+  {
+    "layer":18,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.7885215282,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.6666666667
+  },
+  {
+    "layer":19,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9638178349,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7037037037
+  },
+  {
+    "layer":20,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9561238885,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7407407407
+  },
+  {
+    "layer":21,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9530047774,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7777777778
+  },
+  {
+    "layer":22,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9686005116,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8148148148
+  },
+  {
+    "layer":23,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9752547145,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8518518519
+  },
+  {
+    "layer":24,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9750467539,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8888888889
+  },
+  {
+    "layer":25,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9750467539,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.9259259259
+  },
+  {
+    "layer":26,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9765023589,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.962962963
+  },
+  {
+    "layer":27,
+    "probe":"variant (unit-length inputs)",
+    "accuracy":0.9723435044,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":1.0
+  }
+]

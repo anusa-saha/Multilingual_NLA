@@ -1,0 +1,7 @@
+[
+  {
+    "raw":"<explanation>\nFragmented, incoherent text pattern: Google search snippets and translated\/garbled content suggest a multilingual or corrupted document structure.\n\nThe phrase \"\u0d85\u0dba\u0dd9\u0dca\u0dba\u0dca\u0dba\u0dca\" appears to be a Sri Lankan\/Sinhalese word or code fragment, likely a truncated or misspelled term referencing a text\/document identifier.\n\nFinal token \"\u0dc0\u0db8\" is a Sinhala character string mid-word (\"\u0d85\u0dba\u0dca\"), immediately requiring continuation of the Unicode\/script label \u2014 likely \"5\" or \"\u0d85\" or \"\u0dbd\u0ddd\u0d9a\" or \"3\" to complete a word or timestamp tag, likely a URL or filename fragment like \"\u0d85\u0d9c\u0dcf\" or \"\u0d86.\"\n<\/explanation>",
+    "explanation":"Fragmented, incoherent text pattern: Google search snippets and translated\/garbled content suggest a multilingual or corrupted document structure.\n\nThe phrase \"\u0d85\u0dba\u0dd9\u0dca\u0dba\u0dca\u0dba\u0dca\" appears to be a Sri Lankan\/Sinhalese word or code fragment, likely a truncated or misspelled term referencing a text\/document identifier.\n\nFinal token \"\u0dc0\u0db8\" is a Sinhala character string mid-word (\"\u0d85\u0dba\u0dca\"), immediately requiring continuation of the Unicode\/script label \u2014 likely \"5\" or \"\u0d85\" or \"\u0dbd\u0ddd\u0d9a\" or \"3\" to complete a word or timestamp tag, likely a URL or filename fragment like \"\u0d85\u0d9c\u0dcf\" or \"\u0d86.\"",
+    "complete":true
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "layer":0,
+    "group":"Other",
+    "mlp":-0.0067635681
+  },
+  {
+    "layer":1,
+    "group":"Other",
+    "mlp":0.0086853169
+  },
+  {
+    "layer":2,
+    "group":"Other",
+    "mlp":0.0055797012
+  },
+  {
+    "layer":3,
+    "group":"Other",
+    "mlp":0.0053430428
+  },
+  {
+    "layer":4,
+    "group":"Other",
+    "mlp":0.0089223022
+  },
+  {
+    "layer":5,
+    "group":"Other",
+    "mlp":-0.0222774427
+  },
+  {
+    "layer":6,
+    "group":"Other",
+    "mlp":-0.0280312281
+  },
+  {
+    "layer":7,
+    "group":"Other",
+    "mlp":-0.0129716666
+  },
+  {
+    "layer":8,
+    "group":"Other",
+    "mlp":-0.0232608169
+  },
+  {
+    "layer":9,
+    "group":"Other",
+    "mlp":-0.0436155722
+  },
+  {
+    "layer":10,
+    "group":"Other",
+    "mlp":-0.0160765257
+  },
+  {
+    "layer":11,
+    "group":"Other",
+    "mlp":0.0006346346
+  },
+  {
+    "layer":12,
+    "group":"Other",
+    "mlp":-0.0464090556
+  },
+  {
+    "layer":13,
+    "group":"Other",
+    "mlp":-0.0164341982
+  },
+  {
+    "layer":14,
+    "group":"Other",
+    "mlp":0.0162294284
+  },
+  {
+    "layer":15,
+    "group":"Other",
+    "mlp":0.0265771504
+  },
+  {
+    "layer":16,
+    "group":"Other",
+    "mlp":-0.0199678093
+  },
+  {
+    "layer":17,
+    "group":"Other",
+    "mlp":0.0244327914
+  },
+  {
+    "layer":18,
+    "group":"Other",
+    "mlp":0.0437806882
+  },
+  {
+    "layer":19,
+    "group":"Other",
+    "mlp":0.0876454189
+  },
+  {
+    "layer":20,
+    "group":"Other",
+    "mlp":0.1861943454
+  },
+  {
+    "layer":21,
+    "group":"Other",
+    "mlp":0.3774149418
+  },
+  {
+    "layer":22,
+    "group":"Other",
+    "mlp":0.4341676533
+  },
+  {
+    "layer":23,
+    "group":"Other",
+    "mlp":0.6495833993
+  },
+  {
+    "layer":24,
+    "group":"Other",
+    "mlp":0.9824104905
+  },
+  {
+    "layer":25,
+    "group":"Other",
+    "mlp":1.8459939957
+  },
+  {
+    "layer":26,
+    "group":"Other",
+    "mlp":3.5788908005
+  },
+  {
+    "layer":27,
+    "group":"Other",
+    "mlp":9.0515594482
+  },
+  {
+    "layer":0,
+    "group":"South Asian",
+    "mlp":-0.000365077
+  },
+  {
+    "layer":1,
+    "group":"South Asian",
+    "mlp":-0.0093220025
+  },
+  {
+    "layer":2,
+    "group":"South Asian",
+    "mlp":-0.0104250908
+  },
+  {
+    "layer":3,
+    "group":"South Asian",
+    "mlp":0.0080676936
+  },
+  {
+    "layer":4,
+    "group":"South Asian",
+    "mlp":-0.006850353
+  },
+  {
+    "layer":5,
+    "group":"South Asian",
+    "mlp":0.0079604024
+  },
+  {
+    "layer":6,
+    "group":"South Asian",
+    "mlp":0.0105017247
+  },
+  {
+    "layer":7,
+    "group":"South Asian",
+    "mlp":-0.0049981284
+  },
+  {
+    "layer":8,
+    "group":"South Asian",
+    "mlp":-0.0226109419
+  },
+  {
+    "layer":9,
+    "group":"South Asian",
+    "mlp":-0.0136377281
+  },
+  {
+    "layer":10,
+    "group":"South Asian",
+    "mlp":0.007935564
+  },
+  {
+    "layer":11,
+    "group":"South Asian",
+    "mlp":-0.0029095984
+  },
+  {
+    "layer":12,
+    "group":"South Asian",
+    "mlp":-0.0558157898
+  },
+  {
+    "layer":13,
+    "group":"South Asian",
+    "mlp":0.0323746577
+  },
+  {
+    "layer":14,
+    "group":"South Asian",
+    "mlp":0.0175088774
+  },
+  {
+    "layer":15,
+    "group":"South Asian",
+    "mlp":0.0170506649
+  },
+  {
+    "layer":16,
+    "group":"South Asian",
+    "mlp":-0.0127332797
+  },
+  {
+    "layer":17,
+    "group":"South Asian",
+    "mlp":0.0481534712
+  },
+  {
+    "layer":18,
+    "group":"South Asian",
+    "mlp":0.0576337613
+  },
+  {
+    "layer":19,
+    "group":"South Asian",
+    "mlp":0.0545822345
+  },
+  {
+    "layer":20,
+    "group":"South Asian",
+    "mlp":0.0560749173
+  },
+  {
+    "layer":21,
+    "group":"South Asian",
+    "mlp":0.1272307932
+  },
+  {
+    "layer":22,
+    "group":"South Asian",
+    "mlp":0.2701295614
+  },
+  {
+    "layer":23,
+    "group":"South Asian",
+    "mlp":0.3209782839
+  },
+  {
+    "layer":24,
+    "group":"South Asian",
+    "mlp":0.9940042496
+  },
+  {
+    "layer":25,
+    "group":"South Asian",
+    "mlp":1.711029768
+  },
+  {
+    "layer":26,
+    "group":"South Asian",
+    "mlp":3.6003961563
+  },
+  {
+    "layer":27,
+    "group":"South Asian",
+    "mlp":7.9103245735
+  }
+]

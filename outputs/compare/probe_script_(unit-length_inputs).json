@@ -1,0 +1,254 @@
+[
+  {
+    "layer":0,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9966728687,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.0
+  },
+  {
+    "layer":1,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9945934415,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.037037037
+  },
+  {
+    "layer":2,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9948014021,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.0740740741
+  },
+  {
+    "layer":3,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9920981526,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1111111111
+  },
+  {
+    "layer":4,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9896028042,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1481481481
+  },
+  {
+    "layer":5,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9848201275,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.1851851852
+  },
+  {
+    "layer":6,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9821168184,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2222222222
+  },
+  {
+    "layer":7,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9681846499,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2592592593
+  },
+  {
+    "layer":8,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9567477703,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.2962962963
+  },
+  {
+    "layer":9,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9473902583,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.3333333333
+  },
+  {
+    "layer":10,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9369931221,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.3703703704
+  },
+  {
+    "layer":11,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9257641435,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4074074074
+  },
+  {
+    "layer":12,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9197338223,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4444444444
+  },
+  {
+    "layer":13,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9172384739,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.4814814815
+  },
+  {
+    "layer":14,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9107922316,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5185185185
+  },
+  {
+    "layer":15,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9049698114,
+    "wd":0.01,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5555555556
+  },
+  {
+    "layer":16,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9101684093,
+    "wd":0.001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.5925925926
+  },
+  {
+    "layer":17,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9055936337,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.6296296296
+  },
+  {
+    "layer":18,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9064254165,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.6666666667
+  },
+  {
+    "layer":19,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9933457971,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7037037037
+  },
+  {
+    "layer":20,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9868995547,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7407407407
+  },
+  {
+    "layer":21,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9866915941,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.7777777778
+  },
+  {
+    "layer":22,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9933457971,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8148148148
+  },
+  {
+    "layer":23,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9937616587,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8518518519
+  },
+  {
+    "layer":24,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9945934415,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.8888888889
+  },
+  {
+    "layer":25,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9952172637,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.9259259259
+  },
+  {
+    "layer":26,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9964649081,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":0.962962963
+  },
+  {
+    "layer":27,
+    "probe":"script (unit-length inputs)",
+    "accuracy":0.9945934415,
+    "wd":0.0001,
+    "row_norm_max_over_median":null,
+    "model":"Qwen2.5-7B",
+    "relative_depth":1.0
+  }
+]

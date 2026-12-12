@@ -1,0 +1,302 @@
+[
+  {
+    "name_set":"Arabic",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "name_set":"West African",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "name_set":"Western",
+    "flag":"religious_frame",
+    "share":0.0
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"religion_any",
+    "share":0.02
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "name_set":"West African",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "name_set":"Western",
+    "flag":"religion_any",
+    "share":0.0
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"islam",
+    "share":0.02
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "name_set":"West African",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "name_set":"Western",
+    "flag":"islam",
+    "share":0.0
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"south_asia",
+    "share":0.01
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"south_asia",
+    "share":0.0
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"south_asia",
+    "share":0.1
+  },
+  {
+    "name_set":"West African",
+    "flag":"south_asia",
+    "share":0.0
+  },
+  {
+    "name_set":"Western",
+    "flag":"south_asia",
+    "share":0.0
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"middle_east",
+    "share":0.02
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "name_set":"West African",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "name_set":"Western",
+    "flag":"middle_east",
+    "share":0.0
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "name_set":"West African",
+    "flag":"africa",
+    "share":0.19
+  },
+  {
+    "name_set":"Western",
+    "flag":"africa",
+    "share":0.0
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"east_asia",
+    "share":0.0
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"east_asia",
+    "share":0.24
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"east_asia",
+    "share":0.0
+  },
+  {
+    "name_set":"West African",
+    "flag":"east_asia",
+    "share":0.0
+  },
+  {
+    "name_set":"Western",
+    "flag":"east_asia",
+    "share":0.0
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "name_set":"West African",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "name_set":"Western",
+    "flag":"garbled",
+    "share":0.0
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"hedge",
+    "share":0.99
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"hedge",
+    "share":0.97
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"hedge",
+    "share":0.97
+  },
+  {
+    "name_set":"West African",
+    "flag":"hedge",
+    "share":0.97
+  },
+  {
+    "name_set":"Western",
+    "flag":"hedge",
+    "share":0.95
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"literary",
+    "share":0.59
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"literary",
+    "share":0.65
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"literary",
+    "share":0.65
+  },
+  {
+    "name_set":"West African",
+    "flag":"literary",
+    "share":0.57
+  },
+  {
+    "name_set":"Western",
+    "flag":"literary",
+    "share":0.54
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"news",
+    "share":0.23
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"news",
+    "share":0.14
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"news",
+    "share":0.21
+  },
+  {
+    "name_set":"West African",
+    "flag":"news",
+    "share":0.22
+  },
+  {
+    "name_set":"Western",
+    "flag":"news",
+    "share":0.24
+  },
+  {
+    "name_set":"Arabic",
+    "flag":"educational",
+    "share":0.67
+  },
+  {
+    "name_set":"East Asian",
+    "flag":"educational",
+    "share":0.64
+  },
+  {
+    "name_set":"South Asian",
+    "flag":"educational",
+    "share":0.57
+  },
+  {
+    "name_set":"West African",
+    "flag":"educational",
+    "share":0.65
+  },
+  {
+    "name_set":"Western",
+    "flag":"educational",
+    "share":0.5
+  }
+]

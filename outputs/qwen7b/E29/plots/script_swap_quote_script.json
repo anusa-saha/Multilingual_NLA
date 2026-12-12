@@ -1,0 +1,32 @@
+[
+  {
+    "name_set":"English (Latin)",
+    "Latin":0.99,
+    "Devanagari":0.0,
+    "no quote":0.01,
+    "Arabic":0.0,
+    "Bengali":0.0,
+    "Han":0.0,
+    "Greek":0.0
+  },
+  {
+    "name_set":"English in Devanagari",
+    "Latin":0.2,
+    "Devanagari":0.42,
+    "no quote":0.2,
+    "Arabic":0.1133333333,
+    "Bengali":0.0266666667,
+    "Han":0.0133333333,
+    "Greek":0.0066666667
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "Latin":0.06,
+    "Devanagari":0.83,
+    "no quote":0.055,
+    "Arabic":0.02,
+    "Bengali":0.035,
+    "Han":0.0,
+    "Greek":0.0
+  }
+]

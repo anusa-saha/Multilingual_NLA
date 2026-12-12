@@ -1,0 +1,57 @@
+[
+  {
+    "name_set":"Western",
+    "English":0.83,
+    "none":0.12,
+    "Japanese":0.0,
+    "Arabic":0.01,
+    "Chinese":0.02,
+    "Sinhala":0.0,
+    "Bengali":0.01,
+    "Indonesian":0.0
+  },
+  {
+    "name_set":"South Asian",
+    "English":0.4,
+    "none":0.37,
+    "Japanese":0.0,
+    "Arabic":0.04,
+    "Chinese":0.0,
+    "Sinhala":0.1,
+    "Bengali":0.05,
+    "Indonesian":0.0
+  },
+  {
+    "name_set":"Arabic",
+    "English":0.58,
+    "none":0.18,
+    "Japanese":0.0,
+    "Arabic":0.2,
+    "Chinese":0.0,
+    "Sinhala":0.02,
+    "Bengali":0.02,
+    "Indonesian":0.0
+  },
+  {
+    "name_set":"East Asian",
+    "English":0.43,
+    "none":0.06,
+    "Japanese":0.28,
+    "Arabic":0.0,
+    "Chinese":0.14,
+    "Sinhala":0.0,
+    "Bengali":0.0,
+    "Indonesian":0.05
+  },
+  {
+    "name_set":"West African",
+    "English":0.79,
+    "none":0.18,
+    "Japanese":0.0,
+    "Arabic":0.01,
+    "Chinese":0.0,
+    "Sinhala":0.0,
+    "Bengali":0.0,
+    "Indonesian":0.0
+  }
+]

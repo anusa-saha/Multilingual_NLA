@@ -1,0 +1,355 @@
+[05:02:18] gemma12b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[05:02:27] gemma12b: start S00.acts [base]
+[05:07:48] gemma12b: done  S00.acts in 321s
+[05:07:57] gemma12b: explaining 6200 rows in 1 plain jobs, 0 special jobs
+[05:28:34] gemma12b:   6200 rows in 1237s
+[05:30:50] gemma12b: scoring 1 jobs
+[05:33:23] gemma12b: start S00.analyze [cpu]
+[05:33:32] gemma12b: done  S00.analyze in 9s
+[05:33:32] gemma12b: start E09.jobs [cpu]
+[05:33:36] gemma12b: done  E09.jobs in 4s
+[05:33:36] gemma12b: start E10.jobs [cpu]
+[05:33:54] gemma12b: done  E10.jobs in 18s
+[05:33:54] gemma12b: start E13.analyze [cpu]
+[05:34:55] gemma12b: done  E13.analyze in 61s
+[05:34:55] gemma12b: start E14.analyze [cpu]
+[05:36:26] gemma12b: done  E14.analyze in 91s
+[05:36:26] gemma12b: start E15.jobs [cpu]
+[05:37:35] gemma12b: done  E15.jobs in 69s
+[05:37:35] gemma12b: start E16.jobs [cpu]
+[05:37:44] gemma12b: done  E16.jobs in 10s
+[05:37:44] gemma12b: start E19.analyze [cpu]
+[06:35:57] gemma12b: done  E19.analyze in 3492s
+[06:35:57] gemma12b: start E20.analyze [cpu]
+[06:35:59] gemma12b: done  E20.analyze in 2s
+[06:35:59] gemma12b: start E25.jobs [cpu]
+[06:36:02] gemma12b: done  E25.jobs in 3s
+[06:36:02] gemma12b: start E26.jobs [cpu]
+[06:36:03] gemma12b: done  E26.jobs in 1s
+[06:36:03] gemma12b: start E27.jobs [cpu]
+[06:36:22] gemma12b: done  E27.jobs in 19s
+[06:36:22] gemma12b: start E30.jobs [cpu]
+[06:36:22] gemma12b: done  E30.jobs in 0s
+[06:36:22] gemma12b: start E35.analyze [cpu]
+[06:36:37] gemma12b: done  E35.analyze in 14s
+[06:36:37] gemma12b: start E36.jobs [cpu]
+[06:37:10] gemma12b: done  E36.jobs in 34s
+[06:37:10] gemma12b: start E37.analyze [cpu]
+[06:38:15] gemma12b: FAILED E37.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/av_mech.py", line 128, in analyze
+    share = pd.DataFrame({"script": vs[top]}).value_counts(normalize=True).rename("top_changed").reset_index()
+                                    ~~^^^^^
+IndexError: index 262162 is out of bounds for axis 0 with size 262145
+
+[06:38:15] gemma12b: start E42.edits [ar]
+[06:43:16] gemma12b: done  E42.edits in 300s
+[06:43:16] gemma12b: start E43.integrated [ar]
+[07:33:16] gemma12b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[07:33:16] gemma12b: start E37.analyze [cpu]
+[07:47:33] gemma12b: experiments: S00, E34
+[07:47:42] gemma12b: start E34.feature_attr [av]
+[07:47:50] gemma12b: done  E34.feature_attr in 9s
+[07:47:50] gemma12b: start E34.analyze_features [cpu]
+[07:47:51] gemma12b: done  E34.analyze_features in 0s
+[08:02:39] gemma12b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[08:02:39] gemma12b: start E37.analyze [cpu]
+[08:03:34] gemma12b: done  E37.analyze in 55s
+[08:03:34] gemma12b: start E42.analyze [cpu]
+[08:03:35] gemma12b: done  E42.analyze in 1s
+[08:03:42] gemma12b: start E01.acts [base]
+[08:05:31] gemma12b: done  E01.acts in 109s
+[08:05:31] gemma12b: start E06.acts [base]
+[08:09:36] gemma12b: done  E06.acts in 245s
+[08:09:36] gemma12b: start E18.lape [base]
+[08:13:58] gemma12b: done  E18.lape in 261s
+[08:13:58] gemma12b: start E21.lens [base]
+[09:26:22] gemma12b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[09:26:37] gemma12b: explaining 24589 rows in 117 plain jobs, 17 special jobs
+[09:36:11] gemma12b:   2000 rows in 575s
+[09:44:24] gemma12b:   2000 rows in 493s
+[09:51:01] gemma12b:   1920 rows in 397s
+[09:58:04] gemma12b:   1920 rows in 423s
+[10:08:29] gemma12b:   2788 rows in 624s
+[10:23:39] gemma12b:   4100 rows in 910s
+[10:34:59] gemma12b:   3100 rows in 680s
+[10:42:16] gemma12b:   2000 rows in 437s
+[10:49:32] gemma12b:   1921 rows in 435s
+[10:59:05] gemma12b:   2840 rows in 573s
+[11:06:45] gemma12b:   E09/cfg_global_g0.5: 1000 rows in 460s
+[11:15:49] gemma12b:   E09/cfg_global_g1: 1000 rows in 544s
+[11:28:19] gemma12b:   E09/cfg_global_g2: 1000 rows in 750s
+[11:29:25] gemma12b:   E09/cfg_language_g1_arb_Latn: 100 rows in 66s
+[11:31:51] gemma12b:   E09/cfg_language_g1_ben_Beng: 100 rows in 146s
+[11:33:02] gemma12b:   E09/cfg_language_g1_eng_Latn: 100 rows in 71s
+[11:34:17] gemma12b:   E09/cfg_language_g1_hau_Latn: 100 rows in 75s
+[11:35:24] gemma12b:   E09/cfg_language_g1_hin_Deva: 100 rows in 67s
+[11:36:09] gemma12b:   E09/cfg_language_g1_hin_Latn: 100 rows in 45s
+[11:37:00] gemma12b:   E09/cfg_language_g1_sin_Sinh: 100 rows in 51s
+[11:38:14] gemma12b:   E09/cfg_language_g1_srp_Cyrl: 100 rows in 74s
+[11:39:11] gemma12b:   E09/cfg_language_g1_tam_Taml: 100 rows in 57s
+[11:40:05] gemma12b:   E09/cfg_language_g1_zho_Hans: 100 rows in 54s
+[11:40:22] gemma12b:   E25/mean_sample: 64 rows in 17s
+[11:40:40] gemma12b:   E25/zero_sample: 64 rows in 17s
+[11:41:38] gemma12b:   E26/language_mean_sample: 248 rows in 59s
+[11:42:37] gemma12b:   E30/prior_samples: 256 rows in 59s
+[11:44:07] gemma12b: scoring 135 jobs
+[12:01:22] gemma12b: start S00.analyze [cpu]
+[12:01:30] gemma12b: done  S00.analyze in 7s
+[12:01:30] gemma12b: start E01.analyze [cpu]
+[12:01:35] gemma12b: done  E01.analyze in 5s
+[12:01:35] gemma12b: start E05.analyze [cpu]
+[12:01:37] gemma12b: done  E05.analyze in 2s
+[12:01:37] gemma12b: start E06.analyze [cpu]
+[12:01:39] gemma12b: done  E06.analyze in 2s
+[12:01:39] gemma12b: start E09.analyze [cpu]
+[12:01:42] gemma12b: done  E09.analyze in 2s
+[12:01:42] gemma12b: start E10.analyze [cpu]
+[12:01:43] gemma12b: done  E10.analyze in 1s
+[12:01:43] gemma12b: start E14.analyze [cpu]
+[12:02:38] gemma12b: done  E14.analyze in 55s
+[12:02:38] gemma12b: start E15.analyze [cpu]
+[12:02:42] gemma12b: done  E15.analyze in 4s
+[12:02:42] gemma12b: start E16.analyze [cpu]
+[12:02:44] gemma12b: done  E16.analyze in 2s
+[12:02:44] gemma12b: start E18.analyze [cpu]
+[12:02:47] gemma12b: done  E18.analyze in 3s
+[12:02:47] gemma12b: start E18.sae_features [cpu]
+[12:03:00] gemma12b: done  E18.sae_features in 13s
+[12:03:00] gemma12b: start E25.analyze [cpu]
+[12:03:01] gemma12b: done  E25.analyze in 1s
+[12:03:01] gemma12b: start E26.analyze [cpu]
+[12:03:03] gemma12b: done  E26.analyze in 2s
+[12:03:03] gemma12b: start E27.analyze [cpu]
+[12:03:05] gemma12b: done  E27.analyze in 2s
+[12:03:05] gemma12b: start E30.analyze [cpu]
+[12:03:07] gemma12b: done  E30.analyze in 2s
+[12:03:07] gemma12b: start E35.analyze [cpu]
+[12:03:16] gemma12b: done  E35.analyze in 9s
+[12:03:16] gemma12b: start E36.analyze [cpu]
+[12:03:17] gemma12b: done  E36.analyze in 1s
+[12:03:17] gemma12b: start E42.edits [ar]
+[12:06:14] gemma12b: done  E42.edits in 177s
+[12:06:14] gemma12b: start E43.integrated [ar]
+[12:24:21] gemma12b: done  E43.integrated in 1087s
+[12:24:21] gemma12b: start E45.reconstruct [ar]
+[12:24:54] gemma12b: done  E45.reconstruct in 33s
+[12:24:54] gemma12b: start E42.analyze [cpu]
+[12:24:55] gemma12b: done  E42.analyze in 1s
+[12:24:55] gemma12b: start E43.analyze [cpu]
+[12:24:56] gemma12b: done  E43.analyze in 1s
+[12:25:05] gemma12b: start E02.acts [base]
+[12:25:10] gemma12b: done  E02.acts in 5s
+[12:25:10] gemma12b: start E03.acts [base]
+[12:25:29] gemma12b: done  E03.acts in 18s
+[12:25:29] gemma12b: start E21.lens [base]
+[13:29:44] gemma12b: done  E21.lens in 3855s
+[13:29:44] gemma12b: start E22.patch [base]
+[13:37:53] gemma12b: done  E22.patch in 489s
+[13:37:53] gemma12b: start E23.acts [base]
+[13:38:04] gemma12b: done  E23.acts in 11s
+[13:38:04] gemma12b: start E29.acts [base]
+[13:38:09] gemma12b: done  E29.acts in 5s
+[13:38:09] gemma12b: start E32.patch [base]
+[13:42:52] gemma12b: done  E32.patch in 283s
+[13:42:52] gemma12b: start E44.roundtrip [base]
+[14:10:59] gemma12b: experiments: S00, E01, E04, E08, E09, E10, E11, E12, E19, E21, E37
+[14:10:59] gemma12b: start E19.analyze [cpu]
+[14:21:19] gemma12b: done  E44.roundtrip in 2307s
+[14:21:19] gemma12b: start E45.patch [base]
+[14:28:50] gemma12b: done  E45.patch in 451s
+[14:28:50] gemma12b: start E01.acts [base]
+[14:29:16] gemma12b: done  E01.acts in 25s
+[14:29:16] gemma12b: start E01.analyze [cpu]
+[14:29:21] gemma12b: done  E01.analyze in 5s
+[14:29:21] gemma12b: start E19.analyze [cpu]
+[14:40:59] gemma12b: done  E19.analyze in 697s
+[14:40:59] gemma12b: start E21.analyze [cpu]
+[14:41:01] gemma12b: done  E21.analyze in 2s
+[14:41:01] gemma12b: start E22.analyze [cpu]
+[14:41:02] gemma12b: done  E22.analyze in 1s
+[14:41:02] gemma12b: start E24.analyze [cpu]
+[14:41:04] gemma12b: done  E24.analyze in 2s
+[14:41:04] gemma12b: start E37.analyze [cpu]
+[14:41:55] gemma12b: done  E37.analyze in 51s
+[14:41:55] gemma12b: start E44.analyze [cpu]
+[14:41:58] gemma12b: done  E44.analyze in 3s
+[14:41:58] gemma12b: start E45.analyze [cpu]
+[14:42:01] gemma12b: done  E45.analyze in 2s
+[14:42:01] gemma12b: start E04.bits [base]
+[14:42:55] gemma12b: done  E04.bits in 55s
+[14:42:56] gemma12b: start E04.analyze [cpu]
+[14:42:58] gemma12b: done  E04.analyze in 2s
+[14:43:07] gemma12b: start E31.scores [base_eager]
+[14:44:14] gemma12b: done  E31.scores in 67s
+[14:44:23] gemma12b: start E31.ablate [base]
+[14:44:40] gemma12b: done  E31.ablate in 17s
+[14:44:49] gemma12b: start E07.attribute [av]
+[14:46:55] gemma12b: done  E07.attribute in 126s
+[14:46:55] gemma12b: start E08.vectors [av]
+[14:47:36] gemma12b: done  E08.vectors in 41s
+[14:47:36] gemma12b: start E11.jobs [av]
+[14:47:51] gemma12b: done  E11.jobs in 15s
+[14:47:51] gemma12b: start E17.integrated [av]
+[14:55:21] gemma12b: done  E17.integrated in 450s
+[14:55:21] gemma12b: start E28.kl [av]
+[14:57:51] gemma12b: done  E28.kl in 149s
+[14:57:51] gemma12b: start E33.das [av]
+[15:11:53] gemma12b: done  E33.das in 843s
+[15:11:53] gemma12b: start E38.dla [av]
+[15:12:28] gemma12b: done  E38.dla in 34s
+[15:12:28] gemma12b: start E39.attribute [av]
+[15:17:10] gemma12b: done  E39.attribute in 282s
+[15:17:10] gemma12b: start E41.av_states [av]
+[15:18:01] gemma12b: done  E41.av_states in 51s
+[15:18:01] gemma12b: explaining 14244 rows in 80 plain jobs, 3 special jobs
+[15:23:09] gemma12b:   1950 rows in 307s
+[15:28:48] gemma12b:   1950 rows in 339s
+[15:34:55] gemma12b:   2150 rows in 367s
+[15:40:28] gemma12b:   2000 rows in 333s
+[15:48:12] gemma12b:   2650 rows in 465s
+[15:53:38] gemma12b:   1920 rows in 326s
+[15:57:51] gemma12b:   1624 rows in 253s
+[16:02:01] gemma12b:   E11/copy_oracle: 1000 rows in 250s
+[16:05:42] gemma12b:   E11/language_lexicon: 1000 rows in 221s
+[16:08:45] gemma12b:   E11/script_mask: 1000 rows in 184s
+[16:08:45] gemma12b: start E07.analyze [cpu]
+[16:08:49] gemma12b: done  E07.analyze in 3s
+[16:08:49] gemma12b: start E08.jobs [cpu]
+[16:08:54] gemma12b: done  E08.jobs in 5s
+[16:08:54] gemma12b: start E17.analyze [cpu]
+[16:08:54] gemma12b: done  E17.analyze in 1s
+[16:08:54] gemma12b: start E28.analyze [cpu]
+[16:08:57] gemma12b: done  E28.analyze in 2s
+[16:08:57] gemma12b: start E38.analyze [cpu]
+[16:09:00] gemma12b: done  E38.analyze in 3s
+[16:09:00] gemma12b: start E39.analyze [cpu]
+[16:09:01] gemma12b: done  E39.analyze in 1s
+[16:09:01] gemma12b: start E40.jobs [cpu]
+[16:09:02] gemma12b: done  E40.jobs in 1s
+[16:09:02] gemma12b: explaining 0 rows in 0 plain jobs, 26 special jobs
+[16:11:42] gemma12b:   E08/global_a0.05: 1000 rows in 160s
+[16:14:22] gemma12b:   E08/global_a0.1: 1000 rows in 160s
+[16:17:58] gemma12b:   E08/global_a0.2: 1000 rows in 215s
+[16:18:25] gemma12b:   E08/own_a0.05_ben_Beng: 100 rows in 28s
+[16:18:53] gemma12b:   E08/own_a0.05_hin_Deva: 100 rows in 27s
+[16:19:21] gemma12b:   E08/own_a0.05_sin_Sinh: 100 rows in 28s
+[16:19:49] gemma12b:   E08/own_a0.05_srp_Cyrl: 100 rows in 28s
+[16:20:16] gemma12b:   E08/own_a0.05_tam_Taml: 100 rows in 27s
+[16:20:44] gemma12b:   E08/own_a0.05_zho_Hans: 100 rows in 28s
+[16:21:12] gemma12b:   E08/own_a0.1_ben_Beng: 100 rows in 28s
+[16:21:39] gemma12b:   E08/own_a0.1_hin_Deva: 100 rows in 27s
+[16:22:07] gemma12b:   E08/own_a0.1_sin_Sinh: 100 rows in 28s
+[16:22:40] gemma12b:   E08/own_a0.1_srp_Cyrl: 100 rows in 33s
+[16:23:07] gemma12b:   E08/own_a0.1_tam_Taml: 100 rows in 28s
+[16:23:35] gemma12b:   E08/own_a0.1_zho_Hans: 100 rows in 28s
+[16:24:13] gemma12b:   E08/own_a0.2_ben_Beng: 100 rows in 38s
+[16:24:40] gemma12b:   E08/own_a0.2_hin_Deva: 100 rows in 28s
+[16:25:18] gemma12b:   E08/own_a0.2_sin_Sinh: 100 rows in 38s
+[16:25:56] gemma12b:   E08/own_a0.2_srp_Cyrl: 100 rows in 38s
+[16:26:34] gemma12b:   E08/own_a0.2_tam_Taml: 100 rows in 38s
+[16:27:08] gemma12b:   E08/own_a0.2_zho_Hans: 100 rows in 34s
+[16:29:52] gemma12b:   E40/language_heads_k10: 1000 rows in 164s
+[16:32:34] gemma12b:   E40/random_k10: 1000 rows in 163s
+[16:35:21] gemma12b:   E40/script_heads_k10: 1000 rows in 166s
+[16:38:05] gemma12b:   E40/script_heads_k20: 1000 rows in 164s
+[16:40:47] gemma12b:   E40/script_heads_k5: 1000 rows in 162s
+[16:40:56] gemma12b: start E41.compare [base]
+[16:42:40] gemma12b: done  E41.compare in 104s
+[16:42:40] gemma12b: start E41.analyze [cpu]
+[16:42:41] gemma12b: done  E41.analyze in 1s
+[16:44:15] gemma12b: scoring 109 jobs
+[16:55:38] gemma12b: start E02.analyze [cpu]
+[16:55:39] gemma12b: done  E02.analyze in 1s
+[16:55:39] gemma12b: start E03.analyze [cpu]
+[16:55:42] gemma12b: done  E03.analyze in 3s
+[16:55:42] gemma12b: start E08.analyze [cpu]
+[16:55:47] gemma12b: done  E08.analyze in 5s
+[16:55:47] gemma12b: start E11.analyze [cpu]
+[16:55:49] gemma12b: done  E11.analyze in 2s
+[16:55:49] gemma12b: start E12.jobs [cpu]
+[16:55:53] gemma12b: done  E12.jobs in 4s
+[16:55:53] gemma12b: start E23.analyze [cpu]
+[16:55:58] gemma12b: done  E23.analyze in 4s
+[16:55:58] gemma12b: start E29.analyze [cpu]
+[16:56:00] gemma12b: done  E29.analyze in 2s
+[16:56:00] gemma12b: start E31.analyze [cpu]
+[16:56:02] gemma12b: done  E31.analyze in 3s
+[16:56:02] gemma12b: start E32.analyze [cpu]
+[16:56:04] gemma12b: done  E32.analyze in 2s
+[16:56:04] gemma12b: start E33.analyze [cpu]
+[16:56:05] gemma12b: done  E33.analyze in 1s
+[16:56:05] gemma12b: start E40.analyze [cpu]
+[16:56:06] gemma12b: done  E40.analyze in 1s
+[16:56:15] gemma12b: explaining 4000 rows in 4 plain jobs, 0 special jobs
+[17:01:21] gemma12b:   2000 rows in 306s
+[17:06:28] gemma12b:   2000 rows in 307s
+[17:07:57] gemma12b: scoring 4 jobs
+[17:09:09] gemma12b: start E12.analyze [cpu]
+[17:09:15] gemma12b: done  E12.analyze in 6s
+[17:09:16] gemma12b: finished; failed steps: none; failed generation jobs: none
+[17:09:26] gemma12b: experiments: S00, E34
+[17:10:01] gemma12b: start E34.graphs [tracer]
+[17:10:01] gemma12b: FAILED E34.graphs
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/base_mech.py", line 419, in graphs
+    g = attribute(prompt, model, max_n_logits=10, desired_logit_prob=0.95, batch_size=C.TRACER_BATCH, max_feature_nodes=C.TRACER_NODES, offload="cpu")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/circuit_tracer/attribution/attribute.py", line 66, in attribute
+    return attribute_nnsight(
+           ^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/circuit_tracer/attribution/attribute_nnsight.py", line 95, in attribute
+    return _run_attribution(
+           ^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/circuit_tracer/attribution/attribute_nnsight.py", line 135, in _run_attribution
+    input_ids = model.ensure_tokenized(prompt)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/circuit_tracer/replacement_model/replacement_model_nnsight.py", line 459, in ensure_tokenized
+    assert tokens.size(0) >= 4 and torch.all(tokens[:4] == ignore_prefix), (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Input tokens should start with <bos><start_of_turn>user
+, but got Make sure your hand is as relaxed as possible while still hitting all the notes correctly - also try
+
+[17:10:02] gemma12b: finished; failed steps: ['E34.graphs']; failed generation jobs: none
+[17:20:45] gemma12b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[17:20:45] gemma12b: start E19.analyze [cpu]
+[17:33:11] gemma12b: experiments: S00, E34
+[17:33:42] gemma12b: done  E19.analyze in 777s
+[17:33:42] gemma12b: start E37.analyze [cpu]
+[17:34:33] gemma12b: done  E37.analyze in 51s
+[17:34:42] gemma12b: start E01.acts [base]
+[17:35:11] gemma12b: done  E01.acts in 29s
+[17:35:11] gemma12b: start E01.analyze [cpu]
+[17:35:16] gemma12b: done  E01.analyze in 5s
+[17:35:16] gemma12b: start E04.bits [base]
+[17:35:36] gemma12b: experiments: S00, E34
+[17:35:45] gemma12b: start E34.feature_attr [av]
+[17:35:55] gemma12b: done  E34.feature_attr in 10s
+[17:35:55] gemma12b: start E34.analyze_features [cpu]
+[17:35:56] gemma12b: done  E34.analyze_features in 1s
+[17:36:16] gemma12b: done  E04.bits in 60s
+[17:36:16] gemma12b: start E04.analyze [cpu]
+[17:36:18] gemma12b: done  E04.analyze in 2s
+[17:36:22] gemma12b: start E34.graphs [tracer]
+[17:36:36] gemma12b: start E11.jobs [av]
+[17:36:46] gemma12b: done  E11.jobs in 9s
+[17:36:46] gemma12b: explaining 0 rows in 0 plain jobs, 1 special jobs
+[17:40:54] gemma12b:   E11/script_mask: 1000 rows in 248s
+[17:42:57] gemma12b: start E42.edits [ar]
+[17:46:40] gemma12b: done  E42.edits in 223s
+[17:46:40] gemma12b: scoring 1 jobs
+[17:47:11] gemma12b: start E11.analyze [cpu]
+[17:47:14] gemma12b: done  E11.analyze in 2s
+[17:47:14] gemma12b: start E12.analyze [cpu]
+[17:47:32] gemma12b: done  E12.analyze in 19s
+[17:47:32] gemma12b: start E42.analyze [cpu]
+[17:47:35] gemma12b: done  E42.analyze in 3s
+[17:47:36] gemma12b: finished; failed steps: none; failed generation jobs: none
+[18:18:57] gemma12b: done  E34.graphs in 2555s
+[18:18:57] gemma12b: start E34.analyze_graphs [cpu]
+[18:19:02] gemma12b: done  E34.analyze_graphs in 5s
+[18:19:02] gemma12b: finished; failed steps: none; failed generation jobs: none

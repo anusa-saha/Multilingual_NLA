@@ -1,0 +1,12 @@
+[
+  {
+    "variant":"eng_Latn",
+    "passage_id":-1,
+    "token_index":-1,
+    "position":-1,
+    "token":null,
+    "input":"mean",
+    "decoding":"greedy",
+    "cond":"mean_greedy"
+  }
+]

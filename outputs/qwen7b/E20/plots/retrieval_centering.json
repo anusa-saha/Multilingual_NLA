@@ -1,0 +1,282 @@
+[
+  {
+    "centered":"raw",
+    "layer":0,
+    "top1":0.1103333295
+  },
+  {
+    "centered":"raw",
+    "layer":1,
+    "top1":0.1586666654
+  },
+  {
+    "centered":"raw",
+    "layer":2,
+    "top1":0.2426666627
+  },
+  {
+    "centered":"raw",
+    "layer":3,
+    "top1":0.3489999902
+  },
+  {
+    "centered":"raw",
+    "layer":4,
+    "top1":0.4173333269
+  },
+  {
+    "centered":"raw",
+    "layer":5,
+    "top1":0.4239999907
+  },
+  {
+    "centered":"raw",
+    "layer":6,
+    "top1":0.464666658
+  },
+  {
+    "centered":"raw",
+    "layer":7,
+    "top1":0.5253333274
+  },
+  {
+    "centered":"raw",
+    "layer":8,
+    "top1":0.5719999973
+  },
+  {
+    "centered":"raw",
+    "layer":9,
+    "top1":0.6389999934
+  },
+  {
+    "centered":"raw",
+    "layer":10,
+    "top1":0.6369999858
+  },
+  {
+    "centered":"raw",
+    "layer":11,
+    "top1":0.6556666565
+  },
+  {
+    "centered":"raw",
+    "layer":12,
+    "top1":0.6646666534
+  },
+  {
+    "centered":"raw",
+    "layer":13,
+    "top1":0.6993333146
+  },
+  {
+    "centered":"raw",
+    "layer":14,
+    "top1":0.6893333074
+  },
+  {
+    "centered":"raw",
+    "layer":15,
+    "top1":0.7056666372
+  },
+  {
+    "centered":"raw",
+    "layer":16,
+    "top1":0.6973333095
+  },
+  {
+    "centered":"raw",
+    "layer":17,
+    "top1":0.6946666374
+  },
+  {
+    "centered":"raw",
+    "layer":18,
+    "top1":0.6956666404
+  },
+  {
+    "centered":"raw",
+    "layer":19,
+    "top1":0.6556666432
+  },
+  {
+    "centered":"raw",
+    "layer":20,
+    "top1":0.6179999768
+  },
+  {
+    "centered":"raw",
+    "layer":21,
+    "top1":0.5866666488
+  },
+  {
+    "centered":"raw",
+    "layer":22,
+    "top1":0.5546666472
+  },
+  {
+    "centered":"raw",
+    "layer":23,
+    "top1":0.5896666479
+  },
+  {
+    "centered":"raw",
+    "layer":24,
+    "top1":0.5993333114
+  },
+  {
+    "centered":"raw",
+    "layer":25,
+    "top1":0.6219999777
+  },
+  {
+    "centered":"raw",
+    "layer":26,
+    "top1":0.5896666437
+  },
+  {
+    "centered":"raw",
+    "layer":27,
+    "top1":0.19233333
+  },
+  {
+    "centered":"language mean removed",
+    "layer":0,
+    "top1":0.5416666518
+  },
+  {
+    "centered":"language mean removed",
+    "layer":1,
+    "top1":0.6026666492
+  },
+  {
+    "centered":"language mean removed",
+    "layer":2,
+    "top1":0.7079999904
+  },
+  {
+    "centered":"language mean removed",
+    "layer":3,
+    "top1":0.7973333249
+  },
+  {
+    "centered":"language mean removed",
+    "layer":4,
+    "top1":0.8499999921
+  },
+  {
+    "centered":"language mean removed",
+    "layer":5,
+    "top1":0.8656666577
+  },
+  {
+    "centered":"language mean removed",
+    "layer":6,
+    "top1":0.8893333207
+  },
+  {
+    "centered":"language mean removed",
+    "layer":7,
+    "top1":0.9336666584
+  },
+  {
+    "centered":"language mean removed",
+    "layer":8,
+    "top1":0.9419999907
+  },
+  {
+    "centered":"language mean removed",
+    "layer":9,
+    "top1":0.9389999876
+  },
+  {
+    "centered":"language mean removed",
+    "layer":10,
+    "top1":0.9396666557
+  },
+  {
+    "centered":"language mean removed",
+    "layer":11,
+    "top1":0.9449999879
+  },
+  {
+    "centered":"language mean removed",
+    "layer":12,
+    "top1":0.9453333209
+  },
+  {
+    "centered":"language mean removed",
+    "layer":13,
+    "top1":0.9516666532
+  },
+  {
+    "centered":"language mean removed",
+    "layer":14,
+    "top1":0.9503333171
+  },
+  {
+    "centered":"language mean removed",
+    "layer":15,
+    "top1":0.9423333208
+  },
+  {
+    "centered":"language mean removed",
+    "layer":16,
+    "top1":0.9403333197
+  },
+  {
+    "centered":"language mean removed",
+    "layer":17,
+    "top1":0.9379999866
+  },
+  {
+    "centered":"language mean removed",
+    "layer":18,
+    "top1":0.9346666565
+  },
+  {
+    "centered":"language mean removed",
+    "layer":19,
+    "top1":0.9343333215
+  },
+  {
+    "centered":"language mean removed",
+    "layer":20,
+    "top1":0.9339999855
+  },
+  {
+    "centered":"language mean removed",
+    "layer":21,
+    "top1":0.922666649
+  },
+  {
+    "centered":"language mean removed",
+    "layer":22,
+    "top1":0.9203333139
+  },
+  {
+    "centered":"language mean removed",
+    "layer":23,
+    "top1":0.9156666497
+  },
+  {
+    "centered":"language mean removed",
+    "layer":24,
+    "top1":0.8919999828
+  },
+  {
+    "centered":"language mean removed",
+    "layer":25,
+    "top1":0.8679999749
+  },
+  {
+    "centered":"language mean removed",
+    "layer":26,
+    "top1":0.8806666374
+  },
+  {
+    "centered":"language mean removed",
+    "layer":27,
+    "top1":0.7109999736
+  }
+]

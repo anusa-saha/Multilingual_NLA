@@ -1,0 +1,394 @@
+[05:02:18] qwen7b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E34, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[05:02:24] qwen7b: start S00.acts [base]
+[05:07:43] qwen7b: done  S00.acts in 319s
+[05:07:49] qwen7b: explaining 6200 rows in 1 plain jobs, 0 special jobs
+[05:15:33] qwen7b:   6200 rows in 464s
+[05:15:37] qwen7b: scoring 1 jobs
+[05:17:52] qwen7b: start S00.analyze [cpu]
+[05:17:58] qwen7b: done  S00.analyze in 5s
+[05:17:58] qwen7b: start E09.jobs [cpu]
+[05:18:01] qwen7b: done  E09.jobs in 3s
+[05:18:01] qwen7b: start E13.analyze [cpu]
+[05:19:57] qwen7b: done  E13.analyze in 116s
+[05:19:57] qwen7b: start E14.analyze [cpu]
+[05:22:24] qwen7b: done  E14.analyze in 147s
+[05:22:24] qwen7b: start E15.jobs [cpu]
+[05:24:45] qwen7b: done  E15.jobs in 141s
+[05:24:45] qwen7b: start E16.jobs [cpu]
+[05:24:53] qwen7b: done  E16.jobs in 9s
+[05:24:53] qwen7b: start E19.analyze [cpu]
+[05:38:56] qwen7b: done  E19.analyze in 843s
+[05:38:56] qwen7b: start E20.analyze [cpu]
+[05:38:59] qwen7b: done  E20.analyze in 3s
+[05:38:59] qwen7b: start E25.jobs [cpu]
+[05:39:02] qwen7b: done  E25.jobs in 3s
+[05:39:02] qwen7b: start E26.jobs [cpu]
+[05:39:02] qwen7b: done  E26.jobs in 0s
+[05:39:02] qwen7b: start E27.jobs [cpu]
+[05:39:19] qwen7b: done  E27.jobs in 17s
+[05:39:19] qwen7b: start E30.jobs [cpu]
+[05:39:20] qwen7b: done  E30.jobs in 0s
+[05:39:20] qwen7b: start E35.analyze [cpu]
+[05:39:29] qwen7b: done  E35.analyze in 9s
+[05:39:29] qwen7b: start E36.jobs [cpu]
+[05:40:05] qwen7b: done  E36.jobs in 36s
+[05:40:05] qwen7b: start E37.analyze [cpu]
+[05:40:50] qwen7b: FAILED E37.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/av_mech.py", line 128, in analyze
+    share = pd.DataFrame({"script": vs[top]}).value_counts(normalize=True).rename("top_changed").reset_index()
+                                    ~~^^^^^
+IndexError: index 151815 is out of bounds for axis 0 with size 151665
+
+[05:40:51] qwen7b: start E42.edits [ar]
+[05:43:42] qwen7b: done  E42.edits in 171s
+[05:43:42] qwen7b: start E43.integrated [ar]
+[05:53:23] qwen7b: done  E43.integrated in 581s
+[05:53:23] qwen7b: start E45.reconstruct [ar]
+[05:53:50] qwen7b: done  E45.reconstruct in 26s
+[05:53:50] qwen7b: start E42.analyze [cpu]
+[05:53:52] qwen7b: done  E42.analyze in 2s
+[05:53:52] qwen7b: start E43.analyze [cpu]
+[05:53:53] qwen7b: done  E43.analyze in 1s
+[05:54:02] qwen7b: start E01.acts [base]
+[05:54:25] qwen7b: done  E01.acts in 24s
+[05:54:25] qwen7b: start E06.acts [base]
+[05:57:23] qwen7b: done  E06.acts in 178s
+[05:57:23] qwen7b: start E18.lape [base]
+[05:59:59] qwen7b: done  E18.lape in 156s
+[05:59:59] qwen7b: start E21.lens [base]
+[06:31:13] qwen7b: done  E21.lens in 1875s
+[06:31:13] qwen7b: start E22.patch [base]
+[06:33:20] qwen7b: done  E22.patch in 126s
+[06:33:20] qwen7b: start E23.acts [base]
+[06:33:32] qwen7b: done  E23.acts in 13s
+[06:33:32] qwen7b: start E29.acts [base]
+[06:33:36] qwen7b: done  E29.acts in 4s
+[06:33:36] qwen7b: start E32.patch [base]
+[06:37:26] qwen7b: done  E32.patch in 230s
+[06:37:26] qwen7b: start E44.roundtrip [base]
+[06:52:24] qwen7b: experiments: S00, E07, E08, E09, E10, E11, E12, E37, E38, E40, E45
+[06:52:24] qwen7b: start E37.analyze [cpu]
+[06:54:38] qwen7b: done  E37.analyze in 134s
+[06:54:46] qwen7b: start E45.patch [base]
+[07:11:44] qwen7b: done  E45.patch in 1017s
+[07:11:44] qwen7b: start E45.analyze [cpu]
+[07:11:56] qwen7b: done  E45.analyze in 12s
+[07:12:02] qwen7b: start E07.attribute [av]
+[07:33:16] qwen7b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E34, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[07:33:16] qwen7b: start E21.analyze [cpu]
+[07:33:18] qwen7b: done  E21.analyze in 2s
+[07:33:18] qwen7b: start E22.analyze [cpu]
+[07:33:19] qwen7b: done  E22.analyze in 2s
+[07:33:19] qwen7b: start E24.analyze [cpu]
+[07:33:21] qwen7b: FAILED E24.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in analyze
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/series.py", line 5190, in map
+    new_values = self._map_values(func, na_action=na_action)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/base.py", line 1076, in _map_values
+    return arr.map(mapper, na_action=na_action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/arrays/base.py", line 3006, in map
+    result = map_array(self, mapper, na_action=na_action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/algorithms.py", line 2007, in map_array
+    return lib.map_infer(values, mapper)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3390, in pandas._libs.lib.map_infer
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in <lambda>
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+                                                           ^^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 55, in norm
+    return re.sub(r"[\W_]+", "", clean(t))
+                                 ^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 51, in clean
+    return unicodedata.normalize("NFC", t or "").lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: normalize() argument 2 must be str, not float
+
+[07:33:29] qwen7b: start E44.roundtrip [base]
+[08:02:39] qwen7b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E34, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[08:02:39] qwen7b: start E24.analyze [cpu]
+[08:02:41] qwen7b: FAILED E24.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in analyze
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/series.py", line 5190, in map
+    new_values = self._map_values(func, na_action=na_action)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/base.py", line 1076, in _map_values
+    return arr.map(mapper, na_action=na_action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/arrays/base.py", line 3006, in map
+    result = map_array(self, mapper, na_action=na_action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/algorithms.py", line 2007, in map_array
+    return lib.map_infer(values, mapper)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3390, in pandas._libs.lib.map_infer
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in <lambda>
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+                                                           ^^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 55, in norm
+    return re.sub(r"[\W_]+", "", clean(t))
+                                 ^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 51, in clean
+    return unicodedata.normalize("NFC", t or "").lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: normalize() argument 2 must be str, not float
+
+[08:02:48] qwen7b: start E44.roundtrip [base]
+[08:43:26] qwen7b: done  E44.roundtrip in 2438s
+[08:43:26] qwen7b: start E44.analyze [cpu]
+[08:43:29] qwen7b: done  E44.analyze in 3s
+[08:43:35] qwen7b: start E31.scores [base_eager]
+[08:45:16] qwen7b: done  E31.scores in 100s
+[08:45:21] qwen7b: start E31.ablate [base]
+[08:45:59] qwen7b: done  E31.ablate in 38s
+[08:46:04] qwen7b: start E07.attribute [av]
+[08:49:18] qwen7b: done  E07.attribute in 193s
+[08:49:18] qwen7b: start E08.vectors [av]
+[08:50:09] qwen7b: done  E08.vectors in 51s
+[08:50:09] qwen7b: start E11.jobs [av]
+[08:50:22] qwen7b: done  E11.jobs in 13s
+[08:50:22] qwen7b: start E17.integrated [av]
+[09:07:06] qwen7b: done  E17.integrated in 1004s
+[09:07:06] qwen7b: start E28.kl [av]
+[09:10:22] qwen7b: done  E28.kl in 197s
+[09:10:22] qwen7b: start E33.das [av]
+[09:17:22] qwen7b: experiments: S00, E21, E22, E24, E42
+[09:17:22] qwen7b: start E24.analyze [cpu]
+[09:17:25] qwen7b: FAILED E24.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in analyze
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/series.py", line 5190, in map
+    new_values = self._map_values(func, na_action=na_action)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/base.py", line 1076, in _map_values
+    return arr.map(mapper, na_action=na_action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/arrays/base.py", line 3006, in map
+    result = map_array(self, mapper, na_action=na_action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/pandas/core/algorithms.py", line 2007, in map_array
+    return lib.map_infer(values, mapper)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3390, in pandas._libs.lib.map_infer
+  File "/workspace/nla_mling/nla_mling/experiments/layers.py", line 357, in <lambda>
+    claim = b.explanation.map(T.final_claim).map(lambda s: T.norm(s) if s else "")
+                                                           ^^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 55, in norm
+    return re.sub(r"[\W_]+", "", clean(t))
+                                 ^^^^^^^^
+  File "/workspace/nla_mling/nla_mling/text.py", line 51, in clean
+    return unicodedata.normalize("NFC", t or "").lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: normalize() argument 2 must be str, not float
+
+[09:17:31] qwen7b: start E42.edits [ar]
+[09:26:22] qwen7b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E34, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[09:26:22] qwen7b: start E07.analyze [cpu]
+[09:26:25] qwen7b: done  E07.analyze in 3s
+[09:26:25] qwen7b: start E08.jobs [cpu]
+[09:26:31] qwen7b: done  E08.jobs in 5s
+[09:26:31] qwen7b: start E17.analyze [cpu]
+[09:26:32] qwen7b: done  E17.analyze in 1s
+[09:26:32] qwen7b: start E24.analyze [cpu]
+[09:26:34] qwen7b: done  E24.analyze in 2s
+[09:26:34] qwen7b: start E28.analyze [cpu]
+[09:26:36] qwen7b: done  E28.analyze in 2s
+[09:26:43] qwen7b: start E33.das [av]
+[09:41:47] qwen7b: done  E33.das in 904s
+[09:41:47] qwen7b: start E38.dla [av]
+[09:43:07] qwen7b: done  E38.dla in 81s
+[09:43:07] qwen7b: start E39.attribute [av]
+[09:49:16] qwen7b: done  E39.attribute in 368s
+[09:49:16] qwen7b: start E41.av_states [av]
+[09:49:59] qwen7b: done  E41.av_states in 43s
+[09:50:00] qwen7b: explaining 31873 rows in 172 plain jobs, 41 special jobs
+[09:54:40] qwen7b:   4000 rows in 280s
+[09:59:50] qwen7b:   3840 rows in 310s
+[10:05:17] qwen7b:   3978 rows in 328s
+[10:10:47] qwen7b:   3900 rows in 330s
+[10:16:39] qwen7b:   4400 rows in 352s
+[10:21:48] qwen7b:   3911 rows in 310s
+[10:26:59] qwen7b:   3860 rows in 311s
+[10:32:19] qwen7b:   3984 rows in 320s
+[10:33:40] qwen7b:   E08/global_a0.05: 1000 rows in 81s
+[10:35:04] qwen7b:   E08/global_a0.1: 1000 rows in 84s
+[10:36:25] qwen7b:   E08/global_a0.2: 1000 rows in 80s
+[10:36:34] qwen7b:   E08/own_a0.05_ben_Beng: 100 rows in 10s
+[10:36:45] qwen7b:   E08/own_a0.05_hin_Deva: 100 rows in 11s
+[10:36:55] qwen7b:   E08/own_a0.05_sin_Sinh: 100 rows in 10s
+[10:37:03] qwen7b:   E08/own_a0.05_srp_Cyrl: 100 rows in 9s
+[10:37:13] qwen7b:   E08/own_a0.05_tam_Taml: 100 rows in 10s
+[10:37:21] qwen7b:   E08/own_a0.05_zho_Hans: 100 rows in 8s
+[10:37:31] qwen7b:   E08/own_a0.1_ben_Beng: 100 rows in 9s
+[10:37:42] qwen7b:   E08/own_a0.1_hin_Deva: 100 rows in 11s
+[10:37:53] qwen7b:   E08/own_a0.1_sin_Sinh: 100 rows in 11s
+[10:38:01] qwen7b:   E08/own_a0.1_srp_Cyrl: 100 rows in 8s
+[10:38:12] qwen7b:   E08/own_a0.1_tam_Taml: 100 rows in 10s
+[10:38:20] qwen7b:   E08/own_a0.1_zho_Hans: 100 rows in 8s
+[10:38:29] qwen7b:   E08/own_a0.2_ben_Beng: 100 rows in 9s
+[10:38:40] qwen7b:   E08/own_a0.2_hin_Deva: 100 rows in 11s
+[10:38:50] qwen7b:   E08/own_a0.2_sin_Sinh: 100 rows in 9s
+[10:38:58] qwen7b:   E08/own_a0.2_srp_Cyrl: 100 rows in 9s
+[10:39:08] qwen7b:   E08/own_a0.2_tam_Taml: 100 rows in 10s
+[10:39:16] qwen7b:   E08/own_a0.2_zho_Hans: 100 rows in 9s
+[10:41:44] qwen7b:   E09/cfg_global_g0.5: 1000 rows in 148s
+[10:44:33] qwen7b:   E09/cfg_global_g1: 1000 rows in 168s
+[10:47:29] qwen7b:   E09/cfg_global_g2: 1000 rows in 177s
+[10:47:52] qwen7b:   E09/cfg_language_g1_arb_Latn: 100 rows in 23s
+[10:48:15] qwen7b:   E09/cfg_language_g1_ben_Beng: 100 rows in 23s
+[10:48:33] qwen7b:   E09/cfg_language_g1_eng_Latn: 100 rows in 19s
+[10:48:56] qwen7b:   E09/cfg_language_g1_hau_Latn: 100 rows in 23s
+[10:49:15] qwen7b:   E09/cfg_language_g1_hin_Deva: 100 rows in 19s
+[10:49:34] qwen7b:   E09/cfg_language_g1_hin_Latn: 100 rows in 19s
+[10:49:53] qwen7b:   E09/cfg_language_g1_sin_Sinh: 100 rows in 19s
+[10:50:11] qwen7b:   E09/cfg_language_g1_srp_Cyrl: 100 rows in 19s
+[10:50:34] qwen7b:   E09/cfg_language_g1_tam_Taml: 100 rows in 23s
+[10:50:53] qwen7b:   E09/cfg_language_g1_zho_Hans: 100 rows in 19s
+[10:52:26] qwen7b:   E11/copy_oracle: 1000 rows in 93s
+[10:53:59] qwen7b:   E11/language_lexicon: 1000 rows in 93s
+[10:57:00] qwen7b:   E11/script_mask: 1000 rows in 181s
+[10:57:08] qwen7b:   E25/mean_sample: 64 rows in 7s
+[10:57:15] qwen7b:   E25/zero_sample: 64 rows in 7s
+[10:57:36] qwen7b:   E26/language_mean_sample: 248 rows in 21s
+[10:57:58] qwen7b:   E30/prior_samples: 256 rows in 22s
+[10:57:58] qwen7b: start E38.analyze [cpu]
+[10:58:01] qwen7b: done  E38.analyze in 3s
+[10:58:01] qwen7b: start E39.analyze [cpu]
+[10:58:02] qwen7b: done  E39.analyze in 1s
+[10:58:02] qwen7b: start E40.jobs [cpu]
+[10:58:03] qwen7b: done  E40.jobs in 1s
+[10:58:04] qwen7b: explaining 0 rows in 0 plain jobs, 5 special jobs
+[10:59:25] qwen7b:   E40/language_heads_k10: 1000 rows in 81s
+[11:00:46] qwen7b:   E40/random_k10: 1000 rows in 81s
+[11:02:16] qwen7b:   E40/script_heads_k10: 1000 rows in 90s
+[11:03:51] qwen7b:   E40/script_heads_k20: 1000 rows in 95s
+[11:05:16] qwen7b:   E40/script_heads_k5: 1000 rows in 85s
+[11:05:22] qwen7b: start E41.compare [base]
+[11:06:35] qwen7b: done  E41.compare in 73s
+[11:06:35] qwen7b: start E41.analyze [cpu]
+[11:06:35] qwen7b: done  E41.analyze in 0s
+[11:06:39] qwen7b: start E42.edits [ar]
+[11:10:46] qwen7b: done  E42.edits in 247s
+[11:10:46] qwen7b: scoring 218 jobs
+[11:34:52] qwen7b: start E01.analyze [cpu]
+[11:34:57] qwen7b: done  E01.analyze in 5s
+[11:34:57] qwen7b: start E05.analyze [cpu]
+[11:34:59] qwen7b: done  E05.analyze in 2s
+[11:34:59] qwen7b: start E06.analyze [cpu]
+[11:35:01] qwen7b: done  E06.analyze in 2s
+[11:35:01] qwen7b: start E08.analyze [cpu]
+[11:35:06] qwen7b: done  E08.analyze in 5s
+[11:35:06] qwen7b: start E09.analyze [cpu]
+[11:35:09] qwen7b: done  E09.analyze in 2s
+[11:35:09] qwen7b: start E11.analyze [cpu]
+[11:35:11] qwen7b: done  E11.analyze in 2s
+[11:35:11] qwen7b: start E12.jobs [cpu]
+[11:35:15] qwen7b: done  E12.jobs in 4s
+[11:35:15] qwen7b: start E15.analyze [cpu]
+[11:35:18] qwen7b: done  E15.analyze in 4s
+[11:35:18] qwen7b: start E16.analyze [cpu]
+[11:35:20] qwen7b: done  E16.analyze in 2s
+[11:35:20] qwen7b: start E18.analyze [cpu]
+[11:35:23] qwen7b: done  E18.analyze in 3s
+[11:35:23] qwen7b: start E18.sae_features [cpu]
+[11:35:23] qwen7b: E18: no SAE; skipped SAE feature analysis
+[11:35:23] qwen7b: done  E18.sae_features in 0s
+[11:35:23] qwen7b: start E23.analyze [cpu]
+[11:35:28] qwen7b: done  E23.analyze in 4s
+[11:35:28] qwen7b: start E25.analyze [cpu]
+[11:35:29] qwen7b: done  E25.analyze in 1s
+[11:35:29] qwen7b: start E26.analyze [cpu]
+[11:35:30] qwen7b: done  E26.analyze in 2s
+[11:35:30] qwen7b: start E27.analyze [cpu]
+[11:35:33] qwen7b: done  E27.analyze in 2s
+[11:35:33] qwen7b: start E29.analyze [cpu]
+[11:35:35] qwen7b: done  E29.analyze in 2s
+[11:35:35] qwen7b: start E30.analyze [cpu]
+[11:35:37] qwen7b: done  E30.analyze in 2s
+[11:35:37] qwen7b: start E31.analyze [cpu]
+[11:35:39] qwen7b: done  E31.analyze in 3s
+[11:35:39] qwen7b: start E32.analyze [cpu]
+[11:35:41] qwen7b: done  E32.analyze in 1s
+[11:35:41] qwen7b: start E33.analyze [cpu]
+[11:35:41] qwen7b: done  E33.analyze in 1s
+[11:35:41] qwen7b: start E36.analyze [cpu]
+[11:35:42] qwen7b: done  E36.analyze in 1s
+[11:35:42] qwen7b: start E40.analyze [cpu]
+[11:35:44] qwen7b: done  E40.analyze in 1s
+[11:35:44] qwen7b: start E42.analyze [cpu]
+[11:35:45] qwen7b: done  E42.analyze in 1s
+[11:35:50] qwen7b: start E02.acts [base]
+[11:35:55] qwen7b: done  E02.acts in 5s
+[11:35:55] qwen7b: start E03.acts [base]
+[11:36:38] qwen7b: done  E03.acts in 43s
+[11:36:38] qwen7b: start E04.bits [base]
+[11:38:11] qwen7b: done  E04.bits in 93s
+[11:38:12] qwen7b: start E04.analyze [cpu]
+[11:38:13] qwen7b: done  E04.analyze in 2s
+[11:38:19] qwen7b: explaining 8350 rows in 28 plain jobs, 0 special jobs
+[11:42:45] qwen7b:   3900 rows in 266s
+[11:47:21] qwen7b:   4450 rows in 277s
+[11:47:26] qwen7b: scoring 28 jobs
+[11:50:58] qwen7b: start E02.analyze [cpu]
+[11:51:01] qwen7b: done  E02.analyze in 3s
+[11:51:01] qwen7b: start E03.analyze [cpu]
+[11:51:02] qwen7b: E03: English could not be split far enough to match: ['ben_Beng', 'sin_Sinh', 'tam_Taml'] (excluded from the share summary)
+[11:51:08] qwen7b: done  E03.analyze in 7s
+[11:51:08] qwen7b: start E12.analyze [cpu]
+[11:51:17] qwen7b: done  E12.analyze in 9s
+[11:51:19] qwen7b: finished; failed steps: none; failed generation jobs: none
+[13:10:44] qwen7b: experiments: S00, E01, E04, E08, E09, E10, E11, E12, E19, E21, E37
+[13:10:44] qwen7b: start E11.analyze [cpu]
+[13:10:47] qwen7b: done  E11.analyze in 3s
+[13:10:47] qwen7b: start E12.analyze [cpu]
+[13:10:53] qwen7b: done  E12.analyze in 6s
+[13:10:53] qwen7b: start E19.analyze [cpu]
+[13:59:32] qwen7b: done  E19.analyze in 2919s
+[13:59:32] qwen7b: start E37.analyze [cpu]
+[14:01:09] qwen7b: done  E37.analyze in 97s
+[14:01:41] qwen7b: start E01.acts [base]
+[14:02:22] qwen7b: done  E01.acts in 42s
+[14:02:22] qwen7b: start E01.analyze [cpu]
+[14:02:54] qwen7b: done  E01.analyze in 31s
+[14:02:54] qwen7b: start E04.bits [base]
+[14:05:04] qwen7b: done  E04.bits in 131s
+[14:05:04] qwen7b: start E04.analyze [cpu]
+[14:05:06] qwen7b: done  E04.analyze in 2s
+[14:05:06] qwen7b: finished; failed steps: none; failed generation jobs: none
+[14:20:23] qwen7b: experiments: S00, E08, E09, E10, E11, E12
+[14:20:52] qwen7b: start E11.jobs [av]
+[14:21:22] qwen7b: done  E11.jobs in 30s
+[14:21:22] qwen7b: explaining 0 rows in 0 plain jobs, 1 special jobs
+[14:25:32] qwen7b:   E11/script_mask: 1000 rows in 250s
+[14:35:11] qwen7b: experiments: S00, E08, E09, E10, E11, E12, E42
+[14:35:19] qwen7b: start E11.jobs [av]
+[14:35:36] qwen7b: done  E11.jobs in 18s
+[14:35:41] qwen7b: start E42.edits [ar]
+[14:38:33] qwen7b: done  E42.edits in 172s
+[14:38:33] qwen7b: scoring 1 jobs
+[14:39:00] qwen7b: start E11.analyze [cpu]
+[14:39:04] qwen7b: done  E11.analyze in 4s
+[14:39:04] qwen7b: start E12.analyze [cpu]
+[14:39:13] qwen7b: done  E12.analyze in 9s
+[14:39:13] qwen7b: start E42.analyze [cpu]
+[14:39:15] qwen7b: done  E42.analyze in 2s
+[14:39:15] qwen7b: finished; failed steps: none; failed generation jobs: none

@@ -1,0 +1,14 @@
+[
+  {
+    "variant":"10 largest dimensions",
+    "accuracy":0.217307508
+  },
+  {
+    "variant":"10 random dimensions",
+    "accuracy":0.1225948855
+  },
+  {
+    "variant":"all",
+    "accuracy":0.9451369047
+  }
+]

@@ -1,0 +1,8 @@
+{
+ "n_layers": 48,
+ "d": 3840,
+ "L": 32,
+ "offset": 1,
+ "n_heads": 16,
+ "head_dim": 256
+}

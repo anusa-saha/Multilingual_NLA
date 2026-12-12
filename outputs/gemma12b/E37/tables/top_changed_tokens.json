@@ -1,0 +1,602 @@
+[
+  {
+    "token":"\u2019",
+    "relative_change":0.2478583,
+    "abs_change":0.23768023,
+    "base_norm":0.9589359
+  },
+  {
+    "token":" \u201c",
+    "relative_change":0.22648588,
+    "abs_change":0.21535274,
+    "base_norm":0.9491738
+  },
+  {
+    "token":" (\u201c",
+    "relative_change":0.2245543,
+    "abs_change":0.21639696,
+    "base_norm":0.9636732
+  },
+  {
+    "token":",\u201d",
+    "relative_change":0.22043267,
+    "abs_change":0.21224216,
+    "base_norm":0.9628435
+  },
+  {
+    "token":"\u201d",
+    "relative_change":0.2183893,
+    "abs_change":0.2106378,
+    "base_norm":0.964506
+  },
+  {
+    "token":"....\"",
+    "relative_change":0.19725432,
+    "abs_change":0.18755808,
+    "base_norm":0.92961395
+  },
+  {
+    "token":".\u201d",
+    "relative_change":0.19428988,
+    "abs_change":0.18504147,
+    "base_norm":0.95239896
+  },
+  {
+    "token":" _____",
+    "relative_change":0.18733591,
+    "abs_change":0.17812723,
+    "base_norm":0.9262729
+  },
+  {
+    "token":"\u2026\u201d",
+    "relative_change":0.18531018,
+    "abs_change":0.17620109,
+    "base_norm":0.9483726
+  },
+  {
+    "token":" \\[",
+    "relative_change":0.18056025,
+    "abs_change":0.17338008,
+    "base_norm":0.9602339
+  },
+  {
+    "token":" successively",
+    "relative_change":0.17558166,
+    "abs_change":0.16782676,
+    "base_norm":0.955833
+  },
+  {
+    "token":" prelude",
+    "relative_change":0.17342484,
+    "abs_change":0.16489998,
+    "base_norm":0.9340815
+  },
+  {
+    "token":" Elias",
+    "relative_change":0.17075509,
+    "abs_change":0.16236146,
+    "base_norm":0.86576295
+  },
+  {
+    "token":"\u201d),",
+    "relative_change":0.16638601,
+    "abs_change":0.15914199,
+    "base_norm":0.95646256
+  },
+  {
+    "token":"....",
+    "relative_change":0.16617791,
+    "abs_change":0.15800928,
+    "base_norm":0.92247117
+  },
+  {
+    "token":" \u21d2",
+    "relative_change":0.16511132,
+    "abs_change":0.15699512,
+    "base_norm":0.93527436
+  },
+  {
+    "token":" mids",
+    "relative_change":0.1648185,
+    "abs_change":0.15671669,
+    "base_norm":0.9354652
+  },
+  {
+    "token":" prologue",
+    "relative_change":0.16465041,
+    "abs_change":0.15655686,
+    "base_norm":0.94727576
+  },
+  {
+    "token":" __",
+    "relative_change":0.1633934,
+    "abs_change":0.15618701,
+    "base_norm":0.95589554
+  },
+  {
+    "token":" fles",
+    "relative_change":0.16295373,
+    "abs_change":0.15494359,
+    "base_norm":0.93659097
+  },
+  {
+    "token":"\"--",
+    "relative_change":0.16293454,
+    "abs_change":0.15492535,
+    "base_norm":0.9501353
+  },
+  {
+    "token":"...\u201d",
+    "relative_change":0.16209799,
+    "abs_change":0.15502602,
+    "base_norm":0.95637226
+  },
+  {
+    "token":" continuance",
+    "relative_change":0.16119884,
+    "abs_change":0.15397933,
+    "base_norm":0.9552136
+  },
+  {
+    "token":" [...",
+    "relative_change":0.16104764,
+    "abs_change":0.15313119,
+    "base_norm":0.9402728
+  },
+  {
+    "token":"Consec",
+    "relative_change":0.16100001,
+    "abs_change":0.1530859,
+    "base_norm":0.9483042
+  },
+  {
+    "token":" counterclaim",
+    "relative_change":0.16047433,
+    "abs_change":0.15290472,
+    "base_norm":0.9528298
+  },
+  {
+    "token":" vaguely",
+    "relative_change":0.15827693,
+    "abs_change":0.15049668,
+    "base_norm":0.9286814
+  },
+  {
+    "token":" [...]",
+    "relative_change":0.15705498,
+    "abs_change":0.14933479,
+    "base_norm":0.940601
+  },
+  {
+    "token":" DCC",
+    "relative_change":0.1561378,
+    "abs_change":0.1484627,
+    "base_norm":0.9302537
+  },
+  {
+    "token":"\u201d).",
+    "relative_change":0.1550617,
+    "abs_change":0.14877683,
+    "base_norm":0.95946854
+  },
+  {
+    "token":",\",",
+    "relative_change":0.15496556,
+    "abs_change":0.14734809,
+    "base_norm":0.9447263
+  },
+  {
+    "token":" labelled",
+    "relative_change":0.15396865,
+    "abs_change":0.1464169,
+    "base_norm":0.9509527
+  },
+  {
+    "token":" []",
+    "relative_change":0.15394399,
+    "abs_change":0.14730339,
+    "base_norm":0.9568635
+  },
+  {
+    "token":"...(",
+    "relative_change":0.15196352,
+    "abs_change":0.14449361,
+    "base_norm":0.9197083
+  },
+  {
+    "token":"\u2013\u2013",
+    "relative_change":0.15170358,
+    "abs_change":0.14424644,
+    "base_norm":0.93353194
+  },
+  {
+    "token":" Terry",
+    "relative_change":0.15071146,
+    "abs_change":0.1433031,
+    "base_norm":0.9495385
+  },
+  {
+    "token":" DCE",
+    "relative_change":0.15048137,
+    "abs_change":0.14308432,
+    "base_norm":0.9334792
+  },
+  {
+    "token":" \u2014,",
+    "relative_change":0.1501186,
+    "abs_change":0.14273939,
+    "base_norm":0.9359397
+  },
+  {
+    "token":" Amelia",
+    "relative_change":0.14959283,
+    "abs_change":0.14223945,
+    "base_norm":0.89052224
+  },
+  {
+    "token":" midpoint",
+    "relative_change":0.14943586,
+    "abs_change":0.1420902,
+    "base_norm":0.9418106
+  },
+  {
+    "token":" resol",
+    "relative_change":0.1490828,
+    "abs_change":0.1417545,
+    "base_norm":0.95071125
+  },
+  {
+    "token":" succinct",
+    "relative_change":0.14888415,
+    "abs_change":0.1415656,
+    "base_norm":0.94631606
+  },
+  {
+    "token":" halfway",
+    "relative_change":0.14865857,
+    "abs_change":0.14159209,
+    "base_norm":0.95246494
+  },
+  {
+    "token":" specif",
+    "relative_change":0.14847997,
+    "abs_change":0.14118129,
+    "base_norm":0.92378604
+  },
+  {
+    "token":" patterned",
+    "relative_change":0.14770089,
+    "abs_change":0.14044051,
+    "base_norm":0.92894363
+  },
+  {
+    "token":" constru",
+    "relative_change":0.14769638,
+    "abs_change":0.14043622,
+    "base_norm":0.9479235
+  },
+  {
+    "token":" CBA",
+    "relative_change":0.14747453,
+    "abs_change":0.14022528,
+    "base_norm":0.92470825
+  },
+  {
+    "token":"duh",
+    "relative_change":0.1474539,
+    "abs_change":0.14020567,
+    "base_norm":0.94201666
+  },
+  {
+    "token":" akin",
+    "relative_change":0.14726952,
+    "abs_change":0.14003034,
+    "base_norm":0.94247943
+  },
+  {
+    "token":"\u201d,",
+    "relative_change":0.14720525,
+    "abs_change":0.13996923,
+    "base_norm":0.94842035
+  },
+  {
+    "token":" _______",
+    "relative_change":0.14719477,
+    "abs_change":0.13995928,
+    "base_norm":0.9258038
+  },
+  {
+    "token":" DAB",
+    "relative_change":0.14716007,
+    "abs_change":0.13992627,
+    "base_norm":0.9261807
+  },
+  {
+    "token":" repet",
+    "relative_change":0.14684974,
+    "abs_change":0.1396312,
+    "base_norm":0.945848
+  },
+  {
+    "token":" extrapol",
+    "relative_change":0.14658867,
+    "abs_change":0.13938296,
+    "base_norm":0.94367945
+  },
+  {
+    "token":" comical",
+    "relative_change":0.14643072,
+    "abs_change":0.13923277,
+    "base_norm":0.940516
+  },
+  {
+    "token":" prog",
+    "relative_change":0.146115,
+    "abs_change":0.13893259,
+    "base_norm":0.944637
+  },
+  {
+    "token":"blah",
+    "relative_change":0.1459776,
+    "abs_change":0.13880193,
+    "base_norm":0.9237914
+  },
+  {
+    "token":" describ",
+    "relative_change":0.14589733,
+    "abs_change":0.13921288,
+    "base_norm":0.9541839
+  },
+  {
+    "token":" amidst",
+    "relative_change":0.1453905,
+    "abs_change":0.13824369,
+    "base_norm":0.9399218
+  },
+  {
+    "token":" Ane",
+    "relative_change":0.14529912,
+    "abs_change":0.1381568,
+    "base_norm":0.94004095
+  },
+  {
+    "token":" backtracking",
+    "relative_change":0.14501138,
+    "abs_change":0.1378832,
+    "base_norm":0.93224216
+  },
+  {
+    "token":" NCS",
+    "relative_change":0.1449241,
+    "abs_change":0.13780022,
+    "base_norm":0.93495077
+  },
+  {
+    "token":" SLS",
+    "relative_change":0.1448792,
+    "abs_change":0.13775752,
+    "base_norm":0.9353388
+  },
+  {
+    "token":" NAM",
+    "relative_change":0.1444676,
+    "abs_change":0.13736616,
+    "base_norm":0.9365689
+  },
+  {
+    "token":" DCP",
+    "relative_change":0.14437674,
+    "abs_change":0.13727976,
+    "base_norm":0.9161776
+  },
+  {
+    "token":"\"?",
+    "relative_change":0.14436086,
+    "abs_change":0.13940358,
+    "base_norm":0.9656605
+  },
+  {
+    "token":" CTC",
+    "relative_change":0.14412431,
+    "abs_change":0.13703975,
+    "base_norm":0.9285075
+  },
+  {
+    "token":" DME",
+    "relative_change":0.14405666,
+    "abs_change":0.13697542,
+    "base_norm":0.9405794
+  },
+  {
+    "token":" IRE",
+    "relative_change":0.14384127,
+    "abs_change":0.1367706,
+    "base_norm":0.9255863
+  },
+  {
+    "token":"\u201d)",
+    "relative_change":0.14379506,
+    "abs_change":0.13983637,
+    "base_norm":0.9724699
+  },
+  {
+    "token":" requ",
+    "relative_change":0.14371523,
+    "abs_change":0.13674386,
+    "base_norm":0.9514918
+  },
+  {
+    "token":" alluded",
+    "relative_change":0.14345491,
+    "abs_change":0.13640325,
+    "base_norm":0.9407856
+  },
+  {
+    "token":" Jasper",
+    "relative_change":0.14331587,
+    "abs_change":0.13627104,
+    "base_norm":0.917423
+  },
+  {
+    "token":" Jen",
+    "relative_change":0.1430973,
+    "abs_change":0.13606322,
+    "base_norm":0.94768083
+  },
+  {
+    "token":" Acme",
+    "relative_change":0.14305268,
+    "abs_change":0.1360208,
+    "base_norm":0.9216345
+  },
+  {
+    "token":" qualific",
+    "relative_change":0.14302391,
+    "abs_change":0.13599344,
+    "base_norm":0.9451796
+  },
+  {
+    "token":" systemat",
+    "relative_change":0.1429339,
+    "abs_change":0.13590786,
+    "base_norm":0.9411289
+  },
+  {
+    "token":" immedi",
+    "relative_change":0.14292248,
+    "abs_change":0.13589698,
+    "base_norm":0.94948703
+  },
+  {
+    "token":" ______",
+    "relative_change":0.14239311,
+    "abs_change":0.13539365,
+    "base_norm":0.9201893
+  },
+  {
+    "token":" explan",
+    "relative_change":0.14235929,
+    "abs_change":0.13536148,
+    "base_norm":0.9491368
+  },
+  {
+    "token":" \"{",
+    "relative_change":0.14222655,
+    "abs_change":0.13523526,
+    "base_norm":0.95069546
+  },
+  {
+    "token":"Formatted",
+    "relative_change":0.14219114,
+    "abs_change":0.1352016,
+    "base_norm":0.9393381
+  },
+  {
+    "token":" CIM",
+    "relative_change":0.14215757,
+    "abs_change":0.13516968,
+    "base_norm":0.94207996
+  },
+  {
+    "token":" purported",
+    "relative_change":0.14209412,
+    "abs_change":0.13510935,
+    "base_norm":0.9022116
+  },
+  {
+    "token":" formul",
+    "relative_change":0.14197063,
+    "abs_change":0.13499193,
+    "base_norm":0.9478692
+  },
+  {
+    "token":"Enum",
+    "relative_change":0.14190316,
+    "abs_change":0.13492778,
+    "base_norm":0.94719225
+  },
+  {
+    "token":" Continued",
+    "relative_change":0.1416314,
+    "abs_change":0.13466936,
+    "base_norm":0.9320902
+  },
+  {
+    "token":" meticulously",
+    "relative_change":0.14150617,
+    "abs_change":0.13455029,
+    "base_norm":0.90616417
+  },
+  {
+    "token":"BUL",
+    "relative_change":0.14138691,
+    "abs_change":0.1344369,
+    "base_norm":0.92447835
+  },
+  {
+    "token":" hypertext",
+    "relative_change":0.14130649,
+    "abs_change":0.13436043,
+    "base_norm":0.946547
+  },
+  {
+    "token":" CRF",
+    "relative_change":0.14123258,
+    "abs_change":0.13429016,
+    "base_norm":0.9350532
+  },
+  {
+    "token":"Compar",
+    "relative_change":0.14113556,
+    "abs_change":0.1341979,
+    "base_norm":0.94675356
+  },
+  {
+    "token":" Simmons",
+    "relative_change":0.14055505,
+    "abs_change":0.13364594,
+    "base_norm":0.9428901
+  },
+  {
+    "token":" signifying",
+    "relative_change":0.14036196,
+    "abs_change":0.13346234,
+    "base_norm":0.91981035
+  },
+  {
+    "token":" CX",
+    "relative_change":0.1402061,
+    "abs_change":0.13331413,
+    "base_norm":0.9389608
+  },
+  {
+    "token":" purposefully",
+    "relative_change":0.14019027,
+    "abs_change":0.13329908,
+    "base_norm":0.9431693
+  },
+  {
+    "token":" MLM",
+    "relative_change":0.14012967,
+    "abs_change":0.13324146,
+    "base_norm":0.94316536
+  },
+  {
+    "token":" Jessica",
+    "relative_change":0.13996136,
+    "abs_change":0.13308142,
+    "base_norm":0.9373571
+  },
+  {
+    "token":" Doug",
+    "relative_change":0.13978766,
+    "abs_change":0.13291626,
+    "base_norm":0.94100344
+  },
+  {
+    "token":" Goldberg",
+    "relative_change":0.13952063,
+    "abs_change":0.13266236,
+    "base_norm":0.94583094
+  }
+]

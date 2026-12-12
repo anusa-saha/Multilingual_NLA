@@ -1,0 +1,17 @@
+[
+  {
+    "variant":"variant",
+    "accuracy":0.9794172645,
+    "chance":0.0322580645
+  },
+  {
+    "variant":"script",
+    "accuracy":0.9953947067,
+    "chance":0.1
+  },
+  {
+    "variant":"language",
+    "accuracy":0.981046319,
+    "chance":0.0434782609
+  }
+]

@@ -1,0 +1,1087 @@
+[
+  {
+    "variant":"eng_Latn",
+    "layer":0,
+    "token":" and",
+    "word":"and",
+    "output":"and"
+  },
+  {
+    "variant":"eng_Latn",
+    "layer":0,
+    "token":"app",
+    "word":"Harappan",
+    "output":"les -> apples"
+  },
+  {
+    "variant":"eng_Latn",
+    "layer":0,
+    "token":" beyond",
+    "word":"beyond.",
+    "output":"beyond"
+  },
+  {
+    "variant":"eng_Latn",
+    "layer":0,
+    "token":".",
+    "word":"horses.",
+    "output":"."
+  },
+  {
+    "variant":"eng_Latn",
+    "layer":0,
+    "token":" be",
+    "word":"be",
+    "output":"be"
+  },
+  {
+    "variant":"spa_Latn",
+    "layer":0,
+    "token":" la",
+    "word":"la",
+    "output":"casa blanca -> la casa blanca"
+  },
+  {
+    "variant":"spa_Latn",
+    "layer":0,
+    "token":".",
+    "word":"agr\u00edcola.",
+    "output":"."
+  },
+  {
+    "variant":"spa_Latn",
+    "layer":0,
+    "token":" un",
+    "word":"un",
+    "output":"un"
+  },
+  {
+    "variant":"spa_Latn",
+    "layer":0,
+    "token":"\u00f3",
+    "word":"fund\u00f3",
+    "output":"pa -> \u00f3pa"
+  },
+  {
+    "variant":"spa_Latn",
+    "layer":0,
+    "token":",",
+    "word":"escolares,",
+    "output":","
+  },
+  {
+    "variant":"fra_Latn",
+    "layer":0,
+    "token":" \u00e0",
+    "word":"\u00e0",
+    "output":"\u00e9\u00e8\u00f9 -> \u00e0\u00e9\u00e8\u00f9"
+  },
+  {
+    "variant":"fra_Latn",
+    "layer":0,
+    "token":" vous",
+    "word":"vous",
+    "output":"vous"
+  },
+  {
+    "variant":"fra_Latn",
+    "layer":0,
+    "token":" l",
+    "word":"l'Europe.",
+    "output":"ollipop -> lollipop"
+  },
+  {
+    "variant":"fra_Latn",
+    "layer":0,
+    "token":" ent",
+    "word":"entiers)",
+    "output":"ente -> entente"
+  },
+  {
+    "variant":"fra_Latn",
+    "layer":0,
+    "token":" maison",
+    "word":"maison",
+    "output":"maison"
+  },
+  {
+    "variant":"deu_Latn",
+    "layer":0,
+    "token":" daher",
+    "word":"daher",
+    "output":"daher"
+  },
+  {
+    "variant":"deu_Latn",
+    "layer":0,
+    "token":" Nam",
+    "word":"Namgyel",
+    "output":"aste -> Namaste"
+  },
+  {
+    "variant":"deu_Latn",
+    "layer":0,
+    "token":"ollen",
+    "word":"wertvollen",
+    "output":"leh -> olleh"
+  },
+  {
+    "variant":"deu_Latn",
+    "layer":0,
+    "token":"ao",
+    "word":"Kakao,",
+    "output":"a -> aoa"
+  },
+  {
+    "variant":"deu_Latn",
+    "layer":0,
+    "token":"ations",
+    "word":"Informationsweitergabe",
+    "output":"Informations"
+  },
+  {
+    "variant":"rus_Cyrl",
+    "layer":0,
+    "token":"\u043d\u043e\u0441\u0442\u0438",
+    "word":"\u0446\u0435\u043d\u043d\u043e\u0441\u0442\u0438,",
+    "output":"\u043d\u043e\u0441\u0442\u0438"
+  },
+  {
+    "variant":"rus_Cyrl",
+    "layer":0,
+    "token":"ic",
+    "word":"Offic\u0435.",
+    "output":"inal -> icinal"
+  },
+  {
+    "variant":"rus_Cyrl",
+    "layer":0,
+    "token":"\u043a\u0443",
+    "word":"\u0441\u043a\u043b\u0430\u0434\u043a\u0443",
+    "output":"\u0431 -> \u043a\u0443\u0431"
+  },
+  {
+    "variant":"rus_Cyrl",
+    "layer":0,
+    "token":"\u0433",
+    "word":"\u0440\u0430\u0437\u0433\u043e\u0432\u0430\u0440\u0438\u0432\u0430\u044e\u0442",
+    "output":"\u0440\u0443\u043a\u0443\u043c -> \u0433\u0440\u0443\u043a\u0443\u043c"
+  },
+  {
+    "variant":"rus_Cyrl",
+    "layer":0,
+    "token":" \u043d\u0430",
+    "word":"\u043d\u0430",
+    "output":"na"
+  },
+  {
+    "variant":"ukr_Cyrl",
+    "layer":0,
+    "token":"\u0449",
+    "word":"\u0441\u0435\u0440\u0435\u0434\u043e\u0432\u0438\u0449\u0456",
+    "output":"\u0449"
+  },
+  {
+    "variant":"ukr_Cyrl",
+    "layer":0,
+    "token":"\u0443",
+    "word":"\u0443\u0441\u043f\u0456\u0445\u0443",
+    "output":"\u0440\u0430\u0446\u044f -> \u0443\u0440\u0430\u0446\u044f"
+  },
+  {
+    "variant":"ukr_Cyrl",
+    "layer":0,
+    "token":"\u0436",
+    "word":"\u0437\u043e\u0441\u0435\u0440\u0435\u0434\u0436\u0443\u0432\u0430\u0442\u0438\u0441\u044c",
+    "output":"\u043e\u043f\u0430 -> \u0436\u043e\u043f\u0430"
+  },
+  {
+    "variant":"ukr_Cyrl",
+    "layer":0,
+    "token":"\u043e",
+    "word":"\u0431\u0430\u0433\u0430\u0442\u044c\u043e\u0445",
+    "output":"\u0448\u0438\u0431\u043a\u0430 -> \u043e\u0448\u0438\u0431\u043a\u0430"
+  },
+  {
+    "variant":"ukr_Cyrl",
+    "layer":0,
+    "token":"\u0456",
+    "word":"\u0440\u043e\u0437\u0443\u043c\u0456\u043d\u043d\u044f",
+    "output":"\u043d\u0442\u0435\u0440\u043d\u0435\u0442 -> \u0456\u043d\u0442\u0435\u0440\u043d\u0435\u0442"
+  },
+  {
+    "variant":"bul_Cyrl",
+    "layer":0,
+    "token":"\u0438\u043d\u0430",
+    "word":"\u0432\u0438\u0441\u043e\u0447\u0438\u043d\u0430",
+    "output":"\u0441\u0435\u0433\u043e\u0434\u043d\u044f -> \u0438\u043d\u0430\u043d\u0430\u0441\u0435\u0433\u043e\u0434\u043d\u044f"
+  },
+  {
+    "variant":"bul_Cyrl",
+    "layer":0,
+    "token":"\u043e\u043b\u044f",
+    "word":"\u0433\u043e\u043b\u044f\u043c\u0430",
+    "output":"\u043c\u0430 -> \u043e\u043b\u044f\u043c\u0430"
+  },
+  {
+    "variant":"bul_Cyrl",
+    "layer":0,
+    "token":"\u0443",
+    "word":"\u0422\u0443\u0440\u0438\u0441\u0442\u0438\u0442\u0435",
+    "output":"\u0440\u0438\u0441\u0442 -> \u0442\u0443\u0440\u0438\u0441\u0442"
+  },
+  {
+    "variant":"bul_Cyrl",
+    "layer":0,
+    "token":"\u0449\u0430",
+    "word":"\u043e\u043f\u0440\u0435\u0434\u0435\u043b\u044f\u0449\u0430",
+    "output":"\u0449\u0430\u0449\u0430\u0449\u0430 -> \u0449\u0449\u0430\u0449\u0430"
+  },
+  {
+    "variant":"bul_Cyrl",
+    "layer":0,
+    "token":" \u043a\u043e",
+    "word":"\u043a\u043e\u0435\u0442\u043e",
+    "output":"\u0448\u043a\u0430 -> \u043a\u043e\u0448\u043a\u0430"
+  },
+  {
+    "variant":"srp_Cyrl",
+    "layer":0,
+    "token":"\u0442\u0435",
+    "word":"\u0430\u0440\u0442\u0435\u0444\u0430\u043a\u0430\u0442\u0430",
+    "output":"\u0441\u0442 -> \u0442\u0435\u0441\u0442"
+  },
+  {
+    "variant":"srp_Cyrl",
+    "layer":0,
+    "token":"\u0459",
+    "word":"\u043d\u0435\u043f\u0440\u0438\u0458\u0430\u0442\u0435\u0459",
+    "output":"\u0430\u042c -> \u043bjeta"
+  },
+  {
+    "variant":"srp_Cyrl",
+    "layer":0,
+    "token":" \ufffd",
+    "word":"\u0458\u0435",
+    "output":"\ufffd -> \u0451"
+  },
+  {
+    "variant":"srp_Cyrl",
+    "layer":0,
+    "token":"\u0447",
+    "word":"\u0441\u043e\u0447\u0438\u0432\u0430",
+    "output":"\u0435\u043b\u043b\u043e -> \u0447\u0435\u043b\u043b\u043e"
+  },
+  {
+    "variant":"srp_Cyrl",
+    "layer":0,
+    "token":"\u043e\u043d",
+    "word":"\u0441\u043a\u043e\u043d\u0446\u0435\u043d\u0442\u0440\u0438\u0441\u0430\u0442\u0438",
+    "output":"\u0435\u0447\u043d\u043e, \u0432\u043e\u0442 \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b:"
+  },
+  {
+    "variant":"srp_Latn",
+    "layer":0,
+    "token":" su",
+    "word":"su",
+    "output":"ndeep -> sundeep"
+  },
+  {
+    "variant":"srp_Latn",
+    "layer":0,
+    "token":" li",
+    "word":"li\u010dno",
+    "output":"ang -> liang"
+  },
+  {
+    "variant":"srp_Latn",
+    "layer":0,
+    "token":" u",
+    "word":"u\u010denje.",
+    "output":"uuuuuuuuuuuuuuuu"
+  },
+  {
+    "variant":"srp_Latn",
+    "layer":0,
+    "token":"iz",
+    "word":"Misticizam",
+    "output":"iz"
+  },
+  {
+    "variant":"srp_Latn",
+    "layer":0,
+    "token":" je",
+    "word":"je",
+    "output":"ju -> jeju"
+  },
+  {
+    "variant":"tur_Latn",
+    "layer":0,
+    "token":" o",
+    "word":"olsun",
+    "output":"ops -> oops"
+  },
+  {
+    "variant":"tur_Latn",
+    "layer":0,
+    "token":" \u0130l",
+    "word":"\u0130lgin\u00e7",
+    "output":"ker -> \u0130lker"
+  },
+  {
+    "variant":"tur_Latn",
+    "layer":0,
+    "token":" bir",
+    "word":"bir",
+    "output":"b -> birb"
+  },
+  {
+    "variant":"tur_Latn",
+    "layer":0,
+    "token":"ek",
+    "word":"geleneksel",
+    "output":"aterm -> ektarm"
+  },
+  {
+    "variant":"tur_Latn",
+    "layer":0,
+    "token":"\u0131\u011f\u0131",
+    "word":"karma\u015f\u0131kl\u0131\u011f\u0131",
+    "output":"ndan -> \u0131\u011f\u0131ndan"
+  },
+  {
+    "variant":"arb_Arab",
+    "layer":0,
+    "token":"\u060c",
+    "word":"\u0627\u0644\u0622\u0646\u060c",
+    "output":".?! -> \u060c.\u061f!"
+  },
+  {
+    "variant":"arb_Arab",
+    "layer":0,
+    "token":" \u0627\u0644\u062c",
+    "word":"\u0627\u0644\u062c\u064a\u0632\u0629",
+    "output":"\u0645\u0644\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 -> \u0627\u0644\u062c\u0645\u0644\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+  },
+  {
+    "variant":"arb_Arab",
+    "layer":0,
+    "token":"\u0648\u0646",
+    "word":"\u0627\u0644\u0633\u0627\u0628\u0642\u0648\u0646",
+    "output":"\u0627\u0633\u0627\u0633 -> \u0648\u0646\u0627\u0633\u0627\u0633"
+  },
+  {
+    "variant":"arb_Arab",
+    "layer":0,
+    "token":"9",
+    "word":"p109)",
+    "output":"86213 -> 9"
+  },
+  {
+    "variant":"arb_Arab",
+    "layer":0,
+    "token":"\u0647\u0645",
+    "word":"\u0646\u0636\u062c\u0647\u0645",
+    "output":"\u0647\u0645 -> \u0647\u0645\u0647\u0645"
+  },
+  {
+    "variant":"arb_Latn",
+    "layer":0,
+    "token":"il",
+    "word":"khilalaha",
+    "output":"ove -> ilove"
+  },
+  {
+    "variant":"arb_Latn",
+    "layer":0,
+    "token":"has",
+    "word":"alashkhas",
+    "output":"htag -> hastype"
+  },
+  {
+    "variant":"arb_Latn",
+    "layer":0,
+    "token":"i",
+    "word":"albadha2i3",
+    "output":"i"
+  },
+  {
+    "variant":"arb_Latn",
+    "layer":0,
+    "token":"-",
+    "word":"al-istimta3.",
+    "output":"123 -> -123"
+  },
+  {
+    "variant":"arb_Latn",
+    "layer":0,
+    "token":" jun",
+    "word":"junud",
+    "output":"iper -> juniper"
+  },
+  {
+    "variant":"urd_Arab",
+    "layer":0,
+    "token":" \u0648",
+    "word":"\u0648\u0633\u0637\u06cc",
+    "output":"\u0631\u0648\u062f\u06cc: 123"
+  },
+  {
+    "variant":"urd_Arab",
+    "layer":0,
+    "token":" ",
+    "word":null,
+    "output":"12345678"
+  },
+  {
+    "variant":"urd_Arab",
+    "layer":0,
+    "token":"\u06d2",
+    "word":"\u0646\u06d2",
+    "output":"\u06c1\u06d2 -> \u06d2\u06c1\u06d2"
+  },
+  {
+    "variant":"urd_Arab",
+    "layer":0,
+    "token":"\u0648",
+    "word":"\u062a\u0635\u0648\u06cc\u0631\u06cc",
+    "output":"\u0648"
+  },
+  {
+    "variant":"urd_Arab",
+    "layer":0,
+    "token":"\u06cc",
+    "word":"\u0627\u06cc\u06a9",
+    "output":"\u06a9\u06cc\u0627 -> \u06cc\u06a9\u06cc"
+  },
+  {
+    "variant":"urd_Latn",
+    "layer":0,
+    "token":"ay",
+    "word":"seekhnay",
+    "output":"aay"
+  },
+  {
+    "variant":"urd_Latn",
+    "layer":0,
+    "token":" ke",
+    "word":"kee",
+    "output":"vin -> kevin"
+  },
+  {
+    "variant":"urd_Latn",
+    "layer":0,
+    "token":"at",
+    "word":"nambaraat",
+    "output":"coder -> atcoder"
+  },
+  {
+    "variant":"urd_Latn",
+    "layer":0,
+    "token":" ah",
+    "word":"ahraam",
+    "output":"oy -> ahoy"
+  },
+  {
+    "variant":"urd_Latn",
+    "layer":0,
+    "token":" e",
+    "word":"eek",
+    "output":"e"
+  },
+  {
+    "variant":"hin_Deva",
+    "layer":0,
+    "token":",",
+    "word":"\u0932\u093e\u092b\u093c\u093e\u0938\u094d\u091f\u094b,",
+    "output":","
+  },
+  {
+    "variant":"hin_Deva",
+    "layer":0,
+    "token":"\u094d\ufffd",
+    "word":"\u0905\u0930\u094d\u091c\u093f\u0924",
+    "output":"\ufffd\u0926\u093f -> \u094d\u092f\u0926"
+  },
+  {
+    "variant":"hin_Deva",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u0918\u0921\u093c\u0940",
+    "output":"\u0652"
+  },
+  {
+    "variant":"hin_Deva",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928",
+    "output":"itten -> cat"
+  },
+  {
+    "variant":"hin_Deva",
+    "layer":0,
+    "token":" \u0938",
+    "word":"\u0938\u094b\u092b\u094b\u0915\u094d\u0932\u0947\u0938",
+    "output":"\u0902\u0917\u0940\u0924 -> \u0938\u0902\u0917"
+  },
+  {
+    "variant":"hin_Latn",
+    "layer":0,
+    "token":"ain",
+    "word":"hain",
+    "output":"ain"
+  },
+  {
+    "variant":"hin_Latn",
+    "layer":0,
+    "token":".",
+    "word":"thi.",
+    "output":"."
+  },
+  {
+    "variant":"hin_Latn",
+    "layer":0,
+    "token":"ai",
+    "word":"khudai",
+    "output":"ai"
+  },
+  {
+    "variant":"hin_Latn",
+    "layer":0,
+    "token":" Jab",
+    "word":"Jab",
+    "output":"ber -> Jabber"
+  },
+  {
+    "variant":"hin_Latn",
+    "layer":0,
+    "token":"ch",
+    "word":"uchch",
+    "output":"ocolate -> chocolate"
+  },
+  {
+    "variant":"mar_Deva",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u0917\u0941\u0923\u094b\u0924\u094d\u0924\u0930\u093e\u091a\u094d\u092f\u093e",
+    "output":"\u0923\u0928\u093e -> \u0917\u0923\u0928"
+  },
+  {
+    "variant":"mar_Deva",
+    "layer":0,
+    "token":".",
+    "word":"\u091d\u093e\u0932\u0947.",
+    "output":"."
+  },
+  {
+    "variant":"mar_Deva",
+    "layer":0,
+    "token":" \ufffd",
+    "word":"\u0907\u0924\u0930",
+    "output":"\ufffd\u0638\u0645 -> \u07e8\u07ec"
+  },
+  {
+    "variant":"mar_Deva",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u0908\u0936\u093e\u0928\u094d\u092f",
+    "output":"\u0936\u094d\u0935\u0930 -> \u0908\u0936"
+  },
+  {
+    "variant":"mar_Deva",
+    "layer":0,
+    "token":"\u0940",
+    "word":"\u0915\u0927\u0940\u0915\u0927\u0940",
+    "output":"\u0928 -> \u0926\u0940\u0928"
+  },
+  {
+    "variant":"npi_Deva",
+    "layer":0,
+    "token":"\u092a",
+    "word":"\u0924\u092a\u093e\u0908\u0902\u0915\u094b",
+    "output":"\u0928 -> \u092a\u0928"
+  },
+  {
+    "variant":"npi_Deva",
+    "layer":0,
+    "token":"\u0915",
+    "word":"\u0906\u0917\u091c\u0928\u0940\u0915\u094b",
+    "output":"\u0943\u0924\u094d\u0930\u0940 -> \u0915\ufffd"
+  },
+  {
+    "variant":"npi_Deva",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u0938\u0939\u092a\u093e\u0920\u0940\u0939\u0930\u0942\u0938\u0901\u0917\u0915\u094b",
+    "output":"puru -> \u0942 \u092a\u0941"
+  },
+  {
+    "variant":"npi_Deva",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u0917\u0930\u093f\u090f\u0928\u094d\u0925\u094d\u092f\u094b\u0964",
+    "output":"\u0923\u093e\u0902\u0915 -> \u0917\u0923"
+  },
+  {
+    "variant":"npi_Deva",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u0906\u0927\u093e\u0930\u092d\u0942\u0924",
+    "output":"\u0930\u094d\u0925\u093f\u0915 -> \u0906"
+  },
+  {
+    "variant":"npi_Latn",
+    "layer":0,
+    "token":"iena",
+    "word":"thiena.",
+    "output":"inea"
+  },
+  {
+    "variant":"npi_Latn",
+    "layer":0,
+    "token":"gypt",
+    "word":"egyptian",
+    "output":"egypt"
+  },
+  {
+    "variant":"npi_Latn",
+    "layer":0,
+    "token":":",
+    "word":"gare:",
+    "output":":"
+  },
+  {
+    "variant":"npi_Latn",
+    "layer":0,
+    "token":"eko",
+    "word":"banaeko",
+    "output":"eko"
+  },
+  {
+    "variant":"npi_Latn",
+    "layer":0,
+    "token":" ash",
+    "word":"ashwadle",
+    "output":"ley -> ashley"
+  },
+  {
+    "variant":"ben_Beng",
+    "layer":0,
+    "token":"\u09be\ufffd",
+    "word":"\u09ac\u09cb\u099d\u09be\u09af\u09bc",
+    "output":"\ufffd\u09be\u09b0 -> \u0986\u09b0"
+  },
+  {
+    "variant":"ben_Beng",
+    "layer":0,
+    "token":"\u09bf",
+    "word":"\u09ac\u09bf\u09b0\u09c1\u09a6\u09cd\u09a7\u09c7",
+    "output":"\u09ac\u09be\u0982\u09b2\u09be \u09ac"
+  },
+  {
+    "variant":"ben_Beng",
+    "layer":0,
+    "token":"\u09c7",
+    "word":"\u09b9\u09be\u09b0\u09cd\u099c\u09ac\u09be\u09b0\u09cd\u0997\u09c7\u09b0",
+    "output":"\u099f\u09be -> \u09c7\u099f\u09be"
+  },
+  {
+    "variant":"ben_Beng",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u09a6\u09bf\u0995\u09a8\u09bf\u09b0\u09cd\u09a6\u09c7\u09b6\u09bf\u0995\u09be",
+    "output":"krit"
+  },
+  {
+    "variant":"ben_Beng",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u0985\u09a6\u09cd\u09ad\u09c1\u09a4",
+    "output":"\ufffd\u09e8\u09e9\u09e9 ->"
+  },
+  {
+    "variant":"ben_Latn",
+    "layer":0,
+    "token":"rito",
+    "word":"prokrito",
+    "output":"rito"
+  },
+  {
+    "variant":"ben_Latn",
+    "layer":0,
+    "token":"ch",
+    "word":"sabcheye",
+    "output":"ocolate -> chocolate"
+  },
+  {
+    "variant":"ben_Latn",
+    "layer":0,
+    "token":"a",
+    "word":"samasya",
+    "output":"a"
+  },
+  {
+    "variant":"ben_Latn",
+    "layer":0,
+    "token":" s",
+    "word":"spondongulo",
+    "output":"ssss -> sss"
+  },
+  {
+    "variant":"ben_Latn",
+    "layer":0,
+    "token":"a",
+    "word":"naa",
+    "output":"abbccc -> aabbccc"
+  },
+  {
+    "variant":"sin_Sinh",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u0db1\u0db8\u0dca",
+    "output":"\ufffd\u0dba\u0dd2 -> \u0d9c"
+  },
+  {
+    "variant":"sin_Sinh",
+    "layer":0,
+    "token":"\u0db1",
+    "word":"\u0d85\u0dc1\u0dca\u0dc0\u0dba\u0db1\u0dca\u0d9c\u0dda",
+    "output":"\u0ddc\u0db8\u0dca -> \ufffd"
+  },
+  {
+    "variant":"sin_Sinh",
+    "layer":0,
+    "token":" \ufffd",
+    "word":"\u0d91\u0db8\u0d9c\u0dd2\u0db1\u0dca",
+    "output":"\ufffd -> \u0d34"
+  },
+  {
+    "variant":"sin_Sinh",
+    "layer":0,
+    "token":"\u0dba",
+    "word":"\u0dc3\u0d82\u0dc0\u0dd2\u0db0\u0dcf\u0db1\u0dba\u0dda",
+    "output":"\u0dc2\u0dba\u0dc2 -> \ufffd"
+  },
+  {
+    "variant":"sin_Sinh",
+    "layer":0,
+    "token":"\u0daf",
+    "word":"\u0db4\u0dd0\u0dc4\u0dd0\u0daf\u0dd2\u0dbd\u0dd2",
+    "output":"\u0ddc\u0db1\u0dd4\u0d9a\u0ddc"
+  },
+  {
+    "variant":"sin_Latn",
+    "layer":0,
+    "token":"ath",
+    "word":"puraathana",
+    "output":"ar -> athar"
+  },
+  {
+    "variant":"sin_Latn",
+    "layer":0,
+    "token":"and",
+    "word":"baandawalin",
+    "output":"and"
+  },
+  {
+    "variant":"sin_Latn",
+    "layer":0,
+    "token":" pr",
+    "word":"prasiddhiya",
+    "output":"gramming -> prgramming"
+  },
+  {
+    "variant":"sin_Latn",
+    "layer":0,
+    "token":"uv",
+    "word":"siduvim",
+    "output":"uv -> uvuv"
+  },
+  {
+    "variant":"sin_Latn",
+    "layer":0,
+    "token":"aya",
+    "word":"raajyaya",
+    "output":"aya"
+  },
+  {
+    "variant":"tam_Taml",
+    "layer":0,
+    "token":"\u0b95",
+    "word":"\u0baa\u0bbe\u0ba4\u0bc1\u0b95\u0bbe\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0bc1\u0bb3\u0bcd\u0bb3\u0ba9,",
+    "output":"\u0e24\u0e01\u0e29\u0e4c -> \u0e01\u0e24\u0e01"
+  },
+  {
+    "variant":"tam_Taml",
+    "layer":0,
+    "token":"\u0bcd\ufffd",
+    "word":"\u0b8e\u0ba9\u0bcd\u0bb1",
+    "output":"\ufffd\u0bc8\u0baf\u0ba4\u0bcd\u0ba4\u0bc1"
+  },
+  {
+    "variant":"tam_Taml",
+    "layer":0,
+    "token":"\u0bc1",
+    "word":"\u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bbf\u0b9f\u0bae\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1",
+    "output":"\u0bb2\u0bcd\u0bb2\u0bc8 -> \u0b89"
+  },
+  {
+    "variant":"tam_Taml",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u0b89\u0baf\u0bb0\u0bcd\u0ba4\u0bb0\u0bae\u0bbe\u0ba9",
+    "output":"\ufffd\u0ba4\u0ba8\u0bcd\u0ba4\u0bc1 ->"
+  },
+  {
+    "variant":"tam_Taml",
+    "layer":0,
+    "token":"\u0bb0",
+    "word":"\u0b87\u0bb0\u0bc1\u0baa\u0ba4\u0bc1",
+    "output":"\uce5c\uad6c\uc57c -> \u1e5b\uce5c"
+  },
+  {
+    "variant":"zho_Hans",
+    "layer":0,
+    "token":"\u3002",
+    "word":"\u3002",
+    "output":"\u3002"
+  },
+  {
+    "variant":"zho_Hans",
+    "layer":0,
+    "token":"\u548c",
+    "word":"\u548c",
+    "output":"\u548c"
+  },
+  {
+    "variant":"zho_Hans",
+    "layer":0,
+    "token":"\u5c45",
+    "word":"\u5c45",
+    "output":"\u7136\u662f\u5c45\u7136\u662f\u5c45\u7136\u662f\u5c45\u7136\u662f\u5c45"
+  },
+  {
+    "variant":"zho_Hans",
+    "layer":0,
+    "token":"\u3001",
+    "word":"\u3001",
+    "output":null
+  },
+  {
+    "variant":"zho_Hans",
+    "layer":0,
+    "token":"\u6587\u660e",
+    "word":"\u6587\u660e",
+    "output":"\u6587\u660e"
+  },
+  {
+    "variant":"zho_Hant",
+    "layer":0,
+    "token":"\u7684",
+    "word":"\u7684",
+    "output":"the"
+  },
+  {
+    "variant":"zho_Hant",
+    "layer":0,
+    "token":"\u4eba",
+    "word":"\u4eba",
+    "output":"\u4eba"
+  },
+  {
+    "variant":"zho_Hant",
+    "layer":0,
+    "token":"\u67d0\u4e9b",
+    "word":"\u67d0\u4e9b",
+    "output":"\u5355\u8bcd\u7684\u62fc\u5199\u65b9\u5f0f\u53ef\u80fd\u56e0\u8bed\u8a00"
+  },
+  {
+    "variant":"zho_Hant",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u7058",
+    "output":"\ufffd -> \u7052"
+  },
+  {
+    "variant":"zho_Hant",
+    "layer":0,
+    "token":"\u5225",
+    "word":"\u5225",
+    "output":"\u5885 -> \u5225\u5885"
+  },
+  {
+    "variant":"jpn_Jpan",
+    "layer":0,
+    "token":"2",
+    "word":"200",
+    "output":"002 -> 200"
+  },
+  {
+    "variant":"jpn_Jpan",
+    "layer":0,
+    "token":"\u5927",
+    "word":"\u5927",
+    "output":"\u5927"
+  },
+  {
+    "variant":"jpn_Jpan",
+    "layer":0,
+    "token":"\u3059\u308b\u305f\u3081\u306b",
+    "word":"\u3059\u308b\u305f\u3081\u306b",
+    "output":"\u305f\u3081\u306b"
+  },
+  {
+    "variant":"jpn_Jpan",
+    "layer":0,
+    "token":"\u7a2e",
+    "word":"\u7a2e",
+    "output":"\u985e\u578b\u7684\u8f49\u63db\u5728\u7a0b\u5f0f\u8a2d\u8a08"
+  },
+  {
+    "variant":"jpn_Jpan",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\u7e26",
+    "output":"\u66f8\u304d\u306e\u6f22\u5b57\u3084\u534a\u89d2\u82f1"
+  },
+  {
+    "variant":"kor_Hang",
+    "layer":0,
+    "token":" \ub41c",
+    "word":"\ub41c",
+    "output":"\uac83 \uac19\uc2b5\ub2c8\ub2e4. \ub2e4\ub978 \ubb38\uc790\uc5f4\uc744 \ubcc0"
+  },
+  {
+    "variant":"kor_Hang",
+    "layer":0,
+    "token":"\uc0c1",
+    "word":"\uac00\uc0c1",
+    "output":"\uc218 -> \uc0c1\uc218"
+  },
+  {
+    "variant":"kor_Hang",
+    "layer":0,
+    "token":"\ufffd",
+    "word":"\ube0c\uc640\ub514\uc2a4\uc640\ud504",
+    "output":"\ub85c\uc6b0 -> \ube0c\ub85c\uc6b0"
+  },
+  {
+    "variant":"kor_Hang",
+    "layer":0,
+    "token":"mm",
+    "word":"24mm\uc785\ub2c8\ub2e4.",
+    "output":"mm -> mm"
+  },
+  {
+    "variant":"kor_Hang",
+    "layer":0,
+    "token":"\uc758",
+    "word":"\ud0c1\uc6d4\uc131\uc758",
+    "output":"\uc0ac\uacfc -> \uc758\uc0ac\uacfc"
+  },
+  {
+    "variant":"hau_Latn",
+    "layer":0,
+    "token":" add",
+    "word":"addini",
+    "output":"add"
+  },
+  {
+    "variant":"hau_Latn",
+    "layer":0,
+    "token":"i",
+    "word":"shi",
+    "output":"21121121"
+  },
+  {
+    "variant":"hau_Latn",
+    "layer":0,
+    "token":"ama",
+    "word":"jama\u2019a.",
+    "output":"ama -> amama"
+  },
+  {
+    "variant":"hau_Latn",
+    "layer":0,
+    "token":" don",
+    "word":"don",
+    "output":"key -> donkey"
+  },
+  {
+    "variant":"hau_Latn",
+    "layer":0,
+    "token":"aa",
+    "word":"maaikatar.",
+    "output":"abac -> aabac"
+  },
+  {
+    "variant":"swh_Latn",
+    "layer":0,
+    "token":" w",
+    "word":"wanaoshiriki",
+    "output":"w"
+  },
+  {
+    "variant":"swh_Latn",
+    "layer":0,
+    "token":"jo",
+    "word":"kunjo",
+    "output":"ystick -> joystick"
+  },
+  {
+    "variant":"swh_Latn",
+    "layer":0,
+    "token":"usu",
+    "word":"kuhusu",
+    "output":"usu"
+  },
+  {
+    "variant":"swh_Latn",
+    "layer":0,
+    "token":",",
+    "word":"matumaini,",
+    "output":","
+  },
+  {
+    "variant":"swh_Latn",
+    "layer":0,
+    "token":"alu",
+    "word":"Hekalu",
+    "output":"alu"
+  },
+  {
+    "variant":"yor_Latn",
+    "layer":0,
+    "token":" b",
+    "word":"bii",
+    "output":"a c d e f g h i"
+  },
+  {
+    "variant":"yor_Latn",
+    "layer":0,
+    "token":"\u1ecd",
+    "word":"w\u1ecd\u0301n",
+    "output":"p -> \u1ecdp"
+  },
+  {
+    "variant":"yor_Latn",
+    "layer":0,
+    "token":" w",
+    "word":"w\u1ecd\u0301n",
+    "output":"w"
+  },
+  {
+    "variant":"yor_Latn",
+    "layer":0,
+    "token":"ti",
+    "word":"\u00e0ti",
+    "output":"pt -> tipt"
+  },
+  {
+    "variant":"yor_Latn",
+    "layer":0,
+    "token":" m\u00e9",
+    "word":"m\u00e9j\u00ec",
+    "output":"il -> m\u00e9il"
+  }
+]

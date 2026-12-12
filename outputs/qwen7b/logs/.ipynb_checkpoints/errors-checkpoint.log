@@ -1,0 +1,9 @@
+==== E37.analyze
+Traceback (most recent call last):
+  File "/workspace/nla_mling/nla_mling/pipeline.py", line 127, in run_step
+    step.fn(ctx, model)
+  File "/workspace/nla_mling/nla_mling/experiments/av_mech.py", line 128, in analyze
+    share = pd.DataFrame({"script": vs[top]}).value_counts(normalize=True).rename("top_changed").reset_index()
+                                    ~~^^^^^
+IndexError: index 151815 is out of bounds for axis 0 with size 151665
+

@@ -1,0 +1,13 @@
+torch>=2.4
+transformers==4.57.1
+accelerate>=1.0
+tokenizers>=0.21
+safetensors>=0.4
+huggingface_hub>=0.25
+numpy>=1.26
+pandas>=2.2
+pyarrow>=15
+scikit-learn>=1.4
+matplotlib>=3.8
+pyyaml>=6
+indic-transliteration>=2.3

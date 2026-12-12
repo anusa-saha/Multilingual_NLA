@@ -1,0 +1,16 @@
+[
+  {
+    "labels":"variant",
+    "rank":30,
+    "probe_before":0.9451369047,
+    "probe_after":0.0311460625,
+    "chance":0.0322580645
+  },
+  {
+    "labels":"script",
+    "rank":9,
+    "probe_before":0.9661496282,
+    "probe_after":0.4802772701,
+    "chance":0.1
+  }
+]

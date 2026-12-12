@@ -1,0 +1,174 @@
+[09:26:22] qwen7b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E34, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
+[09:26:22] qwen7b: start E07.analyze [cpu]
+[09:26:25] qwen7b: done  E07.analyze in 3s
+[09:26:25] qwen7b: start E08.jobs [cpu]
+/workspace/nla_mling/nla_mling/experiments/garbling.py:212: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  ctx.add_job(f"own_a{a:g}_{v}", rows[m].assign(steer="own", alpha=a), vec[m], steer=(s["layer"], s["per"][v] * s["norm"], a))
+[09:26:31] qwen7b: done  E08.jobs in 5s
+[09:26:31] qwen7b: start E17.analyze [cpu]
+[09:26:32] qwen7b: done  E17.analyze in 1s
+[09:26:32] qwen7b: start E24.analyze [cpu]
+[09:26:34] qwen7b: done  E24.analyze in 2s
+[09:26:34] qwen7b: start E28.analyze [cpu]
+[09:26:36] qwen7b: done  E28.analyze in 2s
+loading av model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.19s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.11s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.06it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.55it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.26it/s]
+[09:26:43] qwen7b: start E33.das [av]
+[09:41:47] qwen7b: done  E33.das in 904s
+[09:41:47] qwen7b: start E38.dla [av]
+[09:43:07] qwen7b: done  E38.dla in 81s
+[09:43:07] qwen7b: start E39.attribute [av]
+/workspace/nla_mling/nla_mling/experiments/av_mech.py:262: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  A[a + i, k, 0] = float(f["slot"].grad[i, av.slot].float() @ (f["slot"][i, av.slot].float() - null_emb[i]))
+[09:49:16] qwen7b: done  E39.attribute in 368s
+[09:49:16] qwen7b: start E41.av_states [av]
+[09:49:59] qwen7b: done  E41.av_states in 43s
+[09:50:00] qwen7b: explaining 31873 rows in 172 plain jobs, 41 special jobs
+[09:54:40] qwen7b:   4000 rows in 280s
+[09:59:50] qwen7b:   3840 rows in 310s
+[10:05:17] qwen7b:   3978 rows in 328s
+[10:10:47] qwen7b:   3900 rows in 330s
+[10:16:39] qwen7b:   4400 rows in 352s
+[10:21:48] qwen7b:   3911 rows in 310s
+[10:26:59] qwen7b:   3860 rows in 311s
+[10:32:19] qwen7b:   3984 rows in 320s
+[10:33:40] qwen7b:   E08/global_a0.05: 1000 rows in 81s
+[10:35:04] qwen7b:   E08/global_a0.1: 1000 rows in 84s
+[10:36:25] qwen7b:   E08/global_a0.2: 1000 rows in 80s
+[10:36:34] qwen7b:   E08/own_a0.05_ben_Beng: 100 rows in 10s
+[10:36:45] qwen7b:   E08/own_a0.05_hin_Deva: 100 rows in 11s
+[10:36:55] qwen7b:   E08/own_a0.05_sin_Sinh: 100 rows in 10s
+[10:37:03] qwen7b:   E08/own_a0.05_srp_Cyrl: 100 rows in 9s
+[10:37:13] qwen7b:   E08/own_a0.05_tam_Taml: 100 rows in 10s
+[10:37:21] qwen7b:   E08/own_a0.05_zho_Hans: 100 rows in 8s
+[10:37:31] qwen7b:   E08/own_a0.1_ben_Beng: 100 rows in 9s
+[10:37:42] qwen7b:   E08/own_a0.1_hin_Deva: 100 rows in 11s
+[10:37:53] qwen7b:   E08/own_a0.1_sin_Sinh: 100 rows in 11s
+[10:38:01] qwen7b:   E08/own_a0.1_srp_Cyrl: 100 rows in 8s
+[10:38:12] qwen7b:   E08/own_a0.1_tam_Taml: 100 rows in 10s
+[10:38:20] qwen7b:   E08/own_a0.1_zho_Hans: 100 rows in 8s
+[10:38:29] qwen7b:   E08/own_a0.2_ben_Beng: 100 rows in 9s
+[10:38:40] qwen7b:   E08/own_a0.2_hin_Deva: 100 rows in 11s
+[10:38:50] qwen7b:   E08/own_a0.2_sin_Sinh: 100 rows in 9s
+[10:38:58] qwen7b:   E08/own_a0.2_srp_Cyrl: 100 rows in 9s
+[10:39:08] qwen7b:   E08/own_a0.2_tam_Taml: 100 rows in 10s
+[10:39:16] qwen7b:   E08/own_a0.2_zho_Hans: 100 rows in 9s
+[10:41:44] qwen7b:   E09/cfg_global_g0.5: 1000 rows in 148s
+[10:44:33] qwen7b:   E09/cfg_global_g1: 1000 rows in 168s
+[10:47:29] qwen7b:   E09/cfg_global_g2: 1000 rows in 177s
+[10:47:52] qwen7b:   E09/cfg_language_g1_arb_Latn: 100 rows in 23s
+[10:48:15] qwen7b:   E09/cfg_language_g1_ben_Beng: 100 rows in 23s
+[10:48:33] qwen7b:   E09/cfg_language_g1_eng_Latn: 100 rows in 19s
+[10:48:56] qwen7b:   E09/cfg_language_g1_hau_Latn: 100 rows in 23s
+[10:49:15] qwen7b:   E09/cfg_language_g1_hin_Deva: 100 rows in 19s
+[10:49:34] qwen7b:   E09/cfg_language_g1_hin_Latn: 100 rows in 19s
+[10:49:53] qwen7b:   E09/cfg_language_g1_sin_Sinh: 100 rows in 19s
+[10:50:11] qwen7b:   E09/cfg_language_g1_srp_Cyrl: 100 rows in 19s
+[10:50:34] qwen7b:   E09/cfg_language_g1_tam_Taml: 100 rows in 23s
+[10:50:53] qwen7b:   E09/cfg_language_g1_zho_Hans: 100 rows in 19s
+[10:52:26] qwen7b:   E11/copy_oracle: 1000 rows in 93s
+[10:53:59] qwen7b:   E11/language_lexicon: 1000 rows in 93s
+[10:57:00] qwen7b:   E11/script_mask: 1000 rows in 181s
+[10:57:08] qwen7b:   E25/mean_sample: 64 rows in 7s
+[10:57:15] qwen7b:   E25/zero_sample: 64 rows in 7s
+[10:57:36] qwen7b:   E26/language_mean_sample: 248 rows in 21s
+[10:57:58] qwen7b:   E30/prior_samples: 256 rows in 22s
+[10:57:58] qwen7b: start E38.analyze [cpu]
+[10:58:01] qwen7b: done  E38.analyze in 3s
+[10:58:01] qwen7b: start E39.analyze [cpu]
+[10:58:02] qwen7b: done  E39.analyze in 1s
+[10:58:02] qwen7b: start E40.jobs [cpu]
+[10:58:03] qwen7b: done  E40.jobs in 1s
+[10:58:04] qwen7b: explaining 0 rows in 0 plain jobs, 5 special jobs
+[10:59:25] qwen7b:   E40/language_heads_k10: 1000 rows in 81s
+[11:00:46] qwen7b:   E40/random_k10: 1000 rows in 81s
+[11:02:16] qwen7b:   E40/script_heads_k10: 1000 rows in 90s
+[11:03:51] qwen7b:   E40/script_heads_k20: 1000 rows in 95s
+[11:05:16] qwen7b:   E40/script_heads_k5: 1000 rows in 85s
+loading base model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.13s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.08s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.06it/s]
+[11:05:22] qwen7b: start E41.compare [base]
+[11:06:35] qwen7b: done  E41.compare in 73s
+[11:06:35] qwen7b: start E41.analyze [cpu]
+[11:06:35] qwen7b: done  E41.analyze in 0s
+loading ar model
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.12it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.73it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.51it/s]
+reconstructor kitft/nla-qwen2.5-7b-L20-ar: all checkpoint weights loaded (Qwen2Model)
+[11:06:39] qwen7b: start E42.edits [ar]
+[11:10:46] qwen7b: done  E42.edits in 247s
+[11:10:46] qwen7b: scoring 218 jobs
+[11:34:52] qwen7b: start E01.analyze [cpu]
+[11:34:57] qwen7b: done  E01.analyze in 5s
+[11:34:57] qwen7b: start E05.analyze [cpu]
+[11:34:59] qwen7b: done  E05.analyze in 2s
+[11:34:59] qwen7b: start E06.analyze [cpu]
+[11:35:01] qwen7b: done  E06.analyze in 2s
+[11:35:01] qwen7b: start E08.analyze [cpu]
+[11:35:06] qwen7b: done  E08.analyze in 5s
+[11:35:06] qwen7b: start E09.analyze [cpu]
+[11:35:09] qwen7b: done  E09.analyze in 2s
+[11:35:09] qwen7b: start E11.analyze [cpu]
+[11:35:11] qwen7b: done  E11.analyze in 2s
+[11:35:11] qwen7b: start E12.jobs [cpu]
+[11:35:15] qwen7b: done  E12.jobs in 4s
+[11:35:15] qwen7b: start E15.analyze [cpu]
+[11:35:18] qwen7b: done  E15.analyze in 4s
+[11:35:18] qwen7b: start E16.analyze [cpu]
+[11:35:20] qwen7b: done  E16.analyze in 2s
+[11:35:20] qwen7b: start E18.analyze [cpu]
+[11:35:23] qwen7b: done  E18.analyze in 3s
+[11:35:23] qwen7b: start E18.sae_features [cpu]
+[11:35:23] qwen7b: E18: no SAE; skipped SAE feature analysis
+[11:35:23] qwen7b: done  E18.sae_features in 0s
+[11:35:23] qwen7b: start E23.analyze [cpu]
+[11:35:28] qwen7b: done  E23.analyze in 4s
+[11:35:28] qwen7b: start E25.analyze [cpu]
+[11:35:29] qwen7b: done  E25.analyze in 1s
+[11:35:29] qwen7b: start E26.analyze [cpu]
+[11:35:30] qwen7b: done  E26.analyze in 2s
+[11:35:30] qwen7b: start E27.analyze [cpu]
+[11:35:33] qwen7b: done  E27.analyze in 2s
+[11:35:33] qwen7b: start E29.analyze [cpu]
+[11:35:35] qwen7b: done  E29.analyze in 2s
+[11:35:35] qwen7b: start E30.analyze [cpu]
+[11:35:37] qwen7b: done  E30.analyze in 2s
+[11:35:37] qwen7b: start E31.analyze [cpu]
+[11:35:39] qwen7b: done  E31.analyze in 3s
+[11:35:39] qwen7b: start E32.analyze [cpu]
+[11:35:41] qwen7b: done  E32.analyze in 1s
+[11:35:41] qwen7b: start E33.analyze [cpu]
+[11:35:41] qwen7b: done  E33.analyze in 1s
+[11:35:41] qwen7b: start E36.analyze [cpu]
+[11:35:42] qwen7b: done  E36.analyze in 1s
+[11:35:42] qwen7b: start E40.analyze [cpu]
+[11:35:44] qwen7b: done  E40.analyze in 1s
+[11:35:44] qwen7b: start E42.analyze [cpu]
+[11:35:45] qwen7b: done  E42.analyze in 1s
+loading base model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.10s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.11it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.10it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.15it/s]
+[11:35:50] qwen7b: start E02.acts [base]
+[11:35:55] qwen7b: done  E02.acts in 5s
+[11:35:55] qwen7b: start E03.acts [base]
+[11:36:38] qwen7b: done  E03.acts in 43s
+[11:36:38] qwen7b: start E04.bits [base]
+[11:38:11] qwen7b: done  E04.bits in 93s
+[11:38:12] qwen7b: start E04.analyze [cpu]
+[11:38:13] qwen7b: done  E04.analyze in 2s
+loading av model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.11it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.08it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.04it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.45it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.28it/s]
+[11:38:19] qwen7b: explaining 8350 rows in 28 plain jobs, 0 special jobs
+[11:42:45] qwen7b:   3900 rows in 266s
+[11:47:21] qwen7b:   4450 rows in 277s
+loading ar model
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.11s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.11s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.39it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.21it/s]
+reconstructor kitft/nla-qwen2.5-7b-L20-ar: all checkpoint weights loaded (Qwen2Model)
+[11:47:26] qwen7b: scoring 28 jobs
+[11:50:58] qwen7b: start E02.analyze [cpu]
+[11:51:01] qwen7b: done  E02.analyze in 3s
+[11:51:01] qwen7b: start E03.analyze [cpu]
+[11:51:02] qwen7b: E03: English could not be split far enough to match: ['ben_Beng', 'sin_Sinh', 'tam_Taml'] (excluded from the share summary)
+[11:51:08] qwen7b: done  E03.analyze in 7s
+[11:51:08] qwen7b: start E12.analyze [cpu]
+[11:51:17] qwen7b: done  E12.analyze in 9s
+[11:51:19] qwen7b: finished; failed steps: none; failed generation jobs: none

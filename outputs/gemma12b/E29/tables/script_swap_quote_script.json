@@ -1,0 +1,23 @@
+[
+  {
+    "name_set":"English (Latin)",
+    "Latin":0.97,
+    "Devanagari":0.0,
+    "no quote":0.03,
+    "Cyrillic":0.0
+  },
+  {
+    "name_set":"English in Devanagari",
+    "Latin":0.9466666667,
+    "Devanagari":0.0133333333,
+    "no quote":0.04,
+    "Cyrillic":0.0
+  },
+  {
+    "name_set":"Hindi (Devanagari)",
+    "Latin":0.18,
+    "Devanagari":0.77,
+    "no quote":0.045,
+    "Cyrillic":0.005
+  }
+]

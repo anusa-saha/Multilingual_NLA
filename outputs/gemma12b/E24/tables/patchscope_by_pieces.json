@@ -1,0 +1,32 @@
+[
+  {
+    "pieces_bucket":"0",
+    "token_hit":0.0,
+    "word_hit":0.0,
+    "so_far_hit":0.0
+  },
+  {
+    "pieces_bucket":"1",
+    "token_hit":0.0,
+    "word_hit":0.0,
+    "so_far_hit":0.0
+  },
+  {
+    "pieces_bucket":"2",
+    "token_hit":0.0,
+    "word_hit":0.0,
+    "so_far_hit":0.0
+  },
+  {
+    "pieces_bucket":"3",
+    "token_hit":0.0,
+    "word_hit":0.0,
+    "so_far_hit":0.0
+  },
+  {
+    "pieces_bucket":"4+",
+    "token_hit":0.0,
+    "word_hit":0.0,
+    "so_far_hit":0.0
+  }
+]

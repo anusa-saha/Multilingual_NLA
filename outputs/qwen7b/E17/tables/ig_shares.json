@@ -1,0 +1,28 @@
+[
+  {
+    "target":"language",
+    "n":245,
+    "language_subspace_share":0.431010909,
+    "language_subspace_share_lo":0.3017950422,
+    "language_subspace_share_hi":0.5507610506,
+    "random_subspace_share":0.0149586396,
+    "random_subspace_share_lo":0.0053278413,
+    "random_subspace_share_hi":0.025673471,
+    "language_mean_direction_share":0.7098106048,
+    "language_mean_direction_share_lo":0.476766952,
+    "language_mean_direction_share_hi":0.9220324178
+  },
+  {
+    "target":"quote",
+    "n":192,
+    "language_subspace_share":0.2424840274,
+    "language_subspace_share_lo":0.2029132541,
+    "language_subspace_share_hi":0.2829525346,
+    "random_subspace_share":0.0111615406,
+    "random_subspace_share_lo":0.0051780243,
+    "random_subspace_share_hi":0.0211216644,
+    "language_mean_direction_share":0.4964123159,
+    "language_mean_direction_share_lo":0.2878732166,
+    "language_mean_direction_share_hi":0.6379097518
+  }
+]
