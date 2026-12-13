@@ -1,0 +1,321 @@
+{
+  "metadata": {
+    "target_sentence": "铃声 (Ring) 公司还与竞争对手 ADT 安保公司在一起官司中达成了庭外和解。",
+    "total_tokens": 27,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Arabic"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      10,
+      17,
+      18,
+      26
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      3,
+      4,
+      10,
+      12,
+      18,
+      21,
+      25
+    ],
+    "faithful_syntax_tokens": [
+      8,
+      9,
+      17,
+      19
+    ],
+    "faithful_semantic_tokens": [
+      7,
+      13,
+      14,
+      15,
+      16
+    ],
+    "faithful_anticipatory_tokens": [
+      20,
+      22,
+      23,
+      24
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      5,
+      6,
+      11,
+      26
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      6,
+      14
+    ],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          20
+        ],
+        "anticipated_concept": "Completion of `达` as reaching an agreement or settlement"
+      },
+      {
+        "token_indices": [
+          22,
+          23,
+          24
+        ],
+        "anticipated_concept": "The compound `庭外和解` (out-of-court settlement) before the phrase is complete"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        5,
+        7,
+        13,
+        16
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "Green Dot"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "Adobe"
+      },
+      {
+        "token_idx": 16,
+        "substituted_concept": "康卡斯特通讯公司"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 3,
+        "hybrid_word": "Ring",
+        "description": "Chinese context with an English lexical item"
+      },
+      {
+        "token_idx": 5,
+        "hybrid_word": "BING BING",
+        "description": "Chinese explanatory context with an English uppercase sound label"
+      }
+    ],
+    "token_reduplication_indices": [
+      17,
+      23,
+      25
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          10,
+          11,
+          12,
+          13,
+          15,
+          16
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          11,
+          12,
+          13,
+          15
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P1",
+        "token_indices": [
+          16,
+          19,
+          21
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "girl",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "classroom",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Japanese",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Japanese",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          4,
+          15
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          10,
+          17,
+          19
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "negative_tone": [
+      7
+    ]
+  }
+}

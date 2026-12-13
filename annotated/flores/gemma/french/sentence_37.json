@@ -1,0 +1,265 @@
+{
+  "metadata": {
+    "target_sentence": "La luminosité et la rotation sont utilisées conjointement afin de déterminer le nombre de Rossby d'une étoile, qui est lié au flux de plasma.",
+    "total_tokens": 32,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Spanish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20,
+        21
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      10,
+      18,
+      20,
+      22,
+      30
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      8,
+      11,
+      12,
+      13,
+      16,
+      21,
+      25,
+      27,
+      29
+    ],
+    "faithful_semantic_tokens": [
+      17,
+      24,
+      26,
+      28
+    ],
+    "faithful_anticipatory_tokens": [
+      19
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      4,
+      5,
+      6,
+      9,
+      14,
+      15,
+      23,
+      31
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3,
+      4
+    ],
+    "off_topic_jumps": [
+      16,
+      21
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The model anticipates the Rossby-number concept before the word is completed."
+      },
+      {
+        "token_indices": [
+          19,
+          20
+        ],
+        "anticipated_concept": "The model anticipates the elided form d'une before the noun étoile appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        2
+      ],
+      [
+        6
+      ],
+      [
+        14
+      ],
+      [
+        23,
+        25
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        6,
+        23,
+        25,
+        31
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 23,
+        "substituted_concept": "masse"
+      },
+      {
+        "token_idx": 25,
+        "substituted_concept": "nombre de Reynolds"
+      },
+      {
+        "token_idx": 31,
+        "substituted_concept": "flux magnétique"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 14,
+        "hybrid_word": "el",
+        "description": "French context with Spanish article substitution"
+      }
+    ],
+    "token_reduplication_indices": [
+      6
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P3",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P1",
+        "token_indices": [
+          5
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "negative_tone": [
+      1,
+      17
+    ]
+  }
+}

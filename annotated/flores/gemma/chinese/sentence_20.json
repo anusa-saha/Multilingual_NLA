@@ -1,0 +1,287 @@
+{
+  "metadata": {
+    "target_sentence": "这部由瑞恩·高斯林 (Ryan Gosling) 和艾玛·斯通 (Emma Stone) 主演的电影获得了各大奖项的提名。",
+    "total_tokens": 35,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Russian",
+      "Japanese",
+      "Arabic",
+      "Greek"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      9,
+      14,
+      20,
+      23,
+      26,
+      27,
+      28,
+      33,
+      34
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        29,
+        30,
+        31
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      12,
+      19,
+      22,
+      25,
+      31,
+      33
+    ],
+    "faithful_syntax_tokens": [
+      9,
+      14,
+      20,
+      24,
+      26,
+      27,
+      32
+    ],
+    "faithful_semantic_tokens": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      15,
+      16,
+      17,
+      18,
+      23,
+      34
+    ],
+    "faithful_anticipatory_tokens": [
+      10,
+      11,
+      21,
+      28,
+      29,
+      30
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      13
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      6,
+      22
+    ],
+    "off_topic_jumps": [
+      4,
+      7,
+      11,
+      26,
+      28,
+      30
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10,
+          11
+        ],
+        "anticipated_concept": "The surname Gosling is correctly anticipated after the English first name Ryan."
+      },
+      {
+        "token_indices": [
+          15,
+          16
+        ],
+        "anticipated_concept": "The full name Emma Stone is anticipated from the initial character sequence 艾玛."
+      },
+      {
+        "token_indices": [
+          28,
+          29,
+          30
+        ],
+        "anticipated_concept": "The continuation is correctly anticipated as an awards or recognition phrase."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        13,
+        14,
+        23
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 13,
+        "substituted_concept": "莱昂纳多·迪卡普里奥"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "Barbie"
+      },
+      {
+        "token_idx": 23,
+        "substituted_concept": "瑞茜·威瑟斯彭"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 29,
+        "actual_word": "各大",
+        "synonym_used": "many"
+      },
+      {
+        "token_idx": 33,
+        "actual_word": "提名",
+        "synonym_used": "nominations"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          4,
+          5,
+          10,
+          11,
+          12,
+          16,
+          17,
+          21,
+          22
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 7,
+        "hybrid_word": "госсер",
+        "description": "Chinese context with Cyrillic transliteration-like output"
+      },
+      {
+        "token_idx": 18,
+        "hybrid_word": "سكرية",
+        "description": "Chinese context with Arabic-script contamination"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P3",
+        "token_indices": [
+          24
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      24,
+      25,
+      28,
+      29,
+      31,
+      34
+    ],
+    "negative_tone": [
+      1
+    ]
+  }
+}

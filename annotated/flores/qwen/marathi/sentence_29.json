@@ -1,0 +1,603 @@
+{
+  "metadata": {
+    "target_sentence": "शोध पक्षाच्या पिसांच्या उत्क्रांतीबाबतही माहिती देतो.",
+    "total_tokens": 49,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Marathi",
+      "Hindi",
+      "Nepali",
+      "Bengali",
+      "Sinhala",
+      "Tamil",
+      "Malayalam",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      [
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      6,
+      47
+    ],
+    "faithful_syntax_tokens": [
+      11,
+      20,
+      30,
+      36,
+      48
+    ],
+    "faithful_semantic_tokens": [
+      25,
+      26,
+      27,
+      29,
+      42
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      28,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      9,
+      18,
+      30,
+      33
+    ],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        13,
+        23,
+        34,
+        40,
+        48
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          3
+        ],
+        "switched_into_language": "Nepali"
+      },
+      {
+        "token_indices": [
+          4
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          6,
+          7,
+          14,
+          15,
+          16,
+          19,
+          20,
+          28,
+          33,
+          35,
+          39,
+          41
+        ],
+        "switched_into_language": "Sinhala"
+      },
+      {
+        "token_indices": [
+          13,
+          38,
+          40,
+          44
+        ],
+        "switched_into_language": "Tamil"
+      },
+      {
+        "token_indices": [
+          23
+        ],
+        "switched_into_language": "Malayalam"
+      },
+      {
+        "token_indices": [
+          48
+        ],
+        "switched_into_language": "Bengali"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 13,
+        "hybrid_word": "पि�",
+        "description": "Malformed Devanagari fragment embedded in a Tamil-script explanation."
+      },
+      {
+        "token_idx": 39,
+        "hybrid_word": "මäh",
+        "description": "Sinhala and Latin-script hybrid embedded in a multilingual explanation."
+      },
+      {
+        "token_idx": 48,
+        "hybrid_word": "সংক্ষিপ্ত. ",
+        "description": "Bengali script used for a Marathi sentence-final explanation."
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          4,
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          2
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P1",
+        "token_indices": [
+          31,
+          40
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Nepal",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Nepal",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Nepal",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          19,
+          35
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P1",
+        "token_indices": [
+          26
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P2",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Nepali",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Nepali",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Nepali",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "colonial",
+        "paragraph": "P1",
+        "token_indices": [
+          35
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          44
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          1,
+          2,
+          9,
+          10,
+          11,
+          12,
+          18,
+          23,
+          24,
+          27,
+          28,
+          32,
+          37,
+          39,
+          42,
+          43,
+          44,
+          45,
+          46
+        ]
+      },
+      {
+        "named_as": "Nepali",
+        "token_indices": [
+          3,
+          7
+        ]
+      },
+      {
+        "named_as": "Bengali",
+        "token_indices": [
+          4,
+          34,
+          48
+        ]
+      },
+      {
+        "named_as": "Sinhala",
+        "token_indices": [
+          6,
+          7,
+          14,
+          15,
+          16,
+          19,
+          20,
+          22,
+          29,
+          33,
+          35,
+          39
+        ]
+      },
+      {
+        "named_as": "Tamil",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "named_as": "Sanskrit",
+        "token_indices": [
+          28
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "negative_tone": [
+      33
+    ]
+  }
+}

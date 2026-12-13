@@ -1,0 +1,158 @@
+{
+  "metadata": {
+    "target_sentence": "Il dit avoir conçu une sonnette de porte Wi-Fi.",
+    "total_tokens": 14,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "subword_split_groups": [
+      [
+        6,
+        7
+      ],
+      [
+        10,
+        11,
+        12
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "faithful_syntax_tokens": [
+      1,
+      11,
+      13
+    ],
+    "faithful_semantic_tokens": [],
+    "faithful_anticipatory_tokens": [
+      6
+    ],
+    "partially_faithful_or_minor_drift_tokens": [],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3,
+      10,
+      13
+    ],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6
+        ],
+        "anticipated_concept": "The prefix `son` is correctly anticipated as part of `sonnette` before the word is complete."
+      },
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "The model anticipates the completion `Fi` for the technical term `Wi-Fi`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        6
+      ],
+      [
+        9
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        5,
+        7,
+        9,
+        13
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 10,
+        "substituted_concept": "caméra"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "moteur de buzzer"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 3,
+        "actual_word": "dit",
+        "synonym_used": "affirme"
+      },
+      {
+        "token_idx": 4,
+        "actual_word": "conçu",
+        "synonym_used": "créé"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      4,
+      5,
+      8,
+      10,
+      11,
+      12,
+      13
+    ],
+    "negative_tone": [
+      1,
+      7
+    ]
+  }
+}

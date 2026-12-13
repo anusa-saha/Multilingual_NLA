@@ -1,0 +1,381 @@
+{
+  "metadata": {
+    "target_sentence": "M. Siminoff a déclaré que les ventes ont augmenté après son apparition en 2013 dans un épisode de Shark Tank où le panel de la série a refusé de financer la start-up.",
+    "total_tokens": 44,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Spanish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      36,
+      39
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4
+      ],
+      [
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        37,
+        38
+      ],
+      [
+        40,
+        41,
+        42
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      4,
+      6,
+      10,
+      11,
+      20,
+      25,
+      26,
+      35,
+      38,
+      42
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      9,
+      12,
+      14,
+      21,
+      22,
+      23,
+      24,
+      28,
+      30,
+      31,
+      33,
+      39,
+      41
+    ],
+    "faithful_semantic_tokens": [
+      8,
+      15,
+      17,
+      18,
+      27,
+      29,
+      32,
+      34,
+      36,
+      37,
+      40
+    ],
+    "faithful_anticipatory_tokens": [
+      13
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      5,
+      16,
+      43
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2,
+      19
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      12,
+      25,
+      34
+    ],
+    "off_topic_jumps": [
+      4,
+      12,
+      16,
+      34,
+      41,
+      43
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "The model predicts augmenté immediately after the auxiliary verb ont."
+      },
+      {
+        "token_indices": [
+          13
+        ],
+        "anticipated_concept": "The model anticipates a media or public appearance after son."
+      },
+      {
+        "token_indices": [
+          17,
+          18,
+          19
+        ],
+        "anticipated_concept": "The model tracks the formation of the year 2013 before the number is complete."
+      },
+      {
+        "token_indices": [
+          25
+        ],
+        "anticipated_concept": "The model predicts Tank after the show title fragment Shark."
+      },
+      {
+        "token_indices": [
+          34
+        ],
+        "anticipated_concept": "The model anticipates completion of refusé from the prefix refus."
+      },
+      {
+        "token_indices": [
+          37
+        ],
+        "anticipated_concept": "The model anticipates financer from the prefix financ."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        19
+      ],
+      [
+        34
+      ],
+      [
+        40,
+        41
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        2,
+        3,
+        6,
+        8,
+        16,
+        19,
+        21,
+        24
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 8,
+        "substituted_concept": "robot product"
+      },
+      {
+        "token_idx": 19,
+        "substituted_concept": "peluches"
+      },
+      {
+        "token_idx": 21,
+        "substituted_concept": "the hosts of Mythbusters"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "storage wars"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 6,
+        "actual_word": "déclaré",
+        "synonym_used": "stated"
+      },
+      {
+        "token_idx": 34,
+        "actual_word": "refus",
+        "synonym_used": "rejected"
+      },
+      {
+        "token_idx": 37,
+        "actual_word": "financ",
+        "synonym_used": "funding"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          19
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P3",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "USA",
+        "paragraph": "P3",
+        "token_indices": [
+          26
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Japanese",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P3",
+        "token_indices": [
+          16
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Japanese",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "named_as": "Russian",
+        "token_indices": [
+          16
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      27,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "negative_tone": [
+      2
+    ]
+  }
+}

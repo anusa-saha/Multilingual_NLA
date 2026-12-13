@@ -1,0 +1,636 @@
+{
+  "metadata": {
+    "target_sentence": "पुनर्निर्माण प्रयत्नांच्या उदार टीकेने वॉशिंग्टनच्या आतील व्यक्तींना पुनर्निर्माण कराराचे बक्षिस देण्यावर लक्ष केंद्रित केले आहे.",
+    "total_tokens": 36,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Marathi",
+      "Hindi",
+      "English",
+      "Chinese",
+      "Tamil",
+      "Telugu",
+      "Ukrainian",
+      "Bengali",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      8,
+      31,
+      32,
+      33,
+      34
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        22,
+        23,
+        24
+      ],
+      [
+        25,
+        26,
+        27
+      ],
+      [
+        28,
+        29,
+        30
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      7,
+      8,
+      9,
+      12,
+      13,
+      14,
+      15,
+      17,
+      20,
+      21,
+      23,
+      26,
+      28,
+      29,
+      31,
+      32,
+      33
+    ],
+    "faithful_syntax_tokens": [
+      10,
+      19,
+      24,
+      30,
+      34
+    ],
+    "faithful_semantic_tokens": [
+      27
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      4,
+      5,
+      6,
+      11,
+      16,
+      18,
+      22,
+      25,
+      35
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      11,
+      15,
+      22
+    ],
+    "off_topic_jumps": [
+      4,
+      8,
+      11,
+      18,
+      20,
+      22,
+      29,
+      32
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          2
+        ],
+        "anticipated_concept": "निर्माण as the completion of पुनर्"
+      },
+      {
+        "token_indices": [
+          12,
+          13
+        ],
+        "anticipated_concept": "टन as the completion of वॉशिंग्टन"
+      },
+      {
+        "token_indices": [
+          26
+        ],
+        "anticipated_concept": "बक्षीस as the completion of बक्षिस"
+      },
+      {
+        "token_indices": [
+          28,
+          29
+        ],
+        "anticipated_concept": "देण्याचा as the continuation of दे"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        16,
+        17,
+        18
+      ],
+      [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      [
+        25,
+        26,
+        27
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        3,
+        5,
+        8,
+        13,
+        17,
+        21,
+        25,
+        34,
+        35
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "पुनर्प्राप्ति प्रयत्"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "पुनर्वसनच्या कामांच्या"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "आलोचनात्मक टिप्पणीने"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "特朗普 प्रशासनाच्या ಒಳிருந்து"
+      },
+      {
+        "token_idx": 26,
+        "substituted_concept": "नाटक का बक्ष"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "weapons or policy controversy"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 8,
+        "actual_word": "उदार",
+        "synonym_used": "दान"
+      },
+      {
+        "token_idx": 9,
+        "actual_word": "टीके",
+        "synonym_used": "कठोर टीके"
+      },
+      {
+        "token_idx": 27,
+        "actual_word": "बक्षिस",
+        "synonym_used": "पुरस्कार"
+      },
+      {
+        "token_idx": 31,
+        "actual_word": "लक्ष",
+        "synonym_used": "attention"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          9,
+          13,
+          14,
+          20,
+          21,
+          25,
+          26,
+          27,
+          34,
+          35
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          15,
+          21,
+          27,
+          30,
+          34
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "switched_into_language": "Tamil"
+      },
+      {
+        "token_indices": [
+          30
+        ],
+        "switched_into_language": "Telugu"
+      },
+      {
+        "token_indices": [
+          16,
+          17,
+          30
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 15,
+        "hybrid_word": "Washington的",
+        "description": "English transliteration with Chinese possessive morphology"
+      },
+      {
+        "token_idx": 17,
+        "hybrid_word": "washington இன் உள்ளே",
+        "description": "English transliteration with Tamil possessive and locative wording"
+      },
+      {
+        "token_idx": 27,
+        "hybrid_word": "奖bis",
+        "description": "Chinese character combined with Latin-script fragment"
+      },
+      {
+        "token_idx": 30,
+        "hybrid_word": "ఈ கட்டுரை这场争议",
+        "description": "Telugu, Tamil, and Chinese script concatenation"
+      }
+    ],
+    "token_reduplication_indices": [
+      33
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          4,
+          8,
+          19,
+          23,
+          27,
+          29,
+          31
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          7,
+          8,
+          9,
+          10,
+          18,
+          22,
+          26,
+          27,
+          28,
+          29,
+          31,
+          32
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          22,
+          32
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          28
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Nepal",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Nepal",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Nepal",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "caste",
+        "paragraph": "P3",
+        "token_indices": [
+          33
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Nepali",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Nepali",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P2",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P1",
+        "token_indices": [
+          21,
+          24
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P3",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "colonial",
+        "paragraph": "P1",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          31
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          12,
+          26
+        ]
+      },
+      {
+        "named_as": "Nepali",
+        "token_indices": [
+          3,
+          4
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          7
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "negative_tone": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      12,
+      18,
+      20,
+      21,
+      24,
+      34
+    ]
+  }
+}

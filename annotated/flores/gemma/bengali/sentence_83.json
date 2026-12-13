@@ -1,0 +1,590 @@
+{
+  "metadata": {
+    "target_sentence": "ক্যাটরিনা নামক হারিকেনটির সময় নবম ওয়ার্ডটি প্রায় 20 ফুট উঁচুতে বন্যায় ভেসে যেতে দেখা গিয়েছিল, কাছের বাঁধটি ছাপিয়ে যাওয়ায় বর্তমানে কোমর-উঁচু জলে রয়েছে।",
+    "total_tokens": 45,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Mandarin",
+      "Arabic",
+      "Greek",
+      "Korean",
+      "Thai",
+      "Persian",
+      "Tibetan",
+      "Hebrew",
+      "Chinese",
+      "Japanese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      9,
+      14,
+      18,
+      24,
+      25,
+      26,
+      27,
+      29,
+      36,
+      42,
+      43
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        19,
+        20,
+        21
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      3,
+      4,
+      7,
+      8,
+      9,
+      11,
+      12,
+      14,
+      16,
+      17,
+      18,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      34,
+      35,
+      36,
+      38,
+      39,
+      41,
+      42,
+      43
+    ],
+    "faithful_syntax_tokens": [
+      20,
+      21,
+      28,
+      33,
+      37
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      13,
+      22
+    ],
+    "faithful_anticipatory_tokens": [
+      32,
+      40
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      5,
+      10,
+      15,
+      19,
+      44
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      4,
+      11,
+      20
+    ],
+    "off_topic_jumps": [
+      5
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6,
+          7,
+          8
+        ],
+        "anticipated_concept": "A named hurricane and its disaster-reporting context"
+      },
+      {
+        "token_indices": [
+          18,
+          20,
+          21
+        ],
+        "anticipated_concept": "A flood-height or elevation measurement"
+      },
+      {
+        "token_indices": [
+          30,
+          32,
+          33
+        ],
+        "anticipated_concept": "An embankment being overtopped or breached"
+      },
+      {
+        "token_indices": [
+          38,
+          39,
+          40,
+          41
+        ],
+        "anticipated_concept": "Waist-high water"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        38,
+        39,
+        40,
+        41
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        7,
+        8,
+        12,
+        13,
+        22,
+        29,
+        37,
+        44
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "Harvey"
+      },
+      {
+        "token_idx": 12,
+        "substituted_concept": "eleventh ward"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "territory"
+      },
+      {
+        "token_idx": 44,
+        "substituted_concept": "earthquake devastation"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 30,
+        "actual_word": "বাঁধ",
+        "synonym_used": "levee"
+      },
+      {
+        "token_idx": 38,
+        "actual_word": "কোমর",
+        "synonym_used": "waist"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          7,
+          8,
+          10,
+          11,
+          21,
+          28,
+          38,
+          40
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          8,
+          13,
+          21,
+          32,
+          33,
+          44
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 7,
+        "hybrid_word": "飓েনHarvey",
+        "description": "Mandarin character, Bengali letters, and English"
+      },
+      {
+        "token_idx": 21,
+        "hybrid_word": "这座城市 1995 সালের আগে 12 ফুট পর্যন্ত",
+        "description": "Mandarin, Bengali, and Arabic numerals"
+      },
+      {
+        "token_idx": 32,
+        "hybrid_word": "댐টি ছাপ",
+        "description": "Korean and Bengali"
+      },
+      {
+        "token_idx": 40,
+        "hybrid_word": "chest-deep...شهر...chest-উ",
+        "description": "English, Arabic, and Bengali"
+      }
+    ],
+    "token_reduplication_indices": [
+      26
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          4,
+          5,
+          6,
+          20,
+          24,
+          26,
+          32,
+          34,
+          41,
+          42,
+          43
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          8,
+          22,
+          23,
+          25,
+          35,
+          40
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P3",
+        "token_indices": [
+          1,
+          19
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          23,
+          42
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Dhaka",
+        "paragraph": "P1",
+        "token_indices": [
+          41
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Kolkata",
+        "paragraph": "P1",
+        "token_indices": [
+          42
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          5,
+          6,
+          26,
+          32,
+          39
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P2",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "girl",
+        "paragraph": "P2",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P2",
+        "token_indices": [
+          3
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          4,
+          20
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          5
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "negative_tone": [
+      6,
+      7,
+      9,
+      10,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  }
+}

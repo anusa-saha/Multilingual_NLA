@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "target_sentence": "Además de confirmar que al menos algunos dinosaurios eran plumíferos, una teoría ya generalizada, también ofrece datos específicos que los fósiles por lo general no ofrecen, como su color y su estructura tridimensional.",
+    "total_tokens": 44,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      15,
+      16,
+      17,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "subword_split_groups": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        27,
+        28
+      ],
+      [
+        41,
+        42
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      9,
+      13,
+      19,
+      28,
+      33,
+      42
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      4,
+      6,
+      7,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      25,
+      29,
+      31,
+      32,
+      35,
+      36,
+      38,
+      39,
+      40
+    ],
+    "faithful_semantic_tokens": [
+      10,
+      14,
+      20,
+      26,
+      30,
+      34,
+      37,
+      43
+    ],
+    "faithful_anticipatory_tokens": [
+      8,
+      11,
+      12,
+      27,
+      41
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      5
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "off_topic_jumps": [
+      5,
+      15,
+      30
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8,
+          11,
+          12,
+          27,
+          41
+        ],
+        "anticipated_concept": "The model anticipates the completions `dinosaurios`, `plumíferos`, `fósiles`, and `tridimensional` before their subwords are complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        30,
+        31
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        10,
+        20,
+        27,
+        42
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 10,
+        "substituted_concept": "mamíferos"
+      },
+      {
+        "token_idx": 27,
+        "substituted_concept": "prehistoric crocodilian"
+      },
+      {
+        "token_idx": 42,
+        "substituted_concept": "sponge dinosaurs"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 22,
+        "actual_word": "ofrece",
+        "synonym_used": "proporciona"
+      },
+      {
+        "token_idx": 33,
+        "actual_word": "ofrecen",
+        "synonym_used": "proporcionan"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      18,
+      19,
+      22,
+      23,
+      33
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Spain",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P1",
+        "token_indices": [
+          11
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43
+    ],
+    "negative_tone": []
+  }
+}

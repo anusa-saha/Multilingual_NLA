@@ -1,0 +1,378 @@
+{
+  "metadata": {
+    "target_sentence": "গভর্নর অফিস থেকে জানানো হয়েছে যে আহতদের মধ্যে উনিশজন পুলিশ অফিসার ছিল।",
+    "total_tokens": 19,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Mandarin",
+      "Russian",
+      "Persian",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      15,
+      16,
+      17
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        12,
+        13,
+        14
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      16,
+      17
+    ],
+    "faithful_syntax_tokens": [
+      14
+    ],
+    "faithful_semantic_tokens": [],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      12,
+      18
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      2
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      4
+    ],
+    "off_topic_jumps": [
+      13,
+      18
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          13
+        ],
+        "anticipated_concept": "The prefix `উনিশ` is correctly interpreted as the beginning of the number nineteen before `জন` completes `উনিশজন`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        12,
+        13
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        9,
+        10,
+        11,
+        12,
+        14,
+        17,
+        18
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 10,
+        "substituted_concept": "militants"
+      },
+      {
+        "token_idx": 12,
+        "substituted_concept": "firefighters"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "children"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "one police member"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 15,
+        "actual_word": "পুলিশ",
+        "synonym_used": "policeman"
+      },
+      {
+        "token_idx": 16,
+        "actual_word": "অফিসার",
+        "synonym_used": "police officer"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          8,
+          10,
+          12,
+          14,
+          17
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          10,
+          11
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 10,
+        "hybrid_word": "被害কারীদের",
+        "description": "Mandarin characters combined with Bengali characters"
+      },
+      {
+        "token_idx": 11,
+        "hybrid_word": "伤者দের",
+        "description": "Mandarin characters combined with Bengali characters"
+      },
+      {
+        "token_idx": 14,
+        "hybrid_word": "23জন",
+        "description": "Arabic numerals combined with Bengali morphology"
+      },
+      {
+        "token_idx": 2,
+        "hybrid_word": "governborn",
+        "description": "English and malformed transliterated Bengali"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          6,
+          7,
+          9,
+          10,
+          13
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          3,
+          7,
+          16
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P3",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          5,
+          11,
+          12,
+          14,
+          17
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          3,
+          9
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Kolkata",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          16
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          7,
+          9
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "children",
+        "paragraph": "P2",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "riot",
+        "paragraph": "P3",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "riot",
+        "paragraph": "P2",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P1",
+        "token_indices": [
+          18
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "named_as": "Greek",
+        "token_indices": [
+          17
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "negative_tone": [
+      8,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18
+    ]
+  }
+}

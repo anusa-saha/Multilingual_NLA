@@ -1,0 +1,380 @@
+{
+  "metadata": {
+    "target_sentence": "A luminosidade e rotação são utilizadas em conjunto para definir o número de Rossby de uma estrela, o qual tem relação com o fluxo de plasma.",
+    "total_tokens": 38,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      4,
+      8,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      21,
+      22,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      35,
+      36
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        33,
+        34
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      7,
+      10,
+      12,
+      15,
+      20,
+      25,
+      30,
+      34,
+      36
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      8,
+      9,
+      11,
+      13,
+      14,
+      16,
+      17,
+      18,
+      21,
+      22,
+      26,
+      27,
+      28,
+      31,
+      32
+    ],
+    "faithful_semantic_tokens": [
+      19,
+      23,
+      24,
+      29,
+      33
+    ],
+    "faithful_anticipatory_tokens": [
+      35
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      5,
+      6,
+      37
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      2,
+      5,
+      16,
+      20,
+      23,
+      31
+    ],
+    "off_topic_jumps": [
+      1,
+      3,
+      8,
+      23,
+      30,
+      34
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          19
+        ],
+        "anticipated_concept": "The model anticipates the completion of the technical term Rossby before token 20."
+      },
+      {
+        "token_indices": [
+          23,
+          24
+        ],
+        "anticipated_concept": "The model anticipates the completion of estrela from the truncated prefix est/estrel."
+      },
+      {
+        "token_indices": [
+          33
+        ],
+        "anticipated_concept": "The model anticipates the physical concept of fluxo before the word is completed."
+      },
+      {
+        "token_indices": [
+          35
+        ],
+        "anticipated_concept": "The model anticipates plasma as the complement of fluxo de."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        19,
+        20
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        5,
+        6,
+        10,
+        17,
+        21,
+        27,
+        29,
+        37
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "beauty and freshness"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "satellite and traffic-model parameters"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "bandwidth or satellite counts"
+      },
+      {
+        "token_idx": 27,
+        "substituted_concept": "orbital activity index"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 33,
+        "actual_word": "flux",
+        "synonym_used": "flow"
+      },
+      {
+        "token_idx": 36,
+        "actual_word": "plasma",
+        "synonym_used": "magnetic-field or solar-wind material"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          2
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          2
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 29,
+        "hybrid_word": "Massa志态",
+        "description": "Portuguese lexical material combined with Chinese characters"
+      },
+      {
+        "token_idx": 27,
+        "hybrid_word": "巴西 Portuguese",
+        "description": "Chinese characters combined with Portuguese"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          30
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P1",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          11,
+          14,
+          18,
+          21,
+          26,
+          28,
+          29,
+          33,
+          34
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      5,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      22,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "negative_tone": [
+      1
+    ]
+  }
+}

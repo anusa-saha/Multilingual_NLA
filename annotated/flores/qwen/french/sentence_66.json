@@ -1,0 +1,372 @@
+{
+  "metadata": {
+    "target_sentence": "Les batteurs d'ordre moyen, Sachin Tendulkar et Rahul Dravid, ont obtenu de bons résultats et ont accompli un century ensemble.",
+    "total_tokens": 35,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Hindi"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      8,
+      16,
+      17,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      31,
+      32,
+      33
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        29,
+        30
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      30,
+      32
+    ],
+    "faithful_syntax_tokens": [
+      16,
+      20,
+      21,
+      24,
+      25,
+      27,
+      28,
+      33
+    ],
+    "faithful_semantic_tokens": [
+      8,
+      17,
+      18,
+      22,
+      26,
+      29
+    ],
+    "faithful_anticipatory_tokens": [
+      13,
+      31
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      9,
+      10,
+      12,
+      14,
+      34
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      8,
+      14
+    ],
+    "off_topic_jumps": [
+      15,
+      29
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          13
+        ],
+        "anticipated_concept": "The surname Tendulkar is predicted from the partial name `Tend`."
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The surname Dravid is predicted from the partial name `Rahul`."
+      },
+      {
+        "token_indices": [
+          31
+        ],
+        "anticipated_concept": "A major cricket accomplishment, possibly a century or partnership, is anticipated after `un`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        19,
+        20,
+        23,
+        26,
+        34
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 20,
+        "substituted_concept": "Sourav Ganguly"
+      },
+      {
+        "token_idx": 23,
+        "substituted_concept": "Glenn Maxwell and Steve Smith"
+      },
+      {
+        "token_idx": 34,
+        "substituted_concept": "Ashwin and Dhoni"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 32,
+        "hybrid_word": "एक पांच खेल दो खिलाड़ी ने made centuries",
+        "description": "Hindi and English cricket phrasing"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Quebec",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          6
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          15,
+          16,
+          25
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "rural",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          0
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          28,
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P2",
+        "token_indices": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          28
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "folk",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "legend",
+        "paragraph": "P2",
+        "token_indices": [
+          13,
+          14,
+          15,
+          16,
+          19
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          12,
+          13
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          30
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      14
+    ],
+    "invented_quote": [
+      0,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34
+    ],
+    "negative_tone": [
+      6,
+      7
+    ]
+  }
+}

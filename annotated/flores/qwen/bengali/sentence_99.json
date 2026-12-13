@@ -1,0 +1,1139 @@
+{
+  "metadata": {
+    "target_sentence": "ডাঃ মোল মনে করছেন হাসপাতালের রোগীদের মধ্যে যারা পোকায় সংক্রামিত হয়েছেন তাদের মধ্যে অন্তত দু'জন হাসপাতাল কর্মী।",
+    "total_tokens": 121,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Assamese",
+      "Mandarin",
+      "Tamil",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      [
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      [
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      7,
+      11,
+      17,
+      22,
+      26,
+      43,
+      44,
+      49,
+      58,
+      69,
+      78,
+      90,
+      103,
+      119
+    ],
+    "faithful_syntax_tokens": [
+      13,
+      14,
+      15,
+      16,
+      27,
+      28,
+      48
+    ],
+    "faithful_semantic_tokens": [
+      33,
+      35,
+      54,
+      65,
+      112
+    ],
+    "faithful_anticipatory_tokens": [
+      117
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      29,
+      30,
+      31,
+      32,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      45,
+      46,
+      47,
+      50,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      66,
+      67,
+      68,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      116,
+      118,
+      120
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      13,
+      18,
+      27,
+      31,
+      46,
+      70,
+      73,
+      79,
+      92,
+      94,
+      95,
+      97,
+      99,
+      105,
+      106,
+      107,
+      108,
+      110,
+      112,
+      119
+    ],
+    "off_topic_jumps": [
+      1,
+      3,
+      8,
+      27,
+      34,
+      36,
+      39,
+      41,
+      43,
+      45,
+      49,
+      53,
+      57,
+      61,
+      63,
+      68,
+      73,
+      76,
+      79,
+      89,
+      91,
+      95,
+      99,
+      104,
+      118,
+      120
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          22
+        ],
+        "anticipated_concept": "The model anticipates `হাসপাতাল` as a medical institution before the word is complete."
+      },
+      {
+        "token_indices": [
+          54
+        ],
+        "anticipated_concept": "The model anticipates an insect or parasite interpretation while `পোকা` is still being completed."
+      },
+      {
+        "token_indices": [
+          65
+        ],
+        "anticipated_concept": "The model anticipates an infection concept before `সংক্রামিত` is complete."
+      },
+      {
+        "token_indices": [
+          117
+        ],
+        "anticipated_concept": "The model anticipates a worker-related noun before `কর্মী` is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 49,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 58,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 69,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 78,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 84,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 90,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 96,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 103,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 112,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 119,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        41,
+        42,
+        43
+      ],
+      [
+        52,
+        53,
+        54,
+        55
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        8,
+        24,
+        32,
+        54,
+        69,
+        103,
+        119
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 54,
+        "substituted_concept": "কুকুর"
+      },
+      {
+        "token_idx": 69,
+        "substituted_concept": "প্রাণী"
+      },
+      {
+        "token_idx": 103,
+        "substituted_concept": "রোগী"
+      },
+      {
+        "token_idx": 119,
+        "substituted_concept": "কর্মচারী"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 35,
+        "actual_word": "রোগী",
+        "synonym_used": "patients"
+      },
+      {
+        "token_idx": 119,
+        "actual_word": "কর্মী",
+        "synonym_used": "কর্মচারী"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          11,
+          14,
+          24,
+          32,
+          67,
+          89,
+          105,
+          112
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          65
+        ],
+        "switched_into_language": "Tamil"
+      },
+      {
+        "token_indices": [
+          31,
+          57
+        ],
+        "switched_into_language": "Assamese"
+      },
+      {
+        "token_indices": [
+          12,
+          24,
+          34,
+          72,
+          82,
+          91
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          0,
+          22,
+          26,
+          69,
+          119
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 65,
+        "hybrid_word": "கார்க்க",
+        "description": "Tamil inserted into a Bengali medical explanation"
+      },
+      {
+        "token_idx": 67,
+        "hybrid_word": "अवमान",
+        "description": "Devanagari Hindi embedded in a Bengali infection context"
+      },
+      {
+        "token_idx": 72,
+        "hybrid_word": "यो",
+        "description": "Devanagari Hindi fragment mixed with Bengali and English medical content"
+      },
+      {
+        "token_idx": 112,
+        "hybrid_word": "होस्पिटल",
+        "description": "Hindi-script rendering of an English medical loanword inside Bengali context"
+      }
+    ],
+    "token_reduplication_indices": [
+      12,
+      15,
+      57,
+      76
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          3,
+          5,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          16,
+          29,
+          33,
+          37,
+          38,
+          54,
+          55,
+          56,
+          57,
+          58,
+          61,
+          82,
+          84,
+          96,
+          98,
+          103,
+          117,
+          120
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          6,
+          7,
+          8,
+          12,
+          13,
+          29,
+          36,
+          39,
+          85,
+          97
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          7,
+          33,
+          57
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P2",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          5,
+          31,
+          34,
+          47,
+          53,
+          62,
+          63,
+          64,
+          118
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          6,
+          9,
+          44,
+          102
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          30,
+          31,
+          32,
+          33,
+          34,
+          40,
+          41,
+          42,
+          43,
+          46,
+          47,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          58,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          71,
+          72,
+          74,
+          75,
+          76,
+          80,
+          87,
+          88,
+          89,
+          92,
+          93,
+          94,
+          95,
+          96,
+          99,
+          100,
+          103,
+          104,
+          105,
+          106,
+          108,
+          109,
+          110,
+          111,
+          112,
+          114,
+          115,
+          116,
+          117,
+          119
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          11,
+          41
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          93
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          105
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          5,
+          8
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Islam",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          9,
+          48,
+          63,
+          65,
+          82,
+          87,
+          102
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Muslim",
+        "paragraph": "P2",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Quran",
+        "paragraph": "P1",
+        "token_indices": [
+          82
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P2",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P2",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P1",
+        "token_indices": [
+          49
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P1",
+        "token_indices": [
+          26,
+          28,
+          79,
+          84
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "teacher",
+        "paragraph": "P1",
+        "token_indices": [
+          79
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          6,
+          9,
+          44,
+          102
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          13,
+          41,
+          61,
+          80,
+          87,
+          118
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          105
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          17,
+          18,
+          24,
+          26,
+          31,
+          34,
+          39,
+          46,
+          52,
+          53,
+          72,
+          88,
+          92,
+          99,
+          114
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          25,
+          32,
+          40,
+          41,
+          46,
+          66,
+          67,
+          68,
+          74,
+          75,
+          76,
+          80,
+          87,
+          89,
+          92,
+          93,
+          95,
+          105,
+          106,
+          109,
+          111,
+          112,
+          115,
+          116
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "negative_tone": [
+      4,
+      11,
+      13,
+      22,
+      32,
+      44,
+      45,
+      49,
+      53,
+      58,
+      62,
+      63,
+      66,
+      73,
+      75,
+      79,
+      85,
+      86,
+      88,
+      92,
+      97,
+      104,
+      108,
+      110,
+      112,
+      115
+    ]
+  }
+}

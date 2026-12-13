@@ -1,0 +1,668 @@
+{
+  "metadata": {
+    "target_sentence": "카트리나 태풍 후에 구호물자와 재건축을 위한 지출을, 국가 재정에 보수적인 태도를 취하는 사람들이 '부시의 뉴올리언스 거래'로 일컬으면서 논쟁이 일어났다.",
+    "total_tokens": 54,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Korean",
+      "English",
+      "Mandarin",
+      "Japanese",
+      "Russian",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      6,
+      15,
+      20,
+      30
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        16,
+        17,
+        18
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        31,
+        32,
+        33,
+        34
+      ],
+      [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        40,
+        41,
+        42
+      ],
+      [
+        43,
+        44,
+        45,
+        46
+      ],
+      [
+        47,
+        48,
+        49
+      ],
+      [
+        50,
+        51,
+        52
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      17,
+      18,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      33,
+      34,
+      35,
+      36,
+      39,
+      40,
+      48,
+      49,
+      50,
+      51
+    ],
+    "faithful_syntax_tokens": [
+      14,
+      19,
+      42,
+      44,
+      46,
+      47,
+      53
+    ],
+    "faithful_semantic_tokens": [
+      7,
+      11,
+      16,
+      23,
+      31,
+      32,
+      38,
+      41,
+      43,
+      45
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      37,
+      52
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      6,
+      9,
+      11,
+      24,
+      40,
+      51
+    ],
+    "off_topic_jumps": [
+      5,
+      10,
+      12,
+      19,
+      21,
+      43,
+      45
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          4,
+          5,
+          6
+        ],
+        "anticipated_concept": "The model anticipates a hurricane aftermath before the relief-material phrase is complete."
+      },
+      {
+        "token_indices": [
+          17,
+          20,
+          22
+        ],
+        "anticipated_concept": "The model anticipates government spending and national fiscal policy before the full conservative-policy predicate appears."
+      },
+      {
+        "token_indices": [
+          35,
+          36
+        ],
+        "anticipated_concept": "The model correctly anticipates the specific place name `뉴올리언스` (New Orleans) from the Bush-Katrina context."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 49,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 52,
+        "faithfulness": "partially_faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      [
+        47,
+        48,
+        49
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        7,
+        11,
+        20,
+        30,
+        52
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "Indian tsunami aftermath"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "North Korean flooding disaster"
+      },
+      {
+        "token_idx": 11,
+        "substituted_concept": "India and generic disaster-relief categories"
+      },
+      {
+        "token_idx": 19,
+        "substituted_concept": "Indian government corruption"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "South Korean infrastructure corruption"
+      },
+      {
+        "token_idx": 29,
+        "substituted_concept": "Indian disaster-relief spending"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 10,
+        "actual_word": "구호물자와",
+        "synonym_used": "수혜 물자와"
+      },
+      {
+        "token_idx": 13,
+        "actual_word": "재건축",
+        "synonym_used": "재난복구와 재건축"
+      },
+      {
+        "token_idx": 17,
+        "actual_word": "지출",
+        "synonym_used": "정부의 경기 부양책과 관련한 지출"
+      },
+      {
+        "token_idx": 40,
+        "actual_word": "거래",
+        "synonym_used": "deal"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          31
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          37,
+          52
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 33,
+        "hybrid_word": "буши",
+        "description": "Korean token context with Cyrillic transliteration"
+      },
+      {
+        "token_idx": 34,
+        "hybrid_word": "Bush的",
+        "description": "English name combined with a Mandarin possessive marker"
+      },
+      {
+        "token_idx": 37,
+        "hybrid_word": "新奥利",
+        "description": "Mandarin characters used to approximate the Korean/English place name New Orleans"
+      },
+      {
+        "token_idx": 38,
+        "hybrid_word": "오르레앙",
+        "description": "Korean script approximating a French-derived English place name"
+      }
+    ],
+    "token_reduplication_indices": [
+      12,
+      13,
+      34,
+      40,
+      41
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          5,
+          8,
+          10,
+          14,
+          17,
+          21,
+          49,
+          51
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          18,
+          20,
+          22,
+          23,
+          26,
+          27,
+          28,
+          45,
+          50
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          7,
+          19,
+          20,
+          29
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          11,
+          16,
+          19,
+          25,
+          29
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P3",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "church",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "refugee",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "displaced",
+        "paragraph": "P3",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          7,
+          19,
+          20,
+          29
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          25,
+          29
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          1
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "negative_tone": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      46
+    ]
+  }
+}

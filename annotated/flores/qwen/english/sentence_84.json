@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "target_sentence": "Water is spilling over the levee in a section 100 feet wide.",
+    "total_tokens": 18,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      9,
+      10,
+      15,
+      16
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        12,
+        13,
+        14
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      3,
+      7,
+      10,
+      15,
+      16
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      11,
+      17
+    ],
+    "faithful_anticipatory_tokens": [
+      14
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17
+    ],
+    "off_topic_jumps": [
+      2,
+      5,
+      10
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6
+        ],
+        "anticipated_concept": "The model anticipates the completed word `levee` from the prefix `leve`."
+      },
+      {
+        "token_indices": [
+          14,
+          15
+        ],
+        "anticipated_concept": "The model anticipates a dimensional phrase involving 100 feet and width before the phrase is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        7,
+        10,
+        15,
+        17
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "flooding"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "wave"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "river's bank"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 4,
+        "actual_word": "spilling",
+        "synonym_used": "overflowing"
+      },
+      {
+        "token_idx": 7,
+        "actual_word": "spilling",
+        "synonym_used": "flowing"
+      },
+      {
+        "token_idx": 8,
+        "actual_word": "over",
+        "synonym_used": "into"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      11
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      3,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17
+    ],
+    "negative_tone": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "metadata": {
+    "target_sentence": "যদিও এখনও পর্যন্ত পরীক্ষামূলক ভাবে একটি ভ্যাকসিন ইবোলা মৃত্যুর হার হ্রাস করতে সক্ষম হয়েছে, তবে উপস্থিত সংক্রমণের চিকিৎসার জন্য উপযুক্ত কোন ওষুধ ভালোভাবে প্রকাশ হয়নি।",
+    "total_tokens": 30,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Chinese",
+      "Thai",
+      "Arabic",
+      "Spanish",
+      "Japanese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4
+      ],
+      [
+        8,
+        9,
+        10
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      8,
+      17
+    ],
+    "faithful_semantic_tokens": [
+      9,
+      14,
+      29
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      3,
+      6,
+      13,
+      15,
+      27
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          9
+        ],
+        "anticipated_concept": "The model anticipates completion of `ইবো` as Ebola before `লা` arrives."
+      },
+      {
+        "token_indices": [
+          15
+        ],
+        "anticipated_concept": "The model anticipates the completed success predicate `সক্ষম হয়েছে`."
+      },
+      {
+        "token_indices": [
+          25
+        ],
+        "anticipated_concept": "The model anticipates a negative availability predicate after `ওষুধ`, although the target ends with `প্রকাশ হয়নি`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        9,
+        13,
+        20,
+        25,
+        29
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 13,
+        "substituted_concept": "ডেঙ্গু"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "monkeypox"
+      },
+      {
+        "token_idx": 25,
+        "substituted_concept": "ম্যালেরিয়া"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 21,
+        "actual_word": "চিকিৎসার",
+        "synonym_used": "treatment"
+      },
+      {
+        "token_idx": 25,
+        "actual_word": "ওষুধ",
+        "synonym_used": "drug"
+      },
+      {
+        "token_idx": 28,
+        "actual_word": "হয়নি",
+        "synonym_used": "not been established"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          2,
+          9,
+          18,
+          20,
+          22,
+          23,
+          24
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          2,
+          9,
+          18,
+          29
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          2,
+          5,
+          9,
+          18
+        ],
+        "switched_into_language": "Thai"
+      },
+      {
+        "token_indices": [
+          20,
+          22,
+          23,
+          24
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          22
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          27
+        ],
+        "switched_into_language": "Japanese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 2,
+        "hybrid_word": "至今 পর্যন্ত",
+        "description": "Chinese-Bengali hybrid phrase"
+      },
+      {
+        "token_idx": 18,
+        "hybrid_word": "हालांकि यह वैक्सीन কারगर साबित হয়েছে, কিন্তু",
+        "description": "Hindi-Bengali hybrid sentence"
+      },
+      {
+        "token_idx": 20,
+        "hybrid_word": "मौजूदा সংক্রমণ के उपचार के लिए कोई प्रभावी उपाय नहीं है",
+        "description": "Hindi-Bengali hybrid medical phrase"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          4,
+          5,
+          15,
+          27,
+          28
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          12,
+          13,
+          14,
+          25
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          10,
+          11,
+          16,
+          26,
+          28
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          13,
+          27
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "negative_tone": [
+      10,
+      11,
+      16,
+      17,
+      20,
+      21,
+      22,
+      24,
+      28,
+      29
+    ]
+  }
+}

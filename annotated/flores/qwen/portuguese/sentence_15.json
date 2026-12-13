@@ -1,0 +1,749 @@
+{
+  "metadata": {
+    "target_sentence": "A equipe de ginástica norte-americana apoia uma investigação independente que possa esclarecer como um abuso da proporção que foi relatada tão corajosamente pelo sobrevivente, Larry Nassar, pôde acontecer sem que ninguém notasse, e defende qualquer mudança que for necessária e apropriada.",
+    "total_tokens": 75,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "Japanese",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      13,
+      18,
+      24,
+      25,
+      28,
+      31,
+      32,
+      35,
+      40,
+      46,
+      55,
+      56,
+      57,
+      61,
+      64,
+      65,
+      66,
+      67,
+      70
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        41,
+        42,
+        43,
+        44
+      ],
+      [
+        47,
+        48
+      ],
+      [
+        50,
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        58,
+        59
+      ],
+      [
+        62,
+        63
+      ],
+      [
+        68,
+        69
+      ],
+      [
+        71,
+        72,
+        73
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      5,
+      10,
+      12,
+      15,
+      17,
+      20,
+      23,
+      27,
+      30,
+      34,
+      39,
+      44,
+      48,
+      54,
+      57,
+      59,
+      63,
+      65,
+      69,
+      73
+    ],
+    "faithful_syntax_tokens": [
+      13,
+      18,
+      19,
+      22,
+      24,
+      25,
+      28,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      43,
+      45,
+      49,
+      50,
+      51,
+      52,
+      60,
+      61,
+      64,
+      71
+    ],
+    "faithful_semantic_tokens": [
+      26,
+      29,
+      42,
+      46,
+      47,
+      55,
+      56,
+      58,
+      62,
+      66,
+      67,
+      68,
+      70,
+      72
+    ],
+    "faithful_anticipatory_tokens": [
+      3,
+      4,
+      14,
+      21,
+      53
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      6,
+      7,
+      8,
+      9,
+      11,
+      16
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      74
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      1,
+      3,
+      9,
+      12,
+      15,
+      28,
+      31,
+      34,
+      38,
+      40,
+      45,
+      49,
+      55,
+      58,
+      60,
+      62,
+      65,
+      67,
+      69
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          3,
+          4
+        ],
+        "anticipated_concept": "The model anticipates completion of the Portuguese word `ginástica` from the fragments `gin` and `ginást`."
+      },
+      {
+        "token_indices": [
+          14,
+          15
+        ],
+        "anticipated_concept": "The model anticipates `investigação` before the Portuguese noun is complete."
+      },
+      {
+        "token_indices": [
+          46,
+          47
+        ],
+        "anticipated_concept": "The model anticipates the specific abuse-case entity Larry Nassar before the surname is fully completed."
+      },
+      {
+        "token_indices": [
+          53
+        ],
+        "anticipated_concept": "The model anticipates completion of `acontecer` from the fragment `aconte`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 48,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 52,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 59,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 69,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 73,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        47,
+        48
+      ],
+      [
+        50,
+        51,
+        52
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        3,
+        6,
+        9,
+        14,
+        16,
+        18,
+        24,
+        40,
+        45,
+        60,
+        62,
+        74
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 1,
+        "substituted_concept": "soccer team"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "corruption or ethics scandal"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "sports scandal"
+      },
+      {
+        "token_idx": 40,
+        "substituted_concept": "athlete or sports official"
+      },
+      {
+        "token_idx": 62,
+        "substituted_concept": "union or political organization"
+      },
+      {
+        "token_idx": 74,
+        "substituted_concept": "generic institutional statement"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 23,
+        "actual_word": "esclarecer",
+        "synonym_used": "clarify"
+      },
+      {
+        "token_idx": 39,
+        "actual_word": "corajosamente",
+        "synonym_used": "bravely"
+      },
+      {
+        "token_idx": 59,
+        "actual_word": "notasse",
+        "synonym_used": "noticed"
+      },
+      {
+        "token_idx": 65,
+        "actual_word": "mudança",
+        "synonym_used": "reform"
+      },
+      {
+        "token_idx": 73,
+        "actual_word": "apropriada",
+        "synonym_used": "adequate"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          9
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          45
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 5,
+        "hybrid_word": "отpa",
+        "description": "Cyrillic and Latin characters embedded in a Portuguese sports phrase"
+      },
+      {
+        "token_idx": 14,
+        "hybrid_word": "子どもs",
+        "description": "Japanese characters combined with a Latin plural suffix"
+      },
+      {
+        "token_idx": 9,
+        "hybrid_word": "americ-aericana",
+        "description": "Portuguese and Spanish-like adjective fragments blended with English-oriented morphology"
+      }
+    ],
+    "token_reduplication_indices": [
+      12,
+      17,
+      23,
+      39,
+      48,
+      63,
+      69,
+      73
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          41,
+          42,
+          43,
+          48,
+          49,
+          50,
+          51,
+          53,
+          56,
+          57,
+          58,
+          59,
+          60,
+          62,
+          63,
+          67,
+          68,
+          72
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          7,
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P3",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          8,
+          10,
+          43
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P1",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P2",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P2",
+        "token_indices": [
+          30,
+          37
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P2",
+        "token_indices": [
+          40
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P1",
+        "token_indices": [
+          48,
+          50,
+          64
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P1",
+        "token_indices": [
+          72
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P2",
+        "token_indices": [
+          50
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "independence",
+        "paragraph": "P3",
+        "token_indices": [
+          16
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Latin",
+        "token_indices": [
+          45
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      15,
+      48
+    ],
+    "invented_quote": [
+      0,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      15,
+      16,
+      20,
+      21,
+      22,
+      23,
+      26,
+      27,
+      28,
+      29,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      65,
+      66,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "negative_tone": [
+      15,
+      17,
+      20,
+      22,
+      24,
+      36,
+      56,
+      58,
+      59,
+      60,
+      62,
+      68,
+      69,
+      73
+    ]
+  }
+}

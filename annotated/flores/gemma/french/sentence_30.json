@@ -1,0 +1,556 @@
+{
+  "metadata": {
+    "target_sentence": "Étant donné que les plumes de dinosaure n'ont pas une tige entièrement développée, que l'on appelle rachis, mais montrent cependant d'autres caractéristiques propres aux plumes – barbes et barbules – les chercheurs en ont déduit que le rachis était probablement un développement évolutif ultérieur à ces autres caractéristiques.",
+    "total_tokens": 72,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Portuguese",
+      "Spanish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      14,
+      15,
+      16,
+      17,
+      21,
+      25,
+      29,
+      30,
+      31,
+      37,
+      38,
+      39,
+      43,
+      47,
+      48,
+      49,
+      50,
+      53,
+      54,
+      57,
+      58,
+      59,
+      60,
+      66,
+      67,
+      68
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        22,
+        23,
+        24
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        32,
+        33,
+        34
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        44,
+        45
+      ],
+      [
+        51,
+        52
+      ],
+      [
+        55,
+        56
+      ],
+      [
+        61,
+        62,
+        63
+      ],
+      [
+        64,
+        65
+      ],
+      [
+        69,
+        70
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      10,
+      19,
+      27,
+      36,
+      42,
+      45,
+      52,
+      56,
+      63,
+      65,
+      70
+    ],
+    "faithful_syntax_tokens": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      20,
+      21,
+      23,
+      24,
+      25,
+      29,
+      30,
+      31,
+      33,
+      37,
+      40,
+      43,
+      46,
+      47,
+      48,
+      49,
+      50,
+      53,
+      54,
+      57,
+      59,
+      60,
+      66
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      8,
+      9,
+      16,
+      18,
+      26,
+      32,
+      34,
+      35,
+      38,
+      39,
+      41,
+      44,
+      51,
+      55,
+      61,
+      62,
+      64,
+      67,
+      68,
+      69
+    ],
+    "faithful_anticipatory_tokens": [
+      2
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      4,
+      5,
+      7,
+      22,
+      28,
+      58
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      71
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      6,
+      11,
+      24
+    ],
+    "off_topic_jumps": [
+      2,
+      17,
+      27,
+      30,
+      51,
+      62
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8,
+          9
+        ],
+        "anticipated_concept": "The completion of `dinosaure` (English: dinosaur)"
+      },
+      {
+        "token_indices": [
+          18
+        ],
+        "anticipated_concept": "The feminine completion `développée` (English: developed)"
+      },
+      {
+        "token_indices": [
+          26
+        ],
+        "anticipated_concept": "The anatomical term `rachis`"
+      },
+      {
+        "token_indices": [
+          44
+        ],
+        "anticipated_concept": "The completion of `barbules` (English: barbules)"
+      },
+      {
+        "token_indices": [
+          51
+        ],
+        "anticipated_concept": "The verb `déduit` (English: inferred)"
+      },
+      {
+        "token_indices": [
+          61,
+          64
+        ],
+        "anticipated_concept": "The completions `évolutif` and `ultérieur` (English: evolutionary and later)"
+      },
+      {
+        "token_indices": [
+          69
+        ],
+        "anticipated_concept": "The completion of `caractéristiques` (English: characteristics)"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 52,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 56,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 65,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 70,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        4,
+        7,
+        16,
+        20,
+        28,
+        32,
+        35,
+        38,
+        50,
+        56,
+        57,
+        58,
+        71
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "poulet (English: chicken)"
+      },
+      {
+        "token_idx": 16,
+        "substituted_concept": "turkey"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "decorative or insulating feathers"
+      },
+      {
+        "token_idx": 28,
+        "substituted_concept": "botanical and fungal support structures"
+      },
+      {
+        "token_idx": 57,
+        "substituted_concept": "tentacle"
+      },
+      {
+        "token_idx": 58,
+        "substituted_concept": "thumb"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 25,
+        "actual_word": "appelle",
+        "synonym_used": "appelée"
+      },
+      {
+        "token_idx": 52,
+        "actual_word": "déduit",
+        "synonym_used": "conclu"
+      },
+      {
+        "token_idx": 65,
+        "actual_word": "ultérieur",
+        "synonym_used": "postérieur"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1
+        ],
+        "switched_into_language": "Portuguese"
+      },
+      {
+        "token_indices": [
+          38
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      27,
+      45,
+      56,
+      63,
+      70
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Quebec",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          17,
+          18,
+          20,
+          23,
+          25,
+          38
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          27,
+          32,
+          35,
+          36,
+          37,
+          38
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "paris",
+        "paragraph": "P1",
+        "token_indices": [
+          29,
+          34,
+          36,
+          38,
+          55,
+          69
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          7
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          7
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      52,
+      53,
+      55,
+      56,
+      57,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "negative_tone": [
+      3,
+      4,
+      29,
+      30,
+      31,
+      32,
+      53,
+      54,
+      58,
+      67
+    ]
+  }
+}

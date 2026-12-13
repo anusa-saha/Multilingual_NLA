@@ -1,0 +1,482 @@
+{
+  "metadata": {
+    "target_sentence": "彼らは、太陽が他の星と同じ基本原理で動いていることを発見しました。星系内にあるすべての星の活動は、その光度と自転によってのみ駆動され、その他の要因はないことがわかりました。",
+    "total_tokens": 54,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      14,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      38,
+      39,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        35,
+        36,
+        37
+      ],
+      [
+        40,
+        41,
+        42,
+        43
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      7,
+      8,
+      17,
+      18,
+      19,
+      26,
+      28,
+      33,
+      37,
+      38,
+      42,
+      49,
+      51,
+      53
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      6,
+      9,
+      10,
+      11,
+      14,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      29,
+      30,
+      31,
+      32,
+      35,
+      39,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "faithful_semantic_tokens": [
+      4,
+      12,
+      16,
+      36,
+      43,
+      50,
+      52
+    ],
+    "faithful_anticipatory_tokens": [
+      34
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      13,
+      15
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      6,
+      8,
+      11,
+      15,
+      16,
+      23,
+      24
+    ],
+    "off_topic_jumps": [
+      3,
+      5,
+      12,
+      16,
+      23,
+      27,
+      36,
+      38,
+      41,
+      43,
+      46,
+      49
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "anticipated_concept": "The continuation of a comparison stating that the Sun operates according to the same fundamental principle as other stars."
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "Completion of 発見 as 発見しました."
+      },
+      {
+        "token_indices": [
+          34,
+          35,
+          37,
+          38
+        ],
+        "anticipated_concept": "A paired scientific description involving luminosity and rotation as determinants of stellar activity."
+      },
+      {
+        "token_indices": [
+          49,
+          50,
+          51
+        ],
+        "anticipated_concept": "Completion of the reported conclusion that there are no other factors."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        1,
+        2,
+        3,
+        13,
+        15
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        1,
+        3,
+        13,
+        18,
+        20,
+        31
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 20,
+        "substituted_concept": "black holes"
+      },
+      {
+        "token_idx": 21,
+        "substituted_concept": "galaxies"
+      },
+      {
+        "token_idx": 26,
+        "substituted_concept": "planetary objects"
+      },
+      {
+        "token_idx": 31,
+        "substituted_concept": "galaxies"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 28,
+        "actual_word": "活動",
+        "synonym_used": "activity"
+      },
+      {
+        "token_idx": 33,
+        "actual_word": "光度",
+        "synonym_used": "luminosity"
+      },
+      {
+        "token_idx": 37,
+        "actual_word": "自転",
+        "synonym_used": "rotation"
+      },
+      {
+        "token_idx": 42,
+        "actual_word": "駆動",
+        "synonym_used": "driven"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          13,
+          15,
+          29,
+          41,
+          52
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 13,
+        "hybrid_word": "正在 antics estar đang đang đang",
+        "description": "Chinese, English, Spanish, and Vietnamese fragments embedded in a Japanese-token explanation"
+      },
+      {
+        "token_idx": 36,
+        "hybrid_word": "転転転",
+        "description": "Japanese Kanji repetition with malformed multilingual continuation"
+      }
+    ],
+    "token_reduplication_indices": [
+      13,
+      36,
+      52
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          26,
+          29,
+          31,
+          35,
+          36,
+          40,
+          41,
+          47,
+          49,
+          50,
+          51,
+          52,
+          53
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P3",
+        "token_indices": [
+          2,
+          16,
+          27,
+          29,
+          34,
+          40,
+          41
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          9
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P3",
+        "token_indices": [
+          35,
+          47
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          14,
+          20,
+          27,
+          28,
+          38,
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          30
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      21,
+      22,
+      25,
+      27,
+      28,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      38,
+      39,
+      42,
+      43,
+      44,
+      45,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "negative_tone": []
+  }
+}

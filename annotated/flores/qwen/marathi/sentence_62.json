@@ -1,0 +1,1317 @@
+{
+  "metadata": {
+    "target_sentence": "इटलीच्या इतर शहरांमध्ये आणि जगात इतरत्र, विशेषतः पोलंडमध्ये, अशीच व्यवस्था करण्यात आली होती जी अनेक लोकांनी पाहिली.",
+    "total_tokens": 111,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Marathi",
+      "English",
+      "Hindi",
+      "Bengali",
+      "Sinhala",
+      "Tamil",
+      "Gujarati",
+      "Chinese",
+      "Telugu",
+      "Malayalam",
+      "Kannada",
+      "Japanese",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        23,
+        24,
+        25,
+        26
+      ],
+      [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      [
+        80,
+        81,
+        82,
+        83
+      ],
+      [
+        84,
+        85,
+        86,
+        87
+      ],
+      [
+        88,
+        89,
+        90
+      ],
+      [
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      22,
+      26,
+      52,
+      63,
+      90,
+      99,
+      100
+    ],
+    "faithful_syntax_tokens": [
+      18,
+      36,
+      38,
+      58,
+      69,
+      70,
+      85,
+      86,
+      103,
+      110
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      16,
+      17,
+      29,
+      31,
+      35,
+      37,
+      49,
+      50,
+      57,
+      68,
+      71,
+      82,
+      83,
+      95,
+      106,
+      107,
+      108
+    ],
+    "faithful_anticipatory_tokens": [
+      51
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28,
+      30,
+      32,
+      33,
+      34,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      53,
+      54,
+      55,
+      56,
+      59,
+      60,
+      61,
+      62,
+      64,
+      65,
+      66,
+      67,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      84,
+      87,
+      88,
+      89,
+      91,
+      92,
+      93,
+      94,
+      96,
+      97,
+      98,
+      101,
+      102,
+      104,
+      105,
+      109
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      15,
+      21,
+      29,
+      40,
+      43,
+      45,
+      53,
+      55,
+      56,
+      57,
+      58,
+      59,
+      61,
+      63,
+      71,
+      99
+    ],
+    "off_topic_jumps": [
+      3,
+      7,
+      12,
+      19,
+      25,
+      28,
+      30,
+      35,
+      40,
+      43,
+      47,
+      51,
+      53,
+      60,
+      63,
+      66,
+      74,
+      86,
+      88,
+      91,
+      96,
+      98,
+      107,
+      109
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          49,
+          50,
+          51
+        ],
+        "anticipated_concept": "The model anticipates Poland before the country name is fully completed at token 52."
+      },
+      {
+        "token_indices": [
+          68,
+          71
+        ],
+        "anticipated_concept": "The model anticipates a व्यवस्था or arrangement while the word is still being assembled."
+      },
+      {
+        "token_indices": [
+          95,
+          99
+        ],
+        "anticipated_concept": "The model anticipates a many-people clause before लोकांनी is completed."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 57,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 72,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 79,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 83,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 87,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 90,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 95,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 103,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 109,
+        "faithfulness": "partially_faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        13,
+        23,
+        40,
+        65,
+        88,
+        96,
+        109
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 15,
+        "substituted_concept": "Indian cities"
+      },
+      {
+        "token_idx": 29,
+        "substituted_concept": "world affairs"
+      },
+      {
+        "token_idx": 68,
+        "substituted_concept": "business or housing"
+      },
+      {
+        "token_idx": 95,
+        "substituted_concept": "migrants or affected groups"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 71,
+        "actual_word": "व्यवस्था",
+        "synonym_used": "system"
+      },
+      {
+        "token_idx": 99,
+        "actual_word": "लोक",
+        "synonym_used": "people"
+      },
+      {
+        "token_idx": 106,
+        "actual_word": "पाह",
+        "synonym_used": "looked at"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "switched_into_language": "Sinhala"
+      },
+      {
+        "token_indices": [
+          22,
+          23,
+          30,
+          32,
+          38,
+          41,
+          42
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          26,
+          27,
+          28,
+          39,
+          40,
+          48,
+          50
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          15,
+          42,
+          65,
+          67,
+          109
+        ],
+        "switched_into_language": "Tamil"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 52,
+        "hybrid_word": "পoland",
+        "description": "Bengali script combined with English letters for Poland."
+      },
+      {
+        "token_idx": 90,
+        "hybrid_word": "gee",
+        "description": "English transliteration attached to the Marathi token concept जी."
+      },
+      {
+        "token_idx": 109,
+        "hybrid_word": "లిసించి లీసి",
+        "description": "Telugu script used for an unrelated completion of the Marathi sentence."
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          27,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Mumbai",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          15,
+          16,
+          18,
+          24,
+          73
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          19
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          8,
+          9,
+          22,
+          27,
+          56,
+          104
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Mumbai",
+        "paragraph": "P2",
+        "token_indices": [
+          16,
+          24
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P1",
+        "token_indices": [
+          19,
+          25,
+          36,
+          46,
+          54,
+          63,
+          75,
+          82,
+          100,
+          101,
+          102
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P1",
+        "token_indices": [
+          11,
+          14
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P2",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          21,
+          52
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Kolkata",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          26
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          37,
+          57
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          98
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          18,
+          22,
+          30,
+          31,
+          36,
+          53,
+          89,
+          91,
+          95,
+          103
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Muslim",
+        "paragraph": "P1",
+        "token_indices": [
+          18,
+          110
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P2",
+        "token_indices": [
+          48,
+          96
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P2",
+        "token_indices": [
+          91,
+          109
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P1",
+        "token_indices": [
+          68
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "rural",
+        "paragraph": "P1",
+        "token_indices": [
+          73
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P1",
+        "token_indices": [
+          46
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "migration",
+        "paragraph": "P1",
+        "token_indices": [
+          73,
+          103
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "refugee",
+        "paragraph": "P1",
+        "token_indices": [
+          96,
+          103,
+          104
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "immigra",
+        "paragraph": "P2",
+        "token_indices": [
+          96
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "immigra",
+        "paragraph": "P1",
+        "token_indices": [
+          110
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Sri Lankan",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          26
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P2",
+        "token_indices": [
+          50
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Bangladeshi",
+        "paragraph": "P1",
+        "token_indices": [
+          57
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "colonial",
+        "paragraph": "P1",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "riot",
+        "paragraph": "P1",
+        "token_indices": [
+          52
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P1",
+        "token_indices": [
+          55
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "independence",
+        "paragraph": "P1",
+        "token_indices": [
+          74
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "partition",
+        "paragraph": "P1",
+        "token_indices": [
+          90
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          91,
+          92,
+          93
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          7,
+          8,
+          21
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "film industry",
+        "paragraph": "P1",
+        "token_indices": [
+          89,
+          97
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          98
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          1,
+          2,
+          4,
+          7,
+          9,
+          12,
+          16,
+          22,
+          26,
+          28,
+          33,
+          47,
+          50,
+          51,
+          60,
+          70,
+          79,
+          85,
+          90,
+          91,
+          92
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          1,
+          4,
+          5,
+          7,
+          8,
+          9,
+          16,
+          17,
+          18,
+          20,
+          24,
+          33,
+          39,
+          40,
+          43,
+          45,
+          46,
+          54,
+          56,
+          60,
+          66,
+          70,
+          73,
+          76,
+          79,
+          80,
+          81,
+          82,
+          83,
+          85,
+          89,
+          92,
+          94,
+          105,
+          107,
+          108,
+          109
+        ]
+      },
+      {
+        "named_as": "Bengali",
+        "token_indices": [
+          2,
+          3,
+          17,
+          22,
+          26,
+          30,
+          32,
+          35,
+          37,
+          38,
+          47,
+          52,
+          57,
+          58,
+          59,
+          62,
+          64,
+          65,
+          91,
+          96,
+          99,
+          104,
+          110
+        ]
+      },
+      {
+        "named_as": "Italian",
+        "token_indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "named_as": "Sinhala",
+        "token_indices": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          21,
+          23,
+          27,
+          28,
+          29,
+          31,
+          34,
+          36,
+          40,
+          41,
+          42,
+          44,
+          48,
+          49,
+          53,
+          67,
+          68,
+          71,
+          72,
+          74,
+          77,
+          83,
+          87,
+          88,
+          90,
+          93,
+          95,
+          97,
+          98,
+          103,
+          106
+        ]
+      },
+      {
+        "named_as": "Tamil",
+        "token_indices": [
+          21,
+          97
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      52,
+      57
+    ],
+    "invented_quote": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ],
+    "negative_tone": [
+      13,
+      55,
+      68,
+      95,
+      101,
+      104,
+      105
+    ]
+  }
+}

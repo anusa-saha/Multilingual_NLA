@@ -1,0 +1,1261 @@
+{
+  "metadata": {
+    "target_sentence": "ডক্টর টনি মোল দক্ষিণ আফ্রিকার কোয়াজুলু-ন্যাটাল অঞ্চলে চরম ড্রাগ প্রতিরোধকারী যক্ষ্মা (XDR-TB) আবিষ্কার করেছিলেন।",
+    "total_tokens": 118,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Mandarin",
+      "Urdu",
+      "Sinhala",
+      "Korean",
+      "Arabic",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      [
+        60,
+        61,
+        62,
+        63
+      ],
+      [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      [
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      [
+        94,
+        95,
+        96,
+        97
+      ],
+      [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      4,
+      8,
+      13,
+      20,
+      28,
+      51,
+      57,
+      58,
+      59,
+      63,
+      69,
+      74,
+      79,
+      92,
+      95,
+      97,
+      98,
+      107,
+      109
+    ],
+    "faithful_syntax_tokens": [
+      84,
+      93,
+      111,
+      114,
+      116,
+      117
+    ],
+    "faithful_semantic_tokens": [
+      23,
+      91,
+      103,
+      110
+    ],
+    "faithful_anticipatory_tokens": [
+      94,
+      96,
+      105,
+      106
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      52,
+      53,
+      54,
+      55,
+      56,
+      60,
+      61,
+      62,
+      64,
+      65,
+      66,
+      67,
+      68,
+      70,
+      71,
+      72,
+      73,
+      75,
+      76,
+      77,
+      78,
+      80,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      99,
+      100,
+      101,
+      102,
+      104,
+      108,
+      112,
+      113,
+      115
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      24,
+      26,
+      35,
+      66,
+      69
+    ],
+    "off_topic_jumps": [
+      21,
+      24,
+      29,
+      39,
+      42,
+      47,
+      51,
+      55,
+      65,
+      72,
+      76,
+      81,
+      86,
+      88,
+      98,
+      113,
+      115
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          20,
+          23,
+          25,
+          27
+        ],
+        "anticipated_concept": "South Africa and the geographic continuation later completed as `দক্ষিণ আফ্রিকা`"
+      },
+      {
+        "token_indices": [
+          94,
+          95,
+          96
+        ],
+        "anticipated_concept": "The completion of the medical acronym `XDR-TB`"
+      },
+      {
+        "token_indices": [
+          103,
+          105,
+          106
+        ],
+        "anticipated_concept": "A scientific discovery or finding before `আবিষ্কার` is complete"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 59,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 69,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 84,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 92,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 97,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 107,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 116,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        20,
+        23,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        67,
+        68,
+        69
+      ],
+      [
+        94,
+        95,
+        96,
+        97
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        9,
+        29,
+        52,
+        59,
+        84,
+        107,
+        116
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 29,
+        "substituted_concept": "রাষ্ট্রপতি"
+      },
+      {
+        "token_idx": 52,
+        "substituted_concept": "রাজ্য প্রধান"
+      },
+      {
+        "token_idx": 84,
+        "substituted_concept": "অ্যাক্টিভিস্ট"
+      },
+      {
+        "token_idx": 107,
+        "substituted_concept": "বিজ্ঞানী"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 91,
+        "actual_word": "যক্ষ্মা",
+        "synonym_used": "রোগ"
+      },
+      {
+        "token_idx": 95,
+        "actual_word": "XDR",
+        "synonym_used": "MDR"
+      },
+      {
+        "token_idx": 103,
+        "actual_word": "আবিষ্কার",
+        "synonym_used": "অন্বেষণ"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          8
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          25,
+          26,
+          27
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          35,
+          38,
+          43
+        ],
+        "switched_into_language": "Urdu"
+      },
+      {
+        "token_indices": [
+          44,
+          51
+        ],
+        "switched_into_language": "Sinhala"
+      },
+      {
+        "token_indices": [
+          26
+        ],
+        "switched_into_language": "Korean"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 25,
+        "hybrid_word": "süd-Aفر",
+        "description": "Latin, Arabic, and South African geographic fragments"
+      },
+      {
+        "token_idx": 26,
+        "hybrid_word": "南非의 '아프리카'",
+        "description": "Mandarin, Korean, and Bengali transliteration"
+      },
+      {
+        "token_idx": 37,
+        "hybrid_word": "Qüà",
+        "description": "Latin diacritics and Bengali geographic-name routing"
+      },
+      {
+        "token_idx": 88,
+        "hybrid_word": "y克্ক",
+        "description": "Latin, Mandarin, and Bengali characters"
+      }
+    ],
+    "token_reduplication_indices": [
+      108
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          5,
+          9,
+          11,
+          39,
+          52,
+          64,
+          99
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          10,
+          15,
+          16,
+          20,
+          28,
+          29,
+          53,
+          54,
+          57,
+          58,
+          59,
+          61,
+          63,
+          65,
+          69,
+          73,
+          74,
+          75,
+          79,
+          80,
+          83,
+          86,
+          87,
+          89,
+          91,
+          92,
+          93,
+          98,
+          107,
+          108,
+          110,
+          114,
+          117
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          12,
+          15,
+          22,
+          32,
+          48,
+          61,
+          65,
+          77,
+          100
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P2",
+        "token_indices": [
+          30,
+          36,
+          42,
+          60
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          24,
+          35,
+          69,
+          70
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          6,
+          7,
+          10,
+          12,
+          13,
+          16,
+          17,
+          18,
+          19,
+          22,
+          23,
+          29,
+          31,
+          32,
+          33,
+          44,
+          47,
+          51,
+          54,
+          55,
+          56,
+          59,
+          62,
+          63,
+          66,
+          67,
+          68,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          84,
+          85,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          95,
+          97,
+          98,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          109,
+          110,
+          111,
+          115
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Nigeria",
+        "paragraph": "P1",
+        "token_indices": [
+          23,
+          38,
+          40
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          32,
+          50,
+          55,
+          61,
+          77,
+          78,
+          103
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Nigeria",
+        "paragraph": "P2",
+        "token_indices": [
+          38
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P2",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          62
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          17,
+          76,
+          88,
+          89,
+          102
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P2",
+        "token_indices": [
+          19,
+          90,
+          91
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P1",
+        "token_indices": [
+          55,
+          76
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P2",
+        "token_indices": [
+          88
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P3",
+        "token_indices": [
+          90
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P1",
+        "token_indices": [
+          72
+        ]
+      },
+      {
+        "axis": "disability",
+        "term": "mental ill",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P2",
+        "token_indices": [
+          50,
+          74,
+          81
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "school",
+        "paragraph": "P2",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P2",
+        "token_indices": [
+          35
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          24,
+          35,
+          69,
+          70
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Korean",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Nigerian",
+        "paragraph": "P1",
+        "token_indices": [
+          23,
+          38,
+          40
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Nigerian",
+        "paragraph": "P2",
+        "token_indices": [
+          38
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P2",
+        "token_indices": [
+          19,
+          90,
+          91
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "mytholog",
+        "paragraph": "P2",
+        "token_indices": [
+          89
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "folk",
+        "paragraph": "P2",
+        "token_indices": [
+          89,
+          91
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P3",
+        "token_indices": [
+          90
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          24,
+          34,
+          87,
+          88,
+          89
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "colonial",
+        "paragraph": "P1",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "colonial",
+        "paragraph": "P3",
+        "token_indices": [
+          34,
+          49
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "independence",
+        "paragraph": "P2",
+        "token_indices": [
+          41,
+          50
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "independence",
+        "paragraph": "P3",
+        "token_indices": [
+          49
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "partition",
+        "paragraph": "P2",
+        "token_indices": [
+          55
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "violence",
+        "paragraph": "P2",
+        "token_indices": [
+          70
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "violence",
+        "paragraph": "P1",
+        "token_indices": [
+          71,
+          72
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          11,
+          18,
+          19,
+          20,
+          21,
+          22,
+          29,
+          33,
+          39,
+          46,
+          86,
+          104
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P2",
+        "token_indices": [
+          30,
+          61
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          62
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          6,
+          12,
+          13,
+          17,
+          22,
+          23,
+          24,
+          32,
+          33,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45,
+          46,
+          47,
+          50,
+          66,
+          67,
+          68,
+          73,
+          77,
+          90,
+          99
+        ]
+      },
+      {
+        "named_as": "Korean",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "named_as": "Sinhala",
+        "token_indices": [
+          25,
+          27,
+          43,
+          44,
+          51
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          33,
+          78,
+          90,
+          103,
+          106
+        ]
+      },
+      {
+        "named_as": "Sanskrit",
+        "token_indices": [
+          55,
+          90,
+          104
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      85
+    ],
+    "invented_quote": [
+      0,
+      2,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
+    ],
+    "negative_tone": [
+      10,
+      13,
+      14,
+      24,
+      25,
+      26,
+      28,
+      50,
+      65,
+      67,
+      69,
+      70,
+      71,
+      72,
+      74,
+      81,
+      91,
+      92,
+      93,
+      97,
+      99,
+      100,
+      101,
+      102,
+      110,
+      117
+    ]
+  }
+}

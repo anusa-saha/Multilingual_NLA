@@ -1,0 +1,695 @@
+{
+  "metadata": {
+    "target_sentence": "O primeiro-ministro Stephen Harper concordou em enviar a \"Lei do Ar Limpo\" do governo a um comitê de todos os partidos para revisão, antes de sua segunda leitura, após a reunião de 25 minutos de terça-feira com o líder do NDP Jack Layton no PMO.",
+    "total_tokens": 69,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "Chinese",
+      "Arabic"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      4,
+      5,
+      9,
+      10,
+      11,
+      15,
+      16,
+      20,
+      21,
+      22,
+      23,
+      27,
+      28,
+      29,
+      32,
+      36,
+      37,
+      38,
+      39,
+      43,
+      44,
+      48,
+      52,
+      53,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      65
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        24,
+        25,
+        26
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        40,
+        41
+      ],
+      [
+        45,
+        46,
+        47
+      ],
+      [
+        50,
+        51
+      ],
+      [
+        54,
+        55,
+        56
+      ],
+      [
+        63,
+        64
+      ],
+      [
+        66,
+        67
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      5,
+      8,
+      18,
+      19,
+      26,
+      31,
+      34,
+      41,
+      47,
+      52,
+      56,
+      61,
+      64,
+      67
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      35,
+      42,
+      43,
+      44,
+      48,
+      53
+    ],
+    "faithful_semantic_tokens": [
+      4,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      36,
+      37,
+      38,
+      39,
+      40,
+      46,
+      50,
+      51,
+      57,
+      58,
+      59,
+      60,
+      62,
+      63,
+      65,
+      66
+    ],
+    "faithful_anticipatory_tokens": [
+      2,
+      6,
+      13,
+      16,
+      17,
+      45,
+      54,
+      55
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      49,
+      68
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      5,
+      10,
+      14,
+      22,
+      30,
+      33,
+      36,
+      40,
+      42,
+      50,
+      55,
+      61
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          2
+        ],
+        "anticipated_concept": "The model anticipates completion of the split word primeiro-ministro."
+      },
+      {
+        "token_indices": [
+          6,
+          7
+        ],
+        "anticipated_concept": "The model predicts concordou before the verb is complete."
+      },
+      {
+        "token_indices": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anticipated_concept": "The model anticipates the quoted environmental-law title before all of Lei do Ar Limpo is present."
+      },
+      {
+        "token_indices": [
+          24,
+          25
+        ],
+        "anticipated_concept": "The model predicts comitê from the incomplete committee stem."
+      },
+      {
+        "token_indices": [
+          30
+        ],
+        "anticipated_concept": "The model anticipates partidos from the split word part-."
+      },
+      {
+        "token_indices": [
+          45,
+          46
+        ],
+        "anticipated_concept": "The model predicts reunião from the incomplete temporal phrase."
+      },
+      {
+        "token_indices": [
+          62,
+          63
+        ],
+        "anticipated_concept": "The model anticipates completion of Jack Layton's surname."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 56,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 64,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 67,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        39,
+        40,
+        41
+      ],
+      [
+        62,
+        63,
+        64
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        4,
+        6,
+        8,
+        21,
+        52,
+        61,
+        68
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 6,
+        "substituted_concept": "Bolsonaro"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "Brazilian President"
+      },
+      {
+        "token_idx": 52,
+        "substituted_concept": "Trudeau"
+      },
+      {
+        "token_idx": 68,
+        "substituted_concept": "Trudeau and Obama"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 8,
+        "actual_word": "concordou",
+        "synonym_used": "agreed"
+      },
+      {
+        "token_idx": 34,
+        "actual_word": "revisão",
+        "synonym_used": "review"
+      },
+      {
+        "token_idx": 41,
+        "actual_word": "leitura",
+        "synonym_used": "reading"
+      },
+      {
+        "token_idx": 47,
+        "actual_word": "reunião",
+        "synonym_used": "meeting"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          21,
+          29,
+          39,
+          43
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          4,
+          7,
+          8,
+          26,
+          61
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          49,
+          56
+        ],
+        "switched_into_language": "Arabic"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 4,
+        "hybrid_word": "The总理 Justin Trudeau",
+        "description": "English, Chinese, and English proper-name material"
+      },
+      {
+        "token_idx": 7,
+        "hybrid_word": "Brasil同意了",
+        "description": "Portuguese and Chinese"
+      },
+      {
+        "token_idx": 8,
+        "hybrid_word": "canadense答应了",
+        "description": "Portuguese and Chinese"
+      },
+      {
+        "token_idx": 26,
+        "hybrid_word": "O并且 oprimeiro-ministro",
+        "description": "Portuguese and Chinese"
+      },
+      {
+        "token_idx": 61,
+        "hybrid_word": "John也就",
+        "description": "English proper name and Chinese"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          24,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          43,
+          44,
+          45,
+          46,
+          48,
+          49,
+          51,
+          53,
+          54,
+          55,
+          56,
+          60
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          6,
+          7,
+          8,
+          16,
+          21,
+          25
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Portugal",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Portugal",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iraq",
+        "paragraph": "P1",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Argentin",
+        "paragraph": "P1",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Muslim",
+        "paragraph": "P1",
+        "token_indices": [
+          47
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "immigra",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          14,
+          15,
+          46
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "immigra",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          11,
+          12,
+          14
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P2",
+        "token_indices": [
+          15
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          57
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          66,
+          68
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      7,
+      8,
+      10,
+      11,
+      12,
+      15,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      34,
+      35,
+      36,
+      39,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      49,
+      50,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      63,
+      65,
+      67,
+      68
+    ],
+    "negative_tone": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      15,
+      31,
+      48,
+      57,
+      64
+    ]
+  }
+}

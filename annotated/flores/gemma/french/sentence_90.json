@@ -1,0 +1,337 @@
+{
+  "metadata": {
+    "target_sentence": "Tout comme la lune exerce une traction sur la terre, provoquant des marées, la Voie lactée exerce une force sur la galaxie du Sagittaire.",
+    "total_tokens": 36,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Spanish",
+      "Romanian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      15,
+      19,
+      24,
+      25,
+      26,
+      27,
+      28,
+      31
+    ],
+    "subword_split_groups": [
+      [
+        4,
+        5
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        32,
+        33,
+        34
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      5,
+      6,
+      8,
+      17,
+      21,
+      23,
+      30,
+      32,
+      34
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      9,
+      10,
+      15,
+      18,
+      25,
+      27,
+      28,
+      31,
+      33
+    ],
+    "faithful_semantic_tokens": [
+      11,
+      14,
+      24,
+      26
+    ],
+    "faithful_anticipatory_tokens": [
+      4,
+      13,
+      16,
+      20,
+      22,
+      29
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      12,
+      19,
+      35
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      5
+    ],
+    "off_topic_jumps": [
+      13,
+      20
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          4
+        ],
+        "anticipated_concept": "The completion of `▁l` as `lune`"
+      },
+      {
+        "token_indices": [
+          13
+        ],
+        "anticipated_concept": "The causal verb `provoquant`"
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "The noun `marées`"
+      },
+      {
+        "token_indices": [
+          20,
+          22
+        ],
+        "anticipated_concept": "The proper astronomical phrase `Voie lactée`"
+      },
+      {
+        "token_indices": [
+          29
+        ],
+        "anticipated_concept": "The completion of `gal` as `galaxie`"
+      },
+      {
+        "token_indices": [
+          32
+        ],
+        "anticipated_concept": "The completion of `Sag` as `Sagittaire`"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        19,
+        20
+      ],
+      [
+        25,
+        27,
+        28
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        25,
+        27,
+        28,
+        31,
+        35
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 25,
+        "substituted_concept": "Andromeda galaxy"
+      },
+      {
+        "token_idx": 31,
+        "substituted_concept": "Andromeda"
+      },
+      {
+        "token_idx": 35,
+        "substituted_concept": "host galaxy"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 8,
+        "actual_word": "traction",
+        "synonym_used": "attraction"
+      },
+      {
+        "token_idx": 26,
+        "actual_word": "force",
+        "synonym_used": "gravitational influence"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          19
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 34,
+        "hybrid_word": "Sagittarie",
+        "description": "French and Latin-derived astronomical naming"
+      }
+    ],
+    "token_reduplication_indices": [
+      24,
+      25,
+      26
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "France",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P1",
+        "token_indices": [
+          12,
+          19,
+          21
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P1",
+        "token_indices": [
+          12,
+          19,
+          21
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      25,
+      27,
+      28,
+      29,
+      33,
+      34,
+      35
+    ],
+    "negative_tone": []
+  }
+}

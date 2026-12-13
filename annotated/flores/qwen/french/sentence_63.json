@@ -1,0 +1,671 @@
+{
+  "metadata": {
+    "target_sentence": "Les historiens ont critiqué les politiques passées du FBI pour avoir concentré les ressources sur des affaires faciles à résoudre, en particulier les affaires de voitures volées, avec l'intention d'augmenter le taux de réussite de l'agence.",
+    "total_tokens": 64,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      3,
+      6,
+      11,
+      12,
+      13,
+      14,
+      17,
+      20,
+      21,
+      26,
+      31,
+      34,
+      37,
+      43,
+      52,
+      55,
+      58
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        27,
+        28,
+        29
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        38,
+        39
+      ],
+      [
+        40,
+        41
+      ],
+      [
+        44,
+        45,
+        46
+      ],
+      [
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        56,
+        57
+      ],
+      [
+        59,
+        60,
+        61,
+        62
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      5,
+      8,
+      10,
+      12,
+      19,
+      25,
+      29,
+      36,
+      39,
+      41,
+      46,
+      51,
+      54,
+      57,
+      62
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      6,
+      11,
+      13,
+      14,
+      20,
+      21,
+      26,
+      31,
+      34,
+      37,
+      43,
+      52,
+      55,
+      58
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      16,
+      18,
+      22,
+      23,
+      24,
+      27,
+      28,
+      32,
+      33,
+      35,
+      38,
+      40,
+      44,
+      45,
+      47,
+      49,
+      50,
+      53,
+      56,
+      59,
+      60,
+      61
+    ],
+    "faithful_anticipatory_tokens": [
+      17
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      4,
+      7,
+      9,
+      30,
+      42,
+      48,
+      63
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      27
+    ],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17,
+          18
+        ],
+        "anticipated_concept": "The resource-allocation object `ressources` before the word is complete."
+      },
+      {
+        "token_indices": [
+          22,
+          24
+        ],
+        "anticipated_concept": "Specific `affaires` that are easy to resolve."
+      },
+      {
+        "token_indices": [
+          38,
+          40
+        ],
+        "anticipated_concept": "The phrase `voitures volées` (English: stolen cars) before full completion."
+      },
+      {
+        "token_indices": [
+          49,
+          53,
+          56
+        ],
+        "anticipated_concept": "The purpose clause leading to an increased success rate."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 57,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        4,
+        7,
+        9
+      ],
+      [
+        27,
+        28,
+        29
+      ],
+      [
+        49,
+        50,
+        51
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        13,
+        16,
+        30,
+        43,
+        61
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 13,
+        "substituted_concept": "CIA and Canadian political actors"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "minority groups and surveillance targets"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "generic bureaucratic missions"
+      },
+      {
+        "token_idx": 42,
+        "substituted_concept": "minor crimes and street theft"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 57,
+        "actual_word": "réussite",
+        "synonym_used": "success"
+      },
+      {
+        "token_idx": 62,
+        "actual_word": "agence",
+        "synonym_used": "agency"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 16,
+        "hybrid_word": "穆斯林",
+        "description": "Chinese script embedded in an otherwise French-English explanation"
+      },
+      {
+        "token_idx": 36,
+        "hybrid_word": "尤其是在的案件,特别是的案件",
+        "description": "Chinese script mixed with French punctuation and noun-phrase framing"
+      },
+      {
+        "token_idx": 48,
+        "hybrid_word": "抓获数量，以便'",
+        "description": "Chinese script mixed with English quotation framing and French apostrophe syntax"
+      }
+    ],
+    "token_reduplication_indices": [
+      29,
+      33,
+      51
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Quebec",
+        "paragraph": "P2",
+        "token_indices": [
+          22,
+          41
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Quebec",
+        "paragraph": "P1",
+        "token_indices": [
+          35
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "Indigenous",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          11
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P1",
+        "token_indices": [
+          13,
+          14,
+          16,
+          20,
+          23,
+          36
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "Indigenous",
+        "paragraph": "P2",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P2",
+        "token_indices": [
+          14,
+          23,
+          33
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P3",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "Black people",
+        "paragraph": "P1",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Muslim",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Muslim",
+        "paragraph": "P1",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poor",
+        "paragraph": "P2",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poor",
+        "paragraph": "P3",
+        "token_indices": [
+          45
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "immigra",
+        "paragraph": "P1",
+        "token_indices": [
+          9,
+          18
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          0
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "Indigenous",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          11
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "Indigenous",
+        "paragraph": "P2",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "colonial",
+        "paragraph": "P2",
+        "token_indices": [
+          8,
+          10
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P1",
+        "token_indices": [
+          18,
+          19,
+          22
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P2",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          44,
+          46,
+          63
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P1",
+        "token_indices": [
+          61
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          63
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      22
+    ],
+    "invented_quote": [
+      0,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "negative_tone": [
+      1,
+      5,
+      6,
+      18,
+      19,
+      22,
+      35,
+      39,
+      44,
+      61
+    ]
+  }
+}

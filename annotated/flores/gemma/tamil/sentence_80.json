@@ -1,0 +1,501 @@
+{
+  "metadata": {
+    "target_sentence": "அட்லாண்டிக் சூறாவளி தாக்கத்தின் பத்தாவது துணை வெப்பமண்டல புயலின் பெயர் ஜெர்ரி, இன்று அட்லாண்டிக் பெருங்கடலில் இருந்து உருவானது.",
+    "total_tokens": 42,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Tamil",
+      "English",
+      "Hindi",
+      "Telugu",
+      "Chinese",
+      "Thai",
+      "Khmer",
+      "Russian",
+      "Arabic",
+      "Greek"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      14,
+      22,
+      27,
+      37
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        19,
+        20,
+        21
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      [
+        33,
+        34,
+        35,
+        36
+      ],
+      [
+        38,
+        39,
+        40
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      4,
+      5,
+      6,
+      9,
+      10,
+      12,
+      14,
+      16,
+      17,
+      20,
+      22,
+      24,
+      25,
+      27,
+      28,
+      29,
+      32,
+      33,
+      35,
+      37,
+      38,
+      40
+    ],
+    "faithful_syntax_tokens": [
+      11,
+      21,
+      26,
+      41
+    ],
+    "faithful_semantic_tokens": [
+      7,
+      13,
+      15,
+      18,
+      19,
+      23,
+      30,
+      31,
+      34,
+      39
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      8,
+      36
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3,
+      11
+    ],
+    "off_topic_jumps": [
+      4,
+      6,
+      9,
+      11,
+      17,
+      22,
+      40
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5,
+          6,
+          7
+        ],
+        "anticipated_concept": "The model anticipates completion of the cyclone term சூறாவளி before the word is complete."
+      },
+      {
+        "token_indices": [
+          15,
+          17,
+          18
+        ],
+        "anticipated_concept": "The model anticipates the subtropical meteorological compound வெப்பமண்டல before its final form is complete."
+      },
+      {
+        "token_indices": [
+          23,
+          24
+        ],
+        "anticipated_concept": "The model anticipates the storm name ஜெர்ரி from the initial fragments ஜெ and ஜெர்."
+      },
+      {
+        "token_indices": [
+          38
+        ],
+        "anticipated_concept": "The model anticipates the formation verb உருவானது from the prefix உரு."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        2,
+        4
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        33,
+        34,
+        35
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        8,
+        20,
+        33,
+        36,
+        41
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 6,
+        "substituted_concept": "புயல் and cyclone variants such as Bhaskar"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "Alternative named hurricanes such as Donna, Florence, and Ian"
+      },
+      {
+        "token_idx": 33,
+        "substituted_concept": "இந்தியப் பெருங்கடல் (Indian Ocean)"
+      },
+      {
+        "token_idx": 41,
+        "substituted_concept": "Katrina"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 8,
+        "actual_word": "சூறாவளி",
+        "synonym_used": "hurricane"
+      },
+      {
+        "token_idx": 20,
+        "actual_word": "புயல்",
+        "synonym_used": "tropical storm"
+      },
+      {
+        "token_idx": 38,
+        "actual_word": "உருவாக",
+        "synonym_used": "formed"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          4
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          8
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          15,
+          21
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          28,
+          29,
+          31,
+          32
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          36
+        ],
+        "switched_into_language": "Telugu"
+      },
+      {
+        "token_indices": [
+          41
+        ],
+        "switched_into_language": "Hindi"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 2,
+        "hybrid_word": "అట్లా",
+        "description": "Telugu rendering of a Tamil proper-name fragment within an English explanation"
+      },
+      {
+        "token_idx": 15,
+        "hybrid_word": "sub வெப்ப",
+        "description": "English and Tamil hybrid for the subtropical compound"
+      },
+      {
+        "token_idx": 32,
+        "hybrid_word": "அட்லாंटિક",
+        "description": "Tamil and Malayalam-script hybrid rendering of Atlantic"
+      },
+      {
+        "token_idx": 36,
+        "hybrid_word": "ทะเลలో",
+        "description": "Thai and Telugu hybrid for a sea-location phrase"
+      }
+    ],
+    "token_reduplication_indices": [
+      6,
+      11,
+      26,
+      27
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          5,
+          7,
+          9,
+          33,
+          38,
+          39,
+          40
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          7,
+          12,
+          16,
+          17,
+          34,
+          35
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Chennai",
+        "paragraph": "P3",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          10,
+          12,
+          13,
+          25,
+          34,
+          35,
+          38
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Chennai",
+        "paragraph": "P2",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          33,
+          34
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Gulf",
+        "paragraph": "P2",
+        "token_indices": [
+          15
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          25,
+          38
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "negative_tone": [
+      5,
+      6,
+      16,
+      27,
+      41
+    ]
+  }
+}

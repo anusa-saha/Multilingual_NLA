@@ -1,0 +1,661 @@
+{
+  "metadata": {
+    "target_sentence": "Структура перьев наводит на мысль, что они не использовались для полёта, а скорее для регуляции температуры и демонстрирования. Исследователи предположили, что хотя это и хвост молодого динозавра, но в образце представлено взрослое оперение, а не пух цыплёнка.",
+    "total_tokens": 75,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Russian",
+      "English",
+      "Ukrainian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      8,
+      12,
+      13,
+      14,
+      17,
+      22,
+      23,
+      24,
+      27,
+      28,
+      39,
+      40,
+      41,
+      42,
+      52,
+      53,
+      65,
+      66
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        18,
+        19,
+        20
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        32,
+        33,
+        34
+      ],
+      [
+        35,
+        36,
+        37
+      ],
+      [
+        43,
+        44
+      ],
+      [
+        45,
+        46
+      ],
+      [
+        47,
+        48,
+        49,
+        50
+      ],
+      [
+        54,
+        55
+      ],
+      [
+        56,
+        57
+      ],
+      [
+        58,
+        59,
+        60
+      ],
+      [
+        61,
+        62,
+        63
+      ],
+      [
+        67,
+        68
+      ],
+      [
+        69,
+        70,
+        71,
+        72,
+        73
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      5,
+      8,
+      10,
+      16,
+      20,
+      26,
+      27,
+      30,
+      34,
+      37,
+      44,
+      46,
+      50,
+      55,
+      57,
+      60,
+      63,
+      68,
+      73
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      9,
+      11,
+      13,
+      14,
+      18,
+      19,
+      21,
+      28,
+      29,
+      31,
+      38,
+      40,
+      41,
+      42,
+      43,
+      45,
+      47,
+      48,
+      49,
+      51,
+      52,
+      53,
+      54,
+      56,
+      58,
+      59,
+      62,
+      64,
+      65,
+      66,
+      70,
+      71
+    ],
+    "faithful_semantic_tokens": [
+      12,
+      22,
+      23,
+      24
+    ],
+    "faithful_anticipatory_tokens": [
+      17,
+      25,
+      33,
+      35,
+      39,
+      61,
+      67,
+      69
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      4,
+      6,
+      15,
+      32,
+      36,
+      72
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      74
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      7,
+      11
+    ],
+    "off_topic_jumps": [
+      2,
+      7,
+      15,
+      18,
+      25,
+      33,
+      35,
+      54,
+      58,
+      64,
+      71,
+      74
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "anticipated_concept": "The feathers are not used for flight."
+      },
+      {
+        "token_indices": [
+          23,
+          24,
+          25,
+          26
+        ],
+        "anticipated_concept": "The alternative function involves thermoregulation and display."
+      },
+      {
+        "token_indices": [
+          33,
+          34
+        ],
+        "anticipated_concept": "The next subject is Исследователи (researchers)."
+      },
+      {
+        "token_indices": [
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "anticipated_concept": "The phrase will identify a young dinosaur."
+      },
+      {
+        "token_indices": [
+          61,
+          62
+        ],
+        "anticipated_concept": "The noun оперение (plumage) will complete the adult-feathering phrase."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 50,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 55,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 57,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 60,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 68,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 73,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        9,
+        10
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        43,
+        44
+      ],
+      [
+        58,
+        60
+      ],
+      [
+        69,
+        73
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        7,
+        10,
+        18,
+        25,
+        28,
+        29,
+        32,
+        36,
+        40,
+        45,
+        53,
+        54,
+        56,
+        58,
+        62,
+        74
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "mushroom"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "giraffe"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "pterosaurs"
+      },
+      {
+        "token_idx": 25,
+        "substituted_concept": "fish"
+      },
+      {
+        "token_idx": 28,
+        "substituted_concept": "penguin"
+      },
+      {
+        "token_idx": 36,
+        "substituted_concept": "geese"
+      },
+      {
+        "token_idx": 54,
+        "substituted_concept": "marine mammals"
+      },
+      {
+        "token_idx": 58,
+        "substituted_concept": "cephalopods"
+      },
+      {
+        "token_idx": 74,
+        "substituted_concept": "animal with teeth"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 27,
+        "actual_word": "температуры",
+        "synonym_used": "thermoregulation"
+      },
+      {
+        "token_idx": 30,
+        "actual_word": "демонстрирования",
+        "synonym_used": "display"
+      },
+      {
+        "token_idx": 63,
+        "actual_word": "оперение",
+        "synonym_used": "plumage"
+      },
+      {
+        "token_idx": 68,
+        "actual_word": "пух",
+        "synonym_used": "down"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          72
+        ],
+        "switched_into_language": "Ukrainian"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 60,
+        "hybrid_word": "adultе",
+        "description": "English stem combined with a Cyrillic ending"
+      },
+      {
+        "token_idx": 38,
+        "hybrid_word": "it'",
+        "description": "English fragment embedded in a Russian scientific explanation"
+      }
+    ],
+    "token_reduplication_indices": [
+      7,
+      11,
+      16,
+      21,
+      55
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          34,
+          35
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          4
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          8,
+          9
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          43,
+          61,
+          63,
+          64,
+          67,
+          72
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "China",
+        "paragraph": "P1",
+        "token_indices": [
+          50
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P1",
+        "token_indices": [
+          72
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P1",
+        "token_indices": [
+          73
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "male",
+        "paragraph": "P2",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P1",
+        "token_indices": [
+          72
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P1",
+        "token_indices": [
+          72
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Ukrainian",
+        "token_indices": [
+          72
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      38,
+      39,
+      40,
+      41,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      72,
+      73,
+      74
+    ],
+    "negative_tone": []
+  }
+}

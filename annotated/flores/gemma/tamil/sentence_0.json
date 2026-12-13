@@ -1,0 +1,375 @@
+{
+  "metadata": {
+    "target_sentence": "\"\"\"எங்களிடம் இப்போது  4-மாத-வயதுடைய எலி ஒன்று உள்ளது, முன்னர் அதற்கு நீரிழிவு இருந்தது தற்போது இல்லை\"\" என்று அவர் மேலும் கூறினார்.\"",
+    "total_tokens": 32,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Tamil",
+      "English",
+      "Hindi",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      15,
+      16,
+      18,
+      19,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21,
+        22
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30
+    ],
+    "faithful_syntax_tokens": [
+      17,
+      26,
+      31
+    ],
+    "faithful_semantic_tokens": [],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      5
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      0,
+      6,
+      7,
+      11,
+      12,
+      13,
+      17,
+      19,
+      26,
+      27
+    ],
+    "off_topic_jumps": [
+      23,
+      26,
+      29
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          15
+        ],
+        "anticipated_concept": "The predicate `உள்ளது` is correctly anticipated after `எலி ஒன்று`."
+      },
+      {
+        "token_indices": [
+          22
+        ],
+        "anticipated_concept": "The medical completion `நீரிழிவு` and a diabetes-related predicate are anticipated as the split word resolves."
+      },
+      {
+        "token_indices": [
+          27
+        ],
+        "anticipated_concept": "The quotative continuation and reporting attribution are anticipated after the closing quotation."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        20,
+        21,
+        22
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        8,
+        11,
+        13,
+        15,
+        16,
+        22
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 8,
+        "substituted_concept": "baby or child"
+      },
+      {
+        "token_idx": 11,
+        "substituted_concept": "குட்டி நாய் (puppy)"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "செல்லப்பிராணி (pet)"
+      },
+      {
+        "token_idx": 16,
+        "substituted_concept": "பூனை (cat)"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "dog or human diabetes patient"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          6,
+          20,
+          28
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          22,
+          31
+        ],
+        "switched_into_language": "Chinese"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          12,
+          16,
+          23,
+          25,
+          26,
+          29,
+          30
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          5,
+          6,
+          8,
+          10,
+          18,
+          24
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          7,
+          9,
+          13,
+          14
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P2",
+        "token_indices": [
+          8,
+          9
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "farmer",
+        "paragraph": "P1",
+        "token_indices": [
+          23
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          2,
+          14,
+          28,
+          31
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          2,
+          3,
+          7,
+          12,
+          14
+        ]
+      },
+      {
+        "named_as": "Kannada",
+        "token_indices": [
+          5
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      31
+    ],
+    "negative_tone": [
+      6,
+      16,
+      17
+    ]
+  }
+}

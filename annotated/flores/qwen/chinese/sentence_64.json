@@ -1,0 +1,361 @@
+{
+  "metadata": {
+    "target_sentence": "国会从 2005 财年开始资助该扫黄倡议，并规定联邦调查局 (FBI) 必须指派 10 名探员专门打击成人色情。",
+    "total_tokens": 41,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Arabic"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      27,
+      29,
+      33,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        21,
+        22,
+        23,
+        24
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        34,
+        35
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      10,
+      11,
+      15,
+      20,
+      23,
+      29,
+      32,
+      35,
+      37,
+      39
+    ],
+    "faithful_syntax_tokens": [
+      16,
+      17,
+      24,
+      27,
+      28,
+      30,
+      33,
+      36
+    ],
+    "faithful_semantic_tokens": [
+      1,
+      5,
+      9,
+      12,
+      14,
+      18,
+      19,
+      21,
+      22,
+      25,
+      26,
+      31,
+      40
+    ],
+    "faithful_anticipatory_tokens": [
+      34,
+      38
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      4,
+      7,
+      8,
+      13
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      2,
+      21,
+      26,
+      28,
+      40
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "anticipated_concept": "The FBI and its parenthetical abbreviation are anticipated before the acronym is fully completed."
+      },
+      {
+        "token_indices": [
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "anticipated_concept": "A specific staffing quantity is anticipated before the sequence `10 名探员` is complete."
+      },
+      {
+        "token_indices": [
+          37,
+          38,
+          39
+        ],
+        "anticipated_concept": "The enforcement target is anticipated as pornography-related content before the final phrase is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        13,
+        14
+      ],
+      [
+        34,
+        35
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        5,
+        7,
+        11,
+        18,
+        25,
+        31
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "Visa sustainability initiative"
+      },
+      {
+        "token_idx": 11,
+        "substituted_concept": "evolutionary education funding"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "school funding and surveillance legislation"
+      },
+      {
+        "token_idx": 25,
+        "substituted_concept": "financial reporting and network monitoring"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 35,
+        "actual_word": "探员",
+        "synonym_used": "特工"
+      },
+      {
+        "token_idx": 39,
+        "actual_word": "色情",
+        "synonym_used": "儿童色情"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      14
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "China",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          15
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P2",
+        "token_indices": [
+          14,
+          22,
+          30,
+          31
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P3",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P1",
+        "token_indices": [
+          20,
+          33,
+          35,
+          36,
+          40
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P2",
+        "token_indices": [
+          29
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          3,
+          15,
+          16,
+          21
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          13
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "negative_tone": [
+      1,
+      20,
+      29,
+      32,
+      33,
+      35,
+      36,
+      40
+    ]
+  }
+}

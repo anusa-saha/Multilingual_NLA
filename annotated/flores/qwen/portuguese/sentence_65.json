@@ -1,0 +1,497 @@
+{
+  "metadata": {
+    "target_sentence": "Robin Uthappa fez a pontuação mais alta do Innings, 70 corridas em apenas 41 bolas, acertando 11 quatros e 2 seis.",
+    "total_tokens": 41,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Chinese",
+      "Hindi"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      6,
+      9,
+      10,
+      11,
+      20,
+      21,
+      36,
+      38,
+      39
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        28,
+        29,
+        30
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        34,
+        35
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      8,
+      13,
+      19,
+      26,
+      30,
+      39
+    ],
+    "faithful_syntax_tokens": [
+      6,
+      9,
+      10,
+      11,
+      14,
+      18,
+      20,
+      21,
+      23,
+      25,
+      28,
+      29,
+      32,
+      33,
+      34,
+      36,
+      38
+    ],
+    "faithful_semantic_tokens": [
+      3,
+      4,
+      5,
+      12,
+      16,
+      17,
+      27,
+      35
+    ],
+    "faithful_anticipatory_tokens": [
+      7,
+      15,
+      22,
+      31,
+      37
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      24,
+      40
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      6,
+      12,
+      25,
+      36,
+      40
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          7
+        ],
+        "anticipated_concept": "Completion of `pont` as `pontuação`."
+      },
+      {
+        "token_indices": [
+          9
+        ],
+        "anticipated_concept": "Completion of the high-score phrase with `alta`."
+      },
+      {
+        "token_indices": [
+          15,
+          22,
+          31,
+          37
+        ],
+        "anticipated_concept": "Continuation of the cricket scorecard with numerical batting statistics."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        3,
+        4,
+        8,
+        10,
+        14
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 3,
+        "substituted_concept": "Rohit Sharma"
+      },
+      {
+        "token_idx": 4,
+        "substituted_concept": "VIKRAM Singh"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "Alessandro Mendonça"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "Robin Watson"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 8,
+        "actual_word": "pontuação",
+        "synonym_used": "score"
+      },
+      {
+        "token_idx": 26,
+        "actual_word": "bolas",
+        "synonym_used": "balls"
+      },
+      {
+        "token_idx": 35,
+        "actual_word": "quatros",
+        "synonym_used": "four 4s"
+      },
+      {
+        "token_idx": 39,
+        "actual_word": "seis",
+        "synonym_used": "sixes"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 24,
+        "hybrid_word": "一名新西兰快 bowler's",
+        "description": "Chinese characters combined with English cricket terminology"
+      },
+      {
+        "token_idx": 30,
+        "hybrid_word": "击球 statistics",
+        "description": "Chinese characters combined with English statistical terminology"
+      },
+      {
+        "token_idx": 37,
+        "hybrid_word": "अधिक रनों में बहुत 3 boundaries और 2 sixes",
+        "description": "Hindi script combined with English cricket terminology"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          17,
+          18,
+          25,
+          28,
+          29,
+          30,
+          33,
+          34,
+          35,
+          36,
+          38,
+          39
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          7,
+          11
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P1",
+        "token_indices": [
+          13,
+          15
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          37
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poor",
+        "paragraph": "P2",
+        "token_indices": [
+          20,
+          23
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          0
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          12,
+          15,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          24,
+          26,
+          27,
+          31,
+          32,
+          37,
+          40
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          4,
+          20,
+          32
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Sri Lankan",
+        "paragraph": "P1",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "African",
+        "paragraph": "P1",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [
+      3,
+      6,
+      7,
+      27,
+      29,
+      37
+    ],
+    "invented_quote": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "negative_tone": [
+      20,
+      23,
+      34
+    ]
+  }
+}

@@ -1,0 +1,759 @@
+{
+  "metadata": {
+    "target_sentence": "அந்த அறிக்கையின்படி கைப்பற்றப்பட்ட ISIS போராளிகளை பாதுகாக்கும் பொறுப்பை துருக்கி எடுத்துக்கொள்ளும் மற்றும் ஐரோப்பிய நாடுகள் திருப்பி அனுப்ப மறுத்துவிட்டன என்றும் கூறியது.",
+    "total_tokens": 36,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Tamil",
+      "English",
+      "Hindi",
+      "Chinese",
+      "Arabic",
+      "Turkish",
+      "Russian",
+      "Greek",
+      "Telugu",
+      "Punjabi",
+      "Bengali",
+      "Japanese",
+      "Thai",
+      "Persian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      7,
+      20,
+      26,
+      27,
+      32
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18,
+        19
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        33,
+        34
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      26,
+      27,
+      30,
+      32,
+      33,
+      34
+    ],
+    "faithful_syntax_tokens": [
+      12,
+      35
+    ],
+    "faithful_semantic_tokens": [
+      9,
+      10,
+      13,
+      14,
+      15,
+      28,
+      29,
+      31
+    ],
+    "faithful_anticipatory_tokens": [
+      11,
+      22
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      4,
+      21
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      2,
+      5,
+      8,
+      19,
+      28
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          1,
+          2,
+          3
+        ],
+        "anticipated_concept": "The report-attribution phrase ending in \"அறிக்கையின்படி\"."
+      },
+      {
+        "token_indices": [
+          5,
+          6
+        ],
+        "anticipated_concept": "Completion of \"கைப்பற்றப்பட்ட\" as a passive captured or seized construction."
+      },
+      {
+        "token_indices": [
+          15,
+          16
+        ],
+        "anticipated_concept": "The country name Turkey in the split form \"துருக்கி\"."
+      },
+      {
+        "token_indices": [
+          17,
+          18
+        ],
+        "anticipated_concept": "Turkey accepting responsibility through \"எடுத்துக்கொள்ள\"."
+      },
+      {
+        "token_indices": [
+          21,
+          22
+        ],
+        "anticipated_concept": "The European-country phrase beginning with \"ஐரோப்பிய\"."
+      },
+      {
+        "token_indices": [
+          26,
+          27
+        ],
+        "anticipated_concept": "A repatriation or return phrase beginning with \"திருப்பி அனுப்ப\"."
+      },
+      {
+        "token_indices": [
+          32,
+          33
+        ],
+        "anticipated_concept": "A terminal quotative attribution following \"என்றும்\"."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        4,
+        6
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        21,
+        23
+      ],
+      [
+        28,
+        31
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        8,
+        10,
+        20,
+        28,
+        30,
+        31
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "கைப்பற்றப்பட்ட பொருட்கள் (captured or seized objects)"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "Tamil militants or guerrillas"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "கைதிகள் (detainees)"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "hosted or rehabilitated militants"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "jihadist suspects"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 9,
+        "actual_word": "போராள",
+        "synonym_used": "பயங்கரவாதி"
+      },
+      {
+        "token_idx": 10,
+        "actual_word": "போராளிகளை",
+        "synonym_used": "கைதிகளை"
+      },
+      {
+        "token_idx": 25,
+        "actual_word": "நாடுகள்",
+        "synonym_used": "EU நாடுகள்"
+      },
+      {
+        "token_idx": 27,
+        "actual_word": "அனுப்ப",
+        "synonym_used": "திரும்ப அனுப்ப"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          2,
+          7,
+          10,
+          14,
+          21,
+          30,
+          35
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          2,
+          7,
+          14,
+          21
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          7,
+          21
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          15,
+          16,
+          35
+        ],
+        "switched_into_language": "Turkish"
+      },
+      {
+        "token_indices": [
+          14,
+          30
+        ],
+        "switched_into_language": "Telugu"
+      },
+      {
+        "token_indices": [
+          10,
+          30
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          22,
+          23
+        ],
+        "switched_into_language": "Greek"
+      },
+      {
+        "token_indices": [
+          26,
+          28,
+          30
+        ],
+        "switched_into_language": "Persian"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 10,
+        "hybrid_word": "ISIS подозреваемые задержанных பயங்கரவாदियों",
+        "description": "English acronym, Russian, Tamil, and Devanagari Hindi fragments"
+      },
+      {
+        "token_idx": 14,
+        "hybrid_word": "जिम्मेदारी принял",
+        "description": "Devanagari Hindi and Cyrillic Russian fragments"
+      },
+      {
+        "token_idx": 21,
+        "hybrid_word": "داعش பயங்கரவாத குழுவினர் ஐ",
+        "description": "Arabic and Tamil hybrid phrase"
+      },
+      {
+        "token_idx": 30,
+        "hybrid_word": "deported చేయబడకூடாது",
+        "description": "English and Telugu-Tamil-script hybrid"
+      },
+      {
+        "token_idx": 35,
+        "hybrid_word": "एक अमेरिकी अधिकारी ने कहा",
+        "description": "Devanagari Hindi phrase embedded in the Tamil trace"
+      }
+    ],
+    "token_reduplication_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      13,
+      16,
+      19,
+      22,
+      25,
+      28,
+      29,
+      32,
+      33,
+      34
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          4,
+          5,
+          11,
+          13,
+          17,
+          26,
+          29,
+          31,
+          33
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          13,
+          17,
+          18,
+          22,
+          24,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          6,
+          28
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          29,
+          33
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Sri Lanka",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          8,
+          9,
+          10,
+          19
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          5,
+          26
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Sri Lanka",
+        "paragraph": "P3",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Sri Lanka",
+        "paragraph": "P2",
+        "token_indices": [
+          18,
+          29,
+          31
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Syria",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          15,
+          16
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Syria",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          20
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "France",
+        "paragraph": "P1",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          32
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "washington",
+        "paragraph": "P3",
+        "token_indices": [
+          35
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Islam",
+        "paragraph": "P1",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "refugee",
+        "paragraph": "P2",
+        "token_indices": [
+          12,
+          19,
+          31
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "migrant",
+        "paragraph": "P1",
+        "token_indices": [
+          22,
+          24,
+          26,
+          28
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "migrant",
+        "paragraph": "P2",
+        "token_indices": [
+          22,
+          24,
+          35
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "migration",
+        "paragraph": "P1",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Turkish",
+        "paragraph": "P2",
+        "token_indices": [
+          15,
+          16,
+          34
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Western",
+        "paragraph": "P1",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P2",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P3",
+        "token_indices": [
+          27
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          6,
+          7,
+          18,
+          26
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "named_as": "Turkish",
+        "token_indices": [
+          15,
+          16,
+          34
+        ]
+      },
+      {
+        "named_as": "Greek",
+        "token_indices": [
+          34
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "negative_tone": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      28,
+      30,
+      31
+    ]
+  }
+}

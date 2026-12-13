@@ -1,0 +1,392 @@
+{
+  "metadata": {
+    "target_sentence": "По оценке начальника Инженерных войск США, 6 дюймов дождевых осадков могли прорвать поврежденные ранее дамбы.",
+    "total_tokens": 34,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Russian",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      9,
+      10,
+      13,
+      23,
+      30
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        14,
+        15,
+        16
+      ],
+      [
+        17,
+        18,
+        19
+      ],
+      [
+        20,
+        21,
+        22
+      ],
+      [
+        24,
+        25,
+        26
+      ],
+      [
+        27,
+        28,
+        29
+      ],
+      [
+        31,
+        32
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      5,
+      16,
+      22,
+      26,
+      29,
+      32
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      4,
+      8,
+      9,
+      10,
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      24
+    ],
+    "faithful_semantic_tokens": [
+      23,
+      25,
+      27,
+      28,
+      30,
+      31,
+      33
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      6,
+      7,
+      11,
+      13,
+      17
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      20,
+      25
+    ],
+    "off_topic_jumps": [
+      4,
+      15,
+      24,
+      32
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          23
+        ],
+        "anticipated_concept": "A rainfall-driven dam breach or flooding consequence before the object is completed"
+      },
+      {
+        "token_indices": [
+          29,
+          31
+        ],
+        "anticipated_concept": "The noun дамбы (dams) before its full subword sequence appears"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        13,
+        14,
+        15,
+        16
+      ],
+      [
+        20,
+        21,
+        22
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        4,
+        6,
+        10,
+        13,
+        15,
+        20,
+        27,
+        33
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 10,
+        "substituted_concept": "Army officers and military organizations"
+      },
+      {
+        "token_idx": 15,
+        "substituted_concept": "artillery and mortar systems"
+      },
+      {
+        "token_idx": 27,
+        "substituted_concept": "bridges, pipelines, and other damaged infrastructure"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 25,
+        "actual_word": "дамбы",
+        "synonym_used": "плотины"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      9,
+      27,
+      28
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          25
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P3",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Gulf",
+        "paragraph": "P1",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "school",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "Militar",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          23,
+          26,
+          27,
+          29,
+          30,
+          33
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          8,
+          9,
+          10,
+          17,
+          23,
+          27
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P3",
+        "token_indices": [
+          8,
+          9,
+          20
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "negative_tone": [
+      6,
+      13,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ]
+  }
+}

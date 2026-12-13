@@ -1,0 +1,752 @@
+{
+  "metadata": {
+    "target_sentence": "Робин Утхаппа  набрал рекордное количество очков в иннинге: 70 ранов за всего 41 подачу, отбил 11 четвёрок и 2 шестёрки.",
+    "total_tokens": 56,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Russian",
+      "English",
+      "Ukrainian",
+      "Bulgarian",
+      "Danish",
+      "Mandarin",
+      "Arabic",
+      "Croatian",
+      "Hungarian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      16,
+      19,
+      30,
+      31,
+      48,
+      50
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        20,
+        21,
+        22,
+        23
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        35,
+        36,
+        37
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        42,
+        43
+      ],
+      [
+        44,
+        45,
+        46,
+        47
+      ],
+      [
+        51,
+        52,
+        53,
+        54
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      11,
+      16,
+      18,
+      23,
+      27,
+      29,
+      31,
+      34,
+      37,
+      40,
+      43,
+      47,
+      48,
+      50,
+      54
+    ],
+    "faithful_syntax_tokens": [
+      9,
+      13,
+      15,
+      24,
+      26,
+      33,
+      39,
+      41,
+      42,
+      45,
+      49,
+      52
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      7,
+      8,
+      25,
+      38
+    ],
+    "faithful_anticipatory_tokens": [
+      10,
+      12,
+      14,
+      17,
+      19,
+      20,
+      21,
+      22,
+      28,
+      30,
+      32,
+      35,
+      36,
+      44,
+      46,
+      51,
+      53
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      55
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1
+    ],
+    "off_topic_jumps": [
+      16,
+      19,
+      25,
+      29,
+      32,
+      44,
+      48,
+      52,
+      54
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6,
+          7,
+          8
+        ],
+        "anticipated_concept": "An Indian or Sri Lankan cricket player and sports-news article context before the proper name is complete."
+      },
+      {
+        "token_indices": [
+          10,
+          12,
+          14,
+          17
+        ],
+        "anticipated_concept": "A record-breaking numerical score and points total before the relevant phrase is complete."
+      },
+      {
+        "token_indices": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "anticipated_concept": "The cricket term `иннинге` (in an innings) before the word is completed."
+      },
+      {
+        "token_indices": [
+          25,
+          28,
+          30,
+          32,
+          35
+        ],
+        "anticipated_concept": "A detailed batting statistic involving 70 runs, 41 balls, and a fast innings."
+      },
+      {
+        "token_indices": [
+          44,
+          46,
+          51,
+          53
+        ],
+        "anticipated_concept": "A list of fours and sixes before the corresponding Russian words are complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        14,
+        20,
+        26,
+        39,
+        55
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 3,
+        "substituted_concept": "actor or literary character"
+      },
+      {
+        "token_idx": 5,
+        "substituted_concept": "football player"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "tennis player"
+      },
+      {
+        "token_idx": 39,
+        "substituted_concept": "female cricket player"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 18,
+        "actual_word": "очков",
+        "synonym_used": "points"
+      },
+      {
+        "token_idx": 29,
+        "actual_word": "ранов",
+        "synonym_used": "runs"
+      },
+      {
+        "token_idx": 47,
+        "actual_word": "четвёрок",
+        "synonym_used": "fours"
+      },
+      {
+        "token_idx": 54,
+        "actual_word": "шестёрки",
+        "synonym_used": "sixes"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          8,
+          13,
+          22,
+          48,
+          55
+        ],
+        "switched_into_language": "Ukrainian"
+      },
+      {
+        "token_indices": [
+          2,
+          12,
+          14,
+          15,
+          31,
+          39
+        ],
+        "switched_into_language": "Bulgarian"
+      },
+      {
+        "token_indices": [
+          5
+        ],
+        "switched_into_language": "Danish"
+      },
+      {
+        "token_indices": [
+          3,
+          4,
+          26,
+          32,
+          41
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          3,
+          21,
+          29,
+          54
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          6,
+          51
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          29,
+          39
+        ],
+        "switched_into_language": "Croatian"
+      },
+      {
+        "token_indices": [
+          43
+        ],
+        "switched_into_language": "Hungarian"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 3,
+        "hybrid_word": "特拉",
+        "description": "Cyrillic-context explanation with Mandarin character fragments"
+      },
+      {
+        "token_idx": 6,
+        "hybrid_word": "告诉大家hap",
+        "description": "Mandarin characters fused with a Latin suffix"
+      },
+      {
+        "token_idx": 29,
+        "hybrid_word": "线索ов",
+        "description": "Mandarin characters fused with a Cyrillic suffix"
+      },
+      {
+        "token_idx": 54,
+        "hybrid_word": "шестишестики六大",
+        "description": "Cyrillic repetition fused with Mandarin characters"
+      }
+    ],
+    "token_reduplication_indices": [
+      54
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          8,
+          9,
+          46
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          12,
+          13,
+          14,
+          15,
+          17,
+          19,
+          22,
+          34,
+          35,
+          40,
+          43,
+          44,
+          46,
+          47,
+          48,
+          50,
+          52,
+          54
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P3",
+        "token_indices": [
+          17,
+          30,
+          44,
+          46
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          8,
+          9,
+          10,
+          24,
+          29,
+          36,
+          45,
+          47,
+          53,
+          55
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bulgaria",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          11,
+          16,
+          31,
+          38,
+          39
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          8,
+          9,
+          10,
+          24,
+          29,
+          36,
+          45,
+          47,
+          53,
+          55
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Bulgarian",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          11,
+          16,
+          31,
+          38,
+          39
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Sri Lankan",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          8,
+          11,
+          16,
+          18,
+          20,
+          21,
+          22,
+          24,
+          26,
+          27,
+          28,
+          30,
+          32,
+          33,
+          39,
+          42,
+          49
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P2",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P3",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Ukrainian",
+        "token_indices": [
+          1,
+          8,
+          9,
+          10,
+          24,
+          29,
+          36,
+          45,
+          47,
+          53,
+          55
+        ]
+      },
+      {
+        "named_as": "Bulgarian",
+        "token_indices": [
+          2,
+          11,
+          16,
+          31,
+          38,
+          39
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          3,
+          4,
+          45
+        ]
+      },
+      {
+        "named_as": "Dutch",
+        "token_indices": [
+          5
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      4,
+      27,
+      42,
+      48,
+      55
+    ],
+    "invented_quote": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "negative_tone": [
+      3,
+      4,
+      35
+    ]
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "target_sentence": "Quatorze écoles d’Hawaii situées sur ou près des côtes ont été fermées toute la journée de mercredi malgré la levée des alertes.",
+    "total_tokens": 37,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Portuguese",
+      "Chinese",
+      "Arabic"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      30,
+      33
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        25,
+        26,
+        27
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        34,
+        35
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      4,
+      8,
+      10,
+      16,
+      20,
+      23,
+      27,
+      32,
+      35
+    ],
+    "faithful_syntax_tokens": [
+      9,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      21,
+      22,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31,
+      33
+    ],
+    "faithful_semantic_tokens": [
+      5,
+      6,
+      7,
+      15
+    ],
+    "faithful_anticipatory_tokens": [
+      1,
+      3,
+      19,
+      26,
+      34
+    ],
+    "partially_faithful_or_minor_drift_tokens": [],
+    "completely_unfaithful_tokens": [
+      0,
+      36
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      7,
+      25,
+      28
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          1
+        ],
+        "anticipated_concept": "Completion of the numeral Quatorze before the word is complete"
+      },
+      {
+        "token_indices": [
+          3
+        ],
+        "anticipated_concept": "A school noun following the numeral"
+      },
+      {
+        "token_indices": [
+          5,
+          6,
+          7
+        ],
+        "anticipated_concept": "Completion of the geographic name d’Hawaii"
+      },
+      {
+        "token_indices": [
+          19
+        ],
+        "anticipated_concept": "Completion of fermées as the passive closure predicate"
+      },
+      {
+        "token_indices": [
+          26
+        ],
+        "anticipated_concept": "Completion of mercredi before the final syllable appears"
+      },
+      {
+        "token_indices": [
+          34
+        ],
+        "anticipated_concept": "Completion of alertes after the truncated stem alert"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        18
+      ],
+      [
+        28,
+        29
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        8,
+        17,
+        18,
+        22,
+        23
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "Plusieurs écoles"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "écoles canadiennes"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "écoles de l’archipel de Miami"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "animaux du centre de santé"
+      },
+      {
+        "token_idx": 23,
+        "substituted_concept": "écoles marocaines"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 20,
+        "actual_word": "fermées",
+        "synonym_used": "closed"
+      },
+      {
+        "token_idx": 35,
+        "actual_word": "alertes",
+        "synonym_used": "alerts"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          3
+        ],
+        "switched_into_language": "Portuguese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 6,
+        "hybrid_word": "d'H تصنيف",
+        "description": "French and Arabic-script leakage"
+      },
+      {
+        "token_idx": 18,
+        "hybrid_word": "B WHETHER Séisme 海啸",
+        "description": "English, French, and Chinese-script leakage"
+      },
+      {
+        "token_idx": 36,
+        "hybrid_word": "pa�tre",
+        "description": "French with malformed byte-level corruption"
+      }
+    ],
+    "token_reduplication_indices": [
+      10,
+      29,
+      32
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Quebec",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          22,
+          35
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Quebec",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          10,
+          11,
+          13
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Paris",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "Indigenous",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          6,
+          14
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P2",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "rural",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Brazilian",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Portuguese",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "festival",
+        "paragraph": "P2",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "Indigenous",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          14
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Portuguese",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          8,
+          11
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      3,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      26,
+      27,
+      29,
+      30,
+      33,
+      34,
+      35,
+      36
+    ],
+    "negative_tone": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ]
+  }
+}

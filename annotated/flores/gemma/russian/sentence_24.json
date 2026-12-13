@@ -1,0 +1,375 @@
+{
+  "metadata": {
+    "target_sentence": "Поздно вечером в воскресенье президент США Дональд Трамп через пресс-секретаря заявил, что войска США покинут Сирию.",
+    "total_tokens": 34,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Russian",
+      "English",
+      "French",
+      "Portuguese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      5,
+      8,
+      9,
+      16,
+      23,
+      25,
+      26,
+      27
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        13,
+        14,
+        15
+      ],
+      [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        28,
+        29,
+        30
+      ],
+      [
+        31,
+        32
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      7,
+      12,
+      15,
+      22,
+      32
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      5,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      25,
+      28,
+      29
+    ],
+    "faithful_semantic_tokens": [
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      17,
+      26,
+      30
+    ],
+    "faithful_anticipatory_tokens": [
+      27,
+      31
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      24,
+      33
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      5,
+      6,
+      31
+    ],
+    "off_topic_jumps": [
+      7
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10,
+          12,
+          14
+        ],
+        "anticipated_concept": "The name Дональд Трамп is predicted before the full name is complete."
+      },
+      {
+        "token_indices": [
+          22
+        ],
+        "anticipated_concept": "The reporting clause and an official spokesperson attribution are anticipated before the verb заяви́л appears."
+      },
+      {
+        "token_indices": [
+          27,
+          31
+        ],
+        "anticipated_concept": "The withdrawal verb and the location Syria are anticipated before the relevant word sequences are complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        28,
+        29,
+        30
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        5,
+        6,
+        17,
+        24,
+        29,
+        30
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "city, office, or apartment"
+      },
+      {
+        "token_idx": 29,
+        "substituted_concept": "Россия or Украина"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "Afghanistan or Germany"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 26,
+        "actual_word": "войска",
+        "synonym_used": "troops"
+      },
+      {
+        "token_idx": 32,
+        "actual_word": "Сирию",
+        "synonym_used": "Syria"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          24
+        ],
+        "switched_into_language": "Portuguese"
+      },
+      {
+        "token_indices": [
+          30
+        ],
+        "switched_into_language": "French"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          19,
+          20,
+          23,
+          29
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          5,
+          19,
+          20,
+          23
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Moscow",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Moscow",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P1",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "German",
+        "paragraph": "P2",
+        "token_indices": [
+          30
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "German",
+        "token_indices": [
+          30
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33
+    ],
+    "negative_tone": [
+      13,
+      29,
+      31
+    ]
+  }
+}

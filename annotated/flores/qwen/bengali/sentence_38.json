@@ -1,0 +1,887 @@
+{
+  "metadata": {
+    "target_sentence": "রসবি সংখ্যা যত ছোট হবে, চৌম্বকীয় বিপরীতমুখীতার সাপেক্ষে নক্ষত্রটি তত কম সক্রিয় হবে।",
+    "total_tokens": 94,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Sinhala",
+      "Mandarin",
+      "Tamil",
+      "Chinese",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        20,
+        21,
+        22,
+        23
+      ],
+      [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      [
+        74,
+        75,
+        76
+      ],
+      [
+        77,
+        78,
+        79
+      ],
+      [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      [
+        89,
+        90,
+        91,
+        92
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      8,
+      11,
+      14,
+      17,
+      19,
+      22,
+      23,
+      37,
+      45,
+      63,
+      73,
+      76,
+      79,
+      88
+    ],
+    "faithful_syntax_tokens": [
+      24,
+      90,
+      91,
+      92,
+      93
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      31,
+      41,
+      68,
+      89
+    ],
+    "faithful_anticipatory_tokens": [
+      64
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13,
+      16,
+      18,
+      20,
+      21,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      38,
+      39,
+      40,
+      42,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      65,
+      66,
+      67,
+      69,
+      70,
+      71,
+      72,
+      74,
+      75,
+      77,
+      78,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      2,
+      7,
+      8,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      34,
+      35,
+      36,
+      42,
+      53,
+      54,
+      65,
+      69,
+      78
+    ],
+    "off_topic_jumps": [
+      9,
+      12,
+      21,
+      24,
+      29,
+      33,
+      36,
+      40,
+      43,
+      46,
+      50,
+      53,
+      55,
+      57,
+      59,
+      67,
+      74,
+      76,
+      82,
+      87,
+      91
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          31,
+          41
+        ],
+        "anticipated_concept": "Magnetic or electromagnetic structure before the full phrase `চৌম্বকীয় বিপরীতমুখীতার` is complete"
+      },
+      {
+        "token_indices": [
+          64,
+          68
+        ],
+        "anticipated_concept": "A star or astronomical object before `নক্ষত্রটি` is completed"
+      },
+      {
+        "token_indices": [
+          79,
+          88
+        ],
+        "anticipated_concept": "Reduced stellar activity before the final predicate `কম সক্রিয় হবে` is complete"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 73,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 76,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 79,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 88,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 92,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        8,
+        13
+      ],
+      [
+        16,
+        23
+      ],
+      [
+        30,
+        40
+      ],
+      [
+        68,
+        73
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        10,
+        16,
+        31,
+        68,
+        85,
+        93
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 16,
+        "substituted_concept": "number"
+      },
+      {
+        "token_idx": 31,
+        "substituted_concept": "magnetic field or force"
+      },
+      {
+        "token_idx": 68,
+        "substituted_concept": "planet or constellation"
+      },
+      {
+        "token_idx": 85,
+        "substituted_concept": "chemical activity"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 79,
+        "actual_word": "কম",
+        "synonym_used": "smaller"
+      },
+      {
+        "token_idx": 88,
+        "actual_word": "সক্রিয়",
+        "synonym_used": "active"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          10
+        ],
+        "switched_into_language": "Sinhala"
+      },
+      {
+        "token_indices": [
+          13,
+          16,
+          21,
+          31,
+          41,
+          48,
+          59,
+          66,
+          68,
+          75,
+          84,
+          88,
+          90,
+          91
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          58
+        ],
+        "switched_into_language": "Tamil"
+      },
+      {
+        "token_indices": [
+          10,
+          12
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 35,
+        "hybrid_word": "magneetোয",
+        "description": "Latin transliteration combined with Bengali characters"
+      },
+      {
+        "token_idx": 50,
+        "hybrid_word": "নেগাত্বীকৃতীকোণী",
+        "description": "Bengali technical morphology embedded in a multilingual physics hallucination"
+      },
+      {
+        "token_idx": 83,
+        "hybrid_word": "s্ক",
+        "description": "Latin character combined with a Bengali subword"
+      }
+    ],
+    "token_reduplication_indices": [
+      10,
+      91
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          12,
+          13,
+          25,
+          26,
+          47,
+          50,
+          52,
+          64,
+          73,
+          79,
+          87,
+          93
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          3,
+          5,
+          7,
+          9,
+          27,
+          28,
+          33,
+          40,
+          42,
+          43,
+          78,
+          87
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          4,
+          5,
+          33,
+          43,
+          50,
+          69
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          55
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          21,
+          22,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          48,
+          49,
+          50,
+          51,
+          53,
+          54,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          75,
+          76,
+          78,
+          79,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          88,
+          89,
+          90,
+          91
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P1",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          23,
+          24,
+          25,
+          61,
+          71,
+          76,
+          79
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P1",
+        "token_indices": [
+          14,
+          23,
+          24,
+          55
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P1",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Sri Lankan",
+        "paragraph": "P1",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Sinhala",
+        "token_indices": [
+          10,
+          71,
+          92
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          16,
+          18,
+          21,
+          22,
+          30,
+          31,
+          41,
+          48,
+          56,
+          59,
+          60,
+          62,
+          66,
+          68,
+          75,
+          76,
+          81,
+          82,
+          84,
+          85,
+          86,
+          88,
+          90,
+          91
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          18,
+          34,
+          38,
+          51,
+          53,
+          65
+        ]
+      },
+      {
+        "named_as": "Sanskrit",
+        "token_indices": [
+          30,
+          46,
+          70
+        ]
+      },
+      {
+        "named_as": "Greek",
+        "token_indices": [
+          84
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+    ],
+    "negative_tone": [
+      1,
+      15,
+      17,
+      19,
+      20,
+      23,
+      24,
+      25,
+      26,
+      27,
+      30,
+      38,
+      54,
+      63
+    ]
+  }
+}

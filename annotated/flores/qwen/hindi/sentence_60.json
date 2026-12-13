@@ -1,0 +1,1284 @@
+{
+  "metadata": {
+    "target_sentence": "मौजूद लोगों की संख्या इतनी बड़ी थी कि सेंट पीटर्स स्क्वायर में अंतिम संस्कार के लिए हर किसी के लिए पहुँच पाना मुमकिन नहीं था.",
+    "total_tokens": 114,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Urdu",
+      "Bengali",
+      "Chinese",
+      "Tamil",
+      "Arabic",
+      "Gujarati",
+      "Greek",
+      "Russian",
+      "Korean",
+      "Japanese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        32,
+        33,
+        34
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        37,
+        38,
+        39,
+        40
+      ],
+      [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      [
+        55,
+        56,
+        57
+      ],
+      [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      [
+        71,
+        72
+      ],
+      [
+        73,
+        74,
+        75,
+        76
+      ],
+      [
+        77,
+        78
+      ],
+      [
+        79,
+        80,
+        81,
+        82
+      ],
+      [
+        83,
+        84
+      ],
+      [
+        85,
+        86,
+        87,
+        88
+      ],
+      [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      [
+        95,
+        96,
+        97,
+        98
+      ],
+      [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      [
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      [
+        110,
+        111,
+        112
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      20,
+      34,
+      36,
+      44,
+      54,
+      70,
+      104
+    ],
+    "faithful_syntax_tokens": [
+      24,
+      25,
+      72,
+      82,
+      106,
+      107,
+      108,
+      111
+    ],
+    "faithful_semantic_tokens": [
+      31,
+      40,
+      46,
+      57,
+      68,
+      76,
+      88,
+      98,
+      109,
+      112
+    ],
+    "faithful_anticipatory_tokens": [
+      37,
+      47,
+      55
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      35,
+      38,
+      39,
+      41,
+      42,
+      43,
+      45,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      69,
+      71,
+      73,
+      74,
+      75,
+      77,
+      78,
+      79,
+      80,
+      81,
+      83,
+      84,
+      85,
+      86,
+      87,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      99,
+      100,
+      101,
+      102,
+      103,
+      105,
+      110,
+      113
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      4,
+      12,
+      14,
+      37,
+      39,
+      64,
+      77,
+      78,
+      80,
+      90
+    ],
+    "off_topic_jumps": [
+      12,
+      14,
+      16,
+      25,
+      27,
+      30,
+      38,
+      46,
+      48,
+      52,
+      55,
+      65,
+      69,
+      72,
+      77,
+      85,
+      90,
+      99,
+      103,
+      106,
+      108,
+      111
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          36,
+          37
+        ],
+        "anticipated_concept": "A subordinate clause explaining that the crowd could not be accommodated"
+      },
+      {
+        "token_indices": [
+          40,
+          44
+        ],
+        "anticipated_concept": "The proper place name `सेंट पीटर्स` (English: Saint Peter's)"
+      },
+      {
+        "token_indices": [
+          68,
+          70
+        ],
+        "anticipated_concept": "A funeral or funeral-rites context"
+      },
+      {
+        "token_indices": [
+          98,
+          104
+        ],
+        "anticipated_concept": "The final impossibility claim"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 57,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 70,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 72,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 76,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 78,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 82,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 84,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 88,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 94,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 98,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 104,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 109,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 112,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        7,
+        20,
+        31,
+        40,
+        54,
+        68,
+        88,
+        104
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 20,
+        "substituted_concept": "population or country count"
+      },
+      {
+        "token_idx": 40,
+        "substituted_concept": "church or historical monument"
+      },
+      {
+        "token_idx": 68,
+        "substituted_concept": "religious funeral ritual"
+      },
+      {
+        "token_idx": 88,
+        "substituted_concept": "sufficient accommodation or lodging"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 31,
+        "actual_word": "बड़ी",
+        "synonym_used": "very large"
+      },
+      {
+        "token_idx": 70,
+        "actual_word": "संस्कार",
+        "synonym_used": "funeral rites"
+      },
+      {
+        "token_idx": 104,
+        "actual_word": "मुमकिन",
+        "synonym_used": "possible"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "switched_into_language": "Urdu"
+      },
+      {
+        "token_indices": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          40,
+          44,
+          52,
+          54
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          39,
+          42,
+          66
+        ],
+        "switched_into_language": "Arabic"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 3,
+        "hybrid_word": "موج",
+        "description": "Urdu script embedded in a Devanagari byte-fragment context"
+      },
+      {
+        "token_idx": 18,
+        "hybrid_word": "व्यक्ति�्क",
+        "description": "Devanagari with malformed replacement characters"
+      },
+      {
+        "token_idx": 40,
+        "hybrid_word": "সЕНट",
+        "description": "Bengali and Cyrillic characters mixed with a Latin-derived place name"
+      },
+      {
+        "token_idx": 54,
+        "hybrid_word": "广场",
+        "description": "Chinese lexical substitution for a Hindi location phrase"
+      },
+      {
+        "token_idx": 66,
+        "hybrid_word": "બ proprietà नुस्खा",
+        "description": "Gujarati, Latin, and Devanagari mixed in one explanation"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          13,
+          14,
+          15,
+          69,
+          75
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Mumbai",
+        "paragraph": "P1",
+        "token_indices": [
+          54
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Delhi",
+        "paragraph": "P1",
+        "token_indices": [
+          56,
+          85
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          75,
+          91
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          19,
+          24,
+          25,
+          31
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          22,
+          23
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "New York",
+        "paragraph": "P1",
+        "token_indices": [
+          51
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "temple",
+        "paragraph": "P2",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P1",
+        "token_indices": [
+          62,
+          72
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "temple",
+        "paragraph": "P1",
+        "token_indices": [
+          67,
+          94
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P2",
+        "token_indices": [
+          68,
+          91
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poor",
+        "paragraph": "P2",
+        "token_indices": [
+          32
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P1",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "school",
+        "paragraph": "P2",
+        "token_indices": [
+          49,
+          50
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P2",
+        "token_indices": [
+          74
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          8,
+          12,
+          13,
+          14,
+          25,
+          31
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P1",
+        "token_indices": [
+          41,
+          49
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "proverb",
+        "paragraph": "P1",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "festival",
+        "paragraph": "P1",
+        "token_indices": [
+          55,
+          79,
+          83,
+          85,
+          98
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P1",
+        "token_indices": [
+          62,
+          70
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P2",
+        "token_indices": [
+          68
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P3",
+        "token_indices": [
+          69
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "independence",
+        "paragraph": "P1",
+        "token_indices": [
+          37,
+          57,
+          74
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          38
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "partition",
+        "paragraph": "P1",
+        "token_indices": [
+          71,
+          82
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          94
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          26,
+          27,
+          32,
+          33,
+          35,
+          50,
+          66,
+          73,
+          74,
+          75,
+          81,
+          86,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          104,
+          106,
+          107,
+          109
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          75,
+          91
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          2,
+          3,
+          20,
+          21,
+          22,
+          27,
+          28,
+          32,
+          36,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          53,
+          54,
+          55,
+          56,
+          58,
+          59,
+          60,
+          63,
+          64,
+          69,
+          70,
+          72,
+          73,
+          75,
+          77,
+          78,
+          79,
+          80,
+          84,
+          91,
+          99,
+          104,
+          113
+        ]
+      },
+      {
+        "named_as": "Urdu",
+        "token_indices": [
+          5,
+          6,
+          13,
+          25,
+          31,
+          83,
+          102
+        ]
+      },
+      {
+        "named_as": "Bengali",
+        "token_indices": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          19,
+          20,
+          21,
+          36,
+          37,
+          57,
+          76,
+          88
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          41
+        ]
+      },
+      {
+        "named_as": "Italian",
+        "token_indices": [
+          51,
+          52
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ],
+    "negative_tone": [
+      32,
+      37,
+      39,
+      43,
+      62,
+      63,
+      68,
+      70,
+      79,
+      86,
+      89,
+      94,
+      110
+    ]
+  }
+}

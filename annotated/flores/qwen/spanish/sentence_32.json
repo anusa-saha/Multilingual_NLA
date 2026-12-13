@@ -1,0 +1,445 @@
+{
+  "metadata": {
+    "target_sentence": "Las apreciaciones de los expertos fueron que, aun cuando se trata de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo.",
+    "total_tokens": 49,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English",
+      "Chinese",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      23,
+      26,
+      28,
+      29,
+      33,
+      34,
+      37,
+      38,
+      41,
+      42,
+      43,
+      44
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        30,
+        31,
+        32
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        45,
+        46,
+        47
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      4,
+      8,
+      15,
+      18,
+      22,
+      26,
+      29,
+      32,
+      36,
+      40,
+      47
+    ],
+    "faithful_syntax_tokens": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      19,
+      23,
+      24,
+      25,
+      27,
+      28,
+      30,
+      31,
+      33,
+      34,
+      37
+    ],
+    "faithful_semantic_tokens": [
+      20,
+      21,
+      35,
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      48
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      21
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          20,
+          21
+        ],
+        "anticipated_concept": "The model anticipates the completion of `un dinosaurio` before the noun is fully tokenized."
+      },
+      {
+        "token_indices": [
+          35,
+          38
+        ],
+        "anticipated_concept": "The model anticipates plumage and an adult comparison before the corresponding phrases are complete."
+      },
+      {
+        "token_indices": [
+          44
+        ],
+        "anticipated_concept": "The model anticipates a juvenile or chick term after `el de un`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        6,
+        7,
+        9
+      ],
+      [
+        11,
+        12,
+        13,
+        14
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        6,
+        9,
+        27,
+        29
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "observaciones"
+      },
+      {
+        "token_idx": 9,
+        "substituted_concept": "opiniones"
+      },
+      {
+        "token_idx": 27,
+        "substituted_concept": "fósil juvenil"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 9,
+        "actual_word": "apreciaciones",
+        "synonym_used": "opiniones"
+      },
+      {
+        "token_idx": 5,
+        "actual_word": "apreciaciones",
+        "synonym_used": "observaciones"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 15,
+        "hybrid_word": "尽管 trata",
+        "description": "Chinese character plus Spanish"
+      },
+      {
+        "token_idx": 29,
+        "hybrid_word": "虽然材料来自巴西的恐龙骨头，但该样本",
+        "description": "Chinese sentence embedded in a Spanish scientific explanation"
+      },
+      {
+        "token_idx": 47,
+        "hybrid_word": "птенциеле ninny",
+        "description": "Cyrillic-script fragment combined with English"
+      }
+    ],
+    "token_reduplication_indices": [
+      1,
+      12,
+      13
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Colombia",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          10,
+          13,
+          16
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Argentin",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          5,
+          6,
+          11,
+          27
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Mexic",
+        "paragraph": "P1",
+        "token_indices": [
+          14,
+          19,
+          33
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Latin Americ",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          16,
+          17,
+          20
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          16,
+          39,
+          40,
+          42,
+          47
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          16,
+          17,
+          20
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Brazilian",
+        "paragraph": "P1",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P2",
+        "token_indices": [
+          33
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "violence",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Latin",
+        "token_indices": [
+          33
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48
+    ],
+    "negative_tone": [
+      5,
+      6,
+      10,
+      11,
+      13,
+      14,
+      15
+    ]
+  }
+}

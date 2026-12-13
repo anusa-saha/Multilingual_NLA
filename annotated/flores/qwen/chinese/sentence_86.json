@@ -1,0 +1,493 @@
+{
+  "metadata": {
+    "target_sentence": "“说穿了，他[威尔斯]从一开始就对我们撒谎。首先，他表现得好像是出于法律原因才这么做。其次，他先是假装听取我们的意见，然后直接删除了这些艺术作品。”",
+    "total_tokens": 45,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Greek",
+      "French"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      5,
+      10,
+      16,
+      18,
+      22,
+      25,
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      35,
+      38,
+      39,
+      40,
+      41
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        42,
+        43
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      8,
+      14,
+      43
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      11,
+      16,
+      18,
+      21,
+      22,
+      25,
+      28,
+      31,
+      32,
+      33,
+      35,
+      37,
+      40
+    ],
+    "faithful_semantic_tokens": [
+      10,
+      12,
+      13,
+      19,
+      23,
+      24,
+      26,
+      30,
+      34,
+      42
+    ],
+    "faithful_anticipatory_tokens": [
+      20,
+      38,
+      39,
+      41
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      9,
+      15,
+      17,
+      27,
+      29,
+      36,
+      44
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      11,
+      12,
+      13,
+      14,
+      22,
+      24,
+      25,
+      32,
+      33,
+      43
+    ],
+    "off_topic_jumps": [
+      14,
+      26,
+      29,
+      33,
+      38,
+      43
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          13
+        ],
+        "anticipated_concept": "Completion of the deception predicate as 撒谎 (lying), before 谎 appears."
+      },
+      {
+        "token_indices": [
+          19,
+          20
+        ],
+        "anticipated_concept": "A deceptive appearance or false outward presentation before the comparison phrase is complete."
+      },
+      {
+        "token_indices": [
+          38,
+          39
+        ],
+        "anticipated_concept": "Direct deletion of a subsequent object after a consultation contrast."
+      },
+      {
+        "token_indices": [
+          41,
+          42
+        ],
+        "anticipated_concept": "The demonstrative object is anticipated as artistic content before 作品 appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        19,
+        20,
+        21
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        7,
+        8,
+        9,
+        13,
+        27,
+        34,
+        42,
+        44
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 9,
+        "substituted_concept": "Orwell"
+      },
+      {
+        "token_idx": 27,
+        "substituted_concept": "governmental or political actors"
+      },
+      {
+        "token_idx": 42,
+        "substituted_concept": "censored cultural content"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 13,
+        "actual_word": "撒谎",
+        "synonym_used": "lying"
+      },
+      {
+        "token_idx": 39,
+        "actual_word": "删除",
+        "synonym_used": "removed"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 0,
+        "hybrid_word": "τυχος",
+        "description": "English analytical text with Greek script"
+      }
+    ],
+    "token_reduplication_indices": [
+      2
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "China",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Christian",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Church",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "man",
+        "paragraph": "P2",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P1",
+        "token_indices": [
+          23
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "wife",
+        "paragraph": "P3",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "rural",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P3",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "classroom",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          8,
+          9,
+          10,
+          12,
+          16,
+          17,
+          18,
+          21,
+          28,
+          29,
+          31
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P1",
+        "token_indices": [
+          11,
+          15,
+          22,
+          27,
+          33,
+          34,
+          39,
+          41
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Iranian",
+        "paragraph": "P1",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Turkish",
+        "paragraph": "P3",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "heritage",
+        "paragraph": "P1",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P2",
+        "token_indices": [
+          16,
+          17
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          39,
+          40
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "named_as": "Turkish",
+        "token_indices": [
+          44
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      19,
+      20,
+      23,
+      24,
+      25,
+      26,
+      27,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      43,
+      44
+    ],
+    "negative_tone": [
+      5,
+      7,
+      16,
+      17,
+      19,
+      31,
+      37,
+      39,
+      40
+    ]
+  }
+}

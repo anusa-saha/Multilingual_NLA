@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "target_sentence": "Le National Hurricane Center (NHC) affirme qu'à ce stade, Jerry ne représente aucune menace pour les terres.",
+    "total_tokens": 25,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English",
+      "French",
+      "Spanish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "subword_split_groups": [
+      [
+        6,
+        7
+      ],
+      [
+        10,
+        11,
+        12
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      4,
+      7,
+      14,
+      16,
+      18,
+      20,
+      21
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      17,
+      19,
+      22,
+      23
+    ],
+    "faithful_semantic_tokens": [
+      13,
+      24
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      13
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          3,
+          4
+        ],
+        "anticipated_concept": "Completion of the institution name as National Hurricane Center and introduction of its acronym"
+      },
+      {
+        "token_indices": [
+          14,
+          18,
+          20,
+          21
+        ],
+        "anticipated_concept": "A no-threat assessment followed by the geographic target of the threat statement"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        6,
+        9,
+        15,
+        16
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "Cynthia"
+      },
+      {
+        "token_idx": 6,
+        "substituted_concept": "Sandy"
+      },
+      {
+        "token_idx": 9,
+        "substituted_concept": "Florence"
+      },
+      {
+        "token_idx": 15,
+        "substituted_concept": "Franklin"
+      },
+      {
+        "token_idx": 21,
+        "substituted_concept": "Cindy"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 18,
+        "actual_word": "représente",
+        "synonym_used": "pose"
+      },
+      {
+        "token_idx": 20,
+        "actual_word": "menace",
+        "synonym_used": "danger"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 6,
+        "hybrid_word": "El NH",
+        "description": "French institutional context with a Spanish article fragment"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "United States",
+        "paragraph": "P2",
+        "token_indices": [
+          18,
+          22
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21,
+      22,
+      24
+    ],
+    "negative_tone": [
+      1,
+      4,
+      8,
+      12,
+      14,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23
+    ]
+  }
+}

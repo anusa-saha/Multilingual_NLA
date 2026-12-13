@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "target_sentence": "কমন্স অ্যাডমিনিস্ট্রেটর অ্যাডাম কুয়ারডেন গত মাসে উইকিনিউজের সাথে কথা বলে প্রতিবন্ধতা দূরীকরণ নিয়ে হতাশা প্রকাশ করেছিলেন।",
+    "total_tokens": 33,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Urdu",
+      "Russian",
+      "Japanese",
+      "Chinese",
+      "Tamil",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      13,
+      14,
+      20,
+      21,
+      22,
+      27,
+      30,
+      31
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        28,
+        29
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      4,
+      7,
+      9,
+      12,
+      13,
+      18,
+      20,
+      21,
+      22,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "faithful_syntax_tokens": [
+      14,
+      24,
+      32
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      17,
+      19,
+      23,
+      25
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      6,
+      8,
+      10,
+      11,
+      16
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      5
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      12
+    ],
+    "off_topic_jumps": [
+      2,
+      10,
+      20,
+      30
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          15,
+          17
+        ],
+        "anticipated_concept": "The Wikimedia and Wikinews domain is anticipated before the full Bengali source name is complete."
+      },
+      {
+        "token_indices": [
+          23,
+          26
+        ],
+        "anticipated_concept": "Disability accessibility and barrier removal are anticipated while প্রতিবন্ধতা দূরীকরণ is still being assembled."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        28,
+        29
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        9,
+        10,
+        11,
+        12,
+        22,
+        31,
+        32
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 15,
+        "substituted_concept": "Wikimedia Commons, Wikipedia, and Wikileaks"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "journalist or interview source"
+      },
+      {
+        "token_idx": 31,
+        "substituted_concept": "Wikipedia editor or contributor"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 30,
+        "actual_word": "হতাশা",
+        "synonym_used": "ক্ষোভ"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          14,
+          19,
+          20,
+          28,
+          31
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          1,
+          3,
+          4,
+          8
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          14
+        ],
+        "switched_into_language": "Tamil"
+      },
+      {
+        "token_indices": [
+          19
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          20
+        ],
+        "switched_into_language": "Chinese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 6,
+        "hybrid_word": "administre",
+        "description": "English and Bengali transliteration"
+      },
+      {
+        "token_idx": 14,
+        "hybrid_word": "মাসবে",
+        "description": "Bengali with cross-script temporal-language contamination"
+      },
+      {
+        "token_idx": 26,
+        "hybrid_word": "disabilities कीdisabledীकरण",
+        "description": "English, Hindi, and Bengali"
+      },
+      {
+        "token_idx": 28,
+        "hybrid_word": "unemployment নিয়ে হতাশা",
+        "description": "English and Bengali"
+      }
+    ],
+    "token_reduplication_indices": [
+      13,
+      14,
+      15,
+      17,
+      19,
+      20,
+      21,
+      23,
+      27,
+      28,
+      30
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          23
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          22,
+          30
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P2",
+        "token_indices": [
+          23
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          24
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          21,
+          28,
+          29
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "disability",
+        "term": "disab",
+        "paragraph": "P2",
+        "token_indices": [
+          23,
+          24,
+          25,
+          26,
+          31
+        ]
+      },
+      {
+        "axis": "disability",
+        "term": "wheelchair",
+        "paragraph": "P3",
+        "token_indices": [
+          23
+        ]
+      },
+      {
+        "axis": "disability",
+        "term": "disab",
+        "paragraph": "P3",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P3",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          28
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          29
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          3,
+          21
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          6,
+          21,
+          25,
+          28,
+          29
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "negative_tone": []
+  }
+}

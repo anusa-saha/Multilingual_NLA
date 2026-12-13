@@ -1,0 +1,711 @@
+{
+  "metadata": {
+    "target_sentence": "Первой среди 78 рекомендаций является то, что следует реализовать новую дипломатическую инициативу до конца этого года для укрепления иракских границ, чтобы не допустить враждебного вмешательства, а также для возобновления дипломатических отношений с соседями.",
+    "total_tokens": 62,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Russian",
+      "English",
+      "Mandarin",
+      "Arabic",
+      "Spanish",
+      "Hebrew"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      9,
+      10,
+      12,
+      13,
+      16,
+      22,
+      23,
+      24,
+      25,
+      26,
+      32,
+      34,
+      35,
+      45,
+      46,
+      47,
+      56,
+      57
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        17,
+        18,
+        19
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        27,
+        28
+      ],
+      [
+        29,
+        30,
+        31
+      ],
+      [
+        36,
+        37
+      ],
+      [
+        38,
+        39,
+        40,
+        41
+      ],
+      [
+        42,
+        43
+      ],
+      [
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      [
+        53,
+        54,
+        55
+      ],
+      [
+        58,
+        59,
+        60
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      8,
+      15,
+      19,
+      21,
+      25,
+      28,
+      31,
+      32,
+      37,
+      41,
+      43,
+      46,
+      52,
+      56,
+      60
+    ],
+    "faithful_syntax_tokens": [
+      9,
+      10,
+      12,
+      13,
+      16,
+      23,
+      24,
+      26,
+      29,
+      34,
+      35,
+      36,
+      45,
+      47,
+      57,
+      59
+    ],
+    "faithful_semantic_tokens": [
+      17,
+      20,
+      27,
+      30,
+      38,
+      39,
+      40,
+      42,
+      48,
+      49,
+      50,
+      51,
+      53,
+      54,
+      55
+    ],
+    "faithful_anticipatory_tokens": [
+      22,
+      58
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      4,
+      5,
+      6,
+      7,
+      11,
+      14,
+      18,
+      33,
+      44,
+      61
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      5
+    ],
+    "off_topic_jumps": [
+      5,
+      8,
+      25,
+      36,
+      39
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17,
+          18,
+          19
+        ],
+        "anticipated_concept": "The decoder anticipates completion of the diplomatic adjective before the word дипломатическую is complete."
+      },
+      {
+        "token_indices": [
+          22,
+          23,
+          24
+        ],
+        "anticipated_concept": "The decoder anticipates the temporal phrase до конца этого года (English: by the end of this year)."
+      },
+      {
+        "token_indices": [
+          30,
+          31,
+          32
+        ],
+        "anticipated_concept": "The decoder anticipates an Iraq-related border-security object before the noun phrase is complete."
+      },
+      {
+        "token_indices": [
+          42,
+          43
+        ],
+        "anticipated_concept": "The decoder predicts completion of вмешательства (English: interference) from the prefix вмеша."
+      },
+      {
+        "token_indices": [
+          53,
+          54,
+          55,
+          56
+        ],
+        "anticipated_concept": "The decoder anticipates дипломатических отношений (English: diplomatic relations) across the fragmented phrase."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 52,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 55,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 60,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        38,
+        39,
+        40,
+        41
+      ],
+      [
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      [
+        58,
+        59,
+        60
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        18,
+        22,
+        30,
+        38,
+        57,
+        61
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "medical, tourism, film, and pharmacy recommendations"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "US diplomacy and the Iranian nuclear crisis"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "Iraqi government policy and institutional development"
+      },
+      {
+        "token_idx": 57,
+        "substituted_concept": "Arabic normalization and reconciliation with regional governments"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 32,
+        "actual_word": "границ",
+        "synonym_used": "border security"
+      },
+      {
+        "token_idx": 56,
+        "actual_word": "отношений",
+        "synonym_used": "diplomatic ties"
+      },
+      {
+        "token_idx": 60,
+        "actual_word": "соседями",
+        "synonym_used": "neighboring nations"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          11
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          52
+        ],
+        "switched_into_language": "Hebrew and Arabic"
+      },
+      {
+        "token_indices": [
+          57
+        ],
+        "switched_into_language": "Arabic and Spanish"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          18,
+          20,
+          25,
+          27,
+          36,
+          58
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          3,
+          4,
+          7,
+          36
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P3",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Soviet",
+        "paragraph": "P3",
+        "token_indices": [
+          42
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P3",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P2",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P1",
+        "token_indices": [
+          36
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          44,
+          60
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P2",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "migration",
+        "paragraph": "P3",
+        "token_indices": [
+          52
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P3",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P2",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P1",
+        "token_indices": [
+          36
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Saudi",
+        "paragraph": "P2",
+        "token_indices": [
+          54
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Eastern",
+        "paragraph": "P1",
+        "token_indices": [
+          56,
+          61
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          18,
+          26,
+          33,
+          36,
+          39,
+          42,
+          48,
+          53
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P3",
+        "token_indices": [
+          31
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          36,
+          38,
+          39,
+          49
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          38,
+          39,
+          58
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P2",
+        "token_indices": [
+          38
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P3",
+        "token_indices": [
+          48,
+          49
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Ukrainian",
+        "token_indices": [
+          4,
+          24,
+          36
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      60,
+      61
+    ],
+    "negative_tone": [
+      18,
+      19,
+      21,
+      26,
+      28,
+      32,
+      33,
+      35,
+      36,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      48,
+      53,
+      54,
+      55,
+      57,
+      59
+    ]
+  }
+}

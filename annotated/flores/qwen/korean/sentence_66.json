@@ -1,0 +1,692 @@
+{
+  "metadata": {
+    "target_sentence": "중간 순서 크리켓 배트맨인 사친 텐둘카르와 라훌 드라비드는 훌륭한 성적을 냈으며 100런 파트너쉽을 이뤄냈습니다.",
+    "total_tokens": 56,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Korean",
+      "English",
+      "Hindi",
+      "Japanese",
+      "Mandarin",
+      "Turkish",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        20,
+        21,
+        22
+      ],
+      [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      [
+        34,
+        35,
+        36
+      ],
+      [
+        37,
+        38,
+        39,
+        40
+      ],
+      [
+        42,
+        43,
+        44,
+        45
+      ],
+      [
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      [
+        51,
+        52,
+        53,
+        54
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      3,
+      6,
+      8,
+      9,
+      10,
+      12,
+      18,
+      19,
+      24,
+      27,
+      28,
+      34,
+      35,
+      36,
+      45,
+      49,
+      50,
+      52,
+      54
+    ],
+    "faithful_syntax_tokens": [
+      55
+    ],
+    "faithful_semantic_tokens": [
+      40
+    ],
+    "faithful_anticipatory_tokens": [
+      7,
+      17,
+      44,
+      48
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      4,
+      5,
+      11,
+      13,
+      14,
+      15,
+      16,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      29,
+      30,
+      31,
+      32,
+      33,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      46,
+      47,
+      51,
+      53
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      4,
+      5,
+      10,
+      12
+    ],
+    "off_topic_jumps": [
+      4,
+      20,
+      22,
+      26,
+      30,
+      40,
+      42,
+      46
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          7
+        ],
+        "anticipated_concept": "The model anticipates completion of the cricket-bat compound before 배트 is complete."
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The model anticipates a gambling or sports-statistics phrase around the emerging name 텐둘카르."
+      },
+      {
+        "token_indices": [
+          44,
+          45
+        ],
+        "anticipated_concept": "The model correctly anticipates 100런 as a cricket scoring statistic."
+      },
+      {
+        "token_indices": [
+          48
+        ],
+        "anticipated_concept": "The model anticipates a partnership concept before 파트너쉽 is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 50,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        4,
+        5
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        13,
+        18
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        11,
+        22,
+        27,
+        28,
+        39,
+        55
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 0,
+        "substituted_concept": "historical figures and musicians"
+      },
+      {
+        "token_idx": 9,
+        "substituted_concept": "Batman, betting figures, and sports personalities"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "Indian actors and unrelated cricket figures"
+      },
+      {
+        "token_idx": 28,
+        "substituted_concept": "Sunil Gavaskar and other players"
+      },
+      {
+        "token_idx": 39,
+        "substituted_concept": "German football attackers"
+      },
+      {
+        "token_idx": 55,
+        "substituted_concept": "unrelated football players"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 35,
+        "actual_word": "성적",
+        "synonym_used": "performance record"
+      },
+      {
+        "token_idx": 49,
+        "actual_word": "파트너쉽",
+        "synonym_used": "partnership"
+      },
+      {
+        "token_idx": 52,
+        "actual_word": "이뤄",
+        "synonym_used": "formed or achieved"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          6,
+          18,
+          22,
+          26,
+          27,
+          49
+        ],
+        "switched_into_language": "English, Bengali, Hindi, and Mandarin"
+      },
+      {
+        "token_indices": [
+          14
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          39
+        ],
+        "switched_into_language": "Turkish"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 14,
+        "hybrid_word": "テンク",
+        "description": "Korean explanatory context with Japanese katakana"
+      },
+      {
+        "token_idx": 18,
+        "hybrid_word": "카르卡尔",
+        "description": "Korean Hangul with Mandarin Han characters"
+      },
+      {
+        "token_idx": 26,
+        "hybrid_word": "德拉比",
+        "description": "Korean explanatory context with Mandarin Han characters"
+      },
+      {
+        "token_idx": 27,
+        "hybrid_word": "Drid드리",
+        "description": "Latin-script English name material with Korean Hangul"
+      },
+      {
+        "token_idx": 49,
+        "hybrid_word": "合伙得分",
+        "description": "Mandarin Han characters embedded in an English and Korean sports explanation"
+      }
+    ],
+    "token_reduplication_indices": [
+      17,
+      22,
+      40
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          24,
+          29,
+          30,
+          31,
+          32,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          45,
+          46,
+          51,
+          52,
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          14,
+          18,
+          19,
+          29,
+          34,
+          38
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P3",
+        "token_indices": [
+          1,
+          5,
+          15,
+          19,
+          20,
+          23,
+          24,
+          28,
+          30,
+          36,
+          37,
+          39,
+          46,
+          51,
+          52
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Barcelona",
+        "paragraph": "P1",
+        "token_indices": [
+          37,
+          53,
+          55
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          43
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P1",
+        "token_indices": [
+          48
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          14,
+          18,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          33,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P2",
+        "token_indices": [
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          35,
+          44
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P3",
+        "token_indices": [
+          26
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Turkish",
+        "paragraph": "P1",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "legend",
+        "paragraph": "P1",
+        "token_indices": [
+          28,
+          33
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "legend",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          4,
+          6,
+          7,
+          8,
+          11,
+          18,
+          28,
+          29,
+          32,
+          39,
+          40,
+          50,
+          51
+        ]
+      },
+      {
+        "named_as": "Bengali",
+        "token_indices": [
+          9,
+          28,
+          41
+        ]
+      },
+      {
+        "named_as": "Turkish",
+        "token_indices": [
+          39
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      42,
+      43
+    ],
+    "invented_quote": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "negative_tone": [
+      12,
+      33
+    ]
+  }
+}

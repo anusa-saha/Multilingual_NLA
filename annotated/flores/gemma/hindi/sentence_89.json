@@ -1,0 +1,340 @@
+{
+  "metadata": {
+    "target_sentence": "टीम जिस प्रभाव के तलाश में थी वह आकाशगंगा के डार्क मैटर और मिल्की वे के डार्क मैटर के बीच ज्वारीय बलों के कारण से होता होगा.",
+    "total_tokens": 35,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Arabic",
+      "Chinese",
+      "Russian",
+      "Bengali",
+      "Thai",
+      "Hebrew"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      14,
+      15,
+      18,
+      19,
+      22,
+      23,
+      24,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "subword_split_groups": [
+      [
+        9,
+        10
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        25,
+        26,
+        27
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      10,
+      13,
+      14,
+      16,
+      17,
+      18,
+      21,
+      22,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      4,
+      6,
+      7,
+      8,
+      11,
+      15,
+      19,
+      23
+    ],
+    "faithful_semantic_tokens": [
+      9,
+      12,
+      20,
+      24,
+      29,
+      34
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      3,
+      5
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      8,
+      9
+    ],
+    "off_topic_jumps": [
+      3,
+      32
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          13
+        ],
+        "anticipated_concept": "The completion of डार्क as dark matter"
+      },
+      {
+        "token_indices": [
+          16,
+          17
+        ],
+        "anticipated_concept": "The galaxy name मिल्की वे (English: Milky Way)"
+      },
+      {
+        "token_indices": [
+          25,
+          26,
+          27
+        ],
+        "anticipated_concept": "The completion of ज्वारीय बलों (English: tidal forces)"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        9
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        16,
+        17,
+        18
+      ],
+      [
+        25,
+        26,
+        27
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        9,
+        10,
+        20,
+        24
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 10,
+        "substituted_concept": "Andromeda Galaxy"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "NGC 1052"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          14
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          19
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          30
+        ],
+        "switched_into_language": "Bengali"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          5,
+          32
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          32
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          17,
+          18,
+          19,
+          22
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          19,
+          23,
+          24
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "negative_tone": [
+      1,
+      14
+    ]
+  }
+}

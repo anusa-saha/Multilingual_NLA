@@ -1,0 +1,448 @@
+{
+  "metadata": {
+    "target_sentence": "Il a été accueilli par Wong Kan Seng, le vice-premier ministre de Singapour, et a discuté de commerce et de terrorisme avec Lee Hsien Loong, le Premier ministre de Singapour.",
+    "total_tokens": 44,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Chinese",
+      "Spanish",
+      "Indonesian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      11,
+      15,
+      16,
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      30,
+      31,
+      37,
+      38,
+      39,
+      40
+    ],
+    "subword_split_groups": [
+      [
+        4,
+        5
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        41,
+        42
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      18,
+      23,
+      25,
+      29,
+      35,
+      42
+    ],
+    "faithful_syntax_tokens": [
+      13,
+      15,
+      26,
+      27,
+      36
+    ],
+    "faithful_semantic_tokens": [
+      12,
+      16,
+      17,
+      20,
+      21,
+      22,
+      24,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "faithful_anticipatory_tokens": [
+      4,
+      14
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      7,
+      9,
+      10,
+      11,
+      19
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      43
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      22,
+      28,
+      38,
+      42
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          4
+        ],
+        "anticipated_concept": "Completion of the passive participle accueilli"
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "Completion of the place name Singapour"
+      },
+      {
+        "token_indices": [
+          31,
+          32,
+          34
+        ],
+        "anticipated_concept": "Completion of the proper name Lee Hsien Loong"
+      },
+      {
+        "token_indices": [
+          40,
+          41
+        ],
+        "anticipated_concept": "Completion of the second occurrence of Singapour"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        33,
+        34
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        20,
+        21,
+        30,
+        35,
+        43
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": [
+      {
+        "token_idx": 21,
+        "actual_word": "a",
+        "synonym_used": "rencontré"
+      },
+      {
+        "token_idx": 30,
+        "actual_word": "avec",
+        "synonym_used": "homologues"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          9,
+          27
+        ],
+        "switched_into_language": "Indonesian"
+      },
+      {
+        "token_indices": [
+          10
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          11
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      8,
+      18,
+      25,
+      29,
+      35,
+      42
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "France",
+        "paragraph": "P2",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Quebec",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Hong Kong",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          8
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Hong Kong",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          8
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "China",
+        "paragraph": "P1",
+        "token_indices": [
+          13,
+          37
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "ethnic",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "school",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "school",
+        "paragraph": "P2",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P1",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          14,
+          34,
+          38
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          34
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P1",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Japanese",
+        "paragraph": "P2",
+        "token_indices": [
+          39
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          7,
+          14,
+          34,
+          38
+        ]
+      },
+      {
+        "named_as": "Japanese",
+        "token_indices": [
+          39
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      31,
+      41,
+      43
+    ],
+    "negative_tone": [
+      28
+    ]
+  }
+}

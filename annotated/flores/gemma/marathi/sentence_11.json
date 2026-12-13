@@ -1,0 +1,543 @@
+{
+  "metadata": {
+    "target_sentence": "ZMapp या नावाच्या 1 का अँटीबॉडी कॉकटेलने प्रारंभी क्षेत्रात आश्वासन दिले, परंतु औपचारिक अभ्यासानुसार हे मृत्यूपासून बचाव करण्यापेक्षा कमी फायदेशीर असल्याचे निदर्शनास आले.",
+    "total_tokens": 44,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Marathi",
+      "English",
+      "Hindi",
+      "Chinese",
+      "Korean",
+      "Urdu",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      2,
+      6,
+      7,
+      20,
+      21,
+      23,
+      24,
+      29,
+      32,
+      35,
+      38,
+      42
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        36,
+        37
+      ],
+      [
+        39,
+        40,
+        41
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      13,
+      17,
+      18,
+      19,
+      21,
+      23,
+      25,
+      26,
+      29,
+      30,
+      32,
+      35,
+      36,
+      38,
+      39,
+      40,
+      41
+    ],
+    "faithful_syntax_tokens": [
+      22,
+      43
+    ],
+    "faithful_semantic_tokens": [
+      10,
+      20,
+      24,
+      28,
+      31,
+      34,
+      37,
+      42
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      8,
+      9,
+      11,
+      12,
+      14,
+      15,
+      16,
+      27,
+      33
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      5
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      6,
+      13,
+      15,
+      18,
+      20,
+      23,
+      26,
+      32,
+      37
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The treatment showed early promise before the full clause was complete."
+      },
+      {
+        "token_indices": [
+          23
+        ],
+        "anticipated_concept": "The contrast clause will introduce limited or negative treatment efficacy."
+      },
+      {
+        "token_indices": [
+          29
+        ],
+        "anticipated_concept": "The study will report failure to prevent mortality."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        39,
+        40,
+        41,
+        42
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        3,
+        5,
+        7,
+        14,
+        20,
+        22,
+        24,
+        29,
+        43
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "Remdesivir"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "Ebola treatment or vaccine"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "Biofuel or solar-energy discovery"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "Remdesivir"
+      },
+      {
+        "token_idx": 43,
+        "substituted_concept": "Ebola vaccine"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 20,
+        "actual_word": "आश्वासन",
+        "synonym_used": "आशावाद"
+      },
+      {
+        "token_idx": 37,
+        "actual_word": "फायदेशीर",
+        "synonym_used": "लाभदायक"
+      },
+      {
+        "token_idx": 42,
+        "actual_word": "आले",
+        "synonym_used": "झाले"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          2,
+          7,
+          14,
+          17,
+          23,
+          25,
+          28,
+          29,
+          30,
+          35,
+          43
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          31,
+          34
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          14,
+          34
+        ],
+        "switched_into_language": "Korean"
+      },
+      {
+        "token_indices": [
+          31
+        ],
+        "switched_into_language": "Urdu"
+      },
+      {
+        "token_indices": [
+          38
+        ],
+        "switched_into_language": "Thai"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 14,
+        "hybrid_word": "혈दान员 ने",
+        "description": "Korean, Devanagari, and Chinese-character mixture inside a Hindi-like phrase"
+      },
+      {
+        "token_idx": 34,
+        "hybrid_word": "比安慰剂पेक्षा",
+        "description": "Chinese characters combined with Devanagari Marathi morphology"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "مطالعہ نہیں riuscita dalla vaccination dalla malattia poisoning",
+        "description": "Arabic-script Urdu mixed with Latin English, Italian, and Marathi-context semantics"
+      }
+    ],
+    "token_reduplication_indices": [
+      5,
+      14,
+      17,
+      19,
+      25,
+      28,
+      30,
+      43
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          7,
+          27
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          8,
+          9,
+          15,
+          16,
+          20,
+          21,
+          32,
+          36,
+          37,
+          39,
+          40
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P1",
+        "token_indices": [
+          35
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          35
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "African",
+        "paragraph": "P1",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P1",
+        "token_indices": [
+          21,
+          42
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P3",
+        "token_indices": [
+          42
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          2,
+          3,
+          15,
+          16
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          16
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "negative_tone": [
+      0,
+      9,
+      18,
+      26,
+      31,
+      37
+    ]
+  }
+}

@@ -1,0 +1,640 @@
+{
+  "metadata": {
+    "target_sentence": "Ele adicionou que \"eles não devem, no entanto, ser solicitados a assumir obrigações que vão além de seu estágio de desenvolvimento, responsabilidade e capacidades.\"",
+    "total_tokens": 41,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      3,
+      7,
+      11,
+      15,
+      18,
+      24,
+      25,
+      26,
+      27,
+      28,
+      31,
+      37
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        38,
+        39
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      6,
+      9,
+      13,
+      17,
+      20,
+      23,
+      30,
+      33,
+      36,
+      39
+    ],
+    "faithful_syntax_tokens": [
+      10,
+      11,
+      14,
+      18,
+      19,
+      21,
+      24,
+      25,
+      27,
+      28,
+      31,
+      34,
+      37,
+      40
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      26,
+      35,
+      38
+    ],
+    "faithful_anticipatory_tokens": [
+      8,
+      16,
+      29,
+      32
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      12,
+      22
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      10,
+      12,
+      14,
+      29,
+      38,
+      40
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8,
+          9
+        ],
+        "anticipated_concept": "The completion of `dev` as `devem` and the following prohibition."
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "The completion of `solicit` as `solicitados`."
+      },
+      {
+        "token_indices": [
+          20
+        ],
+        "anticipated_concept": "Additional responsibilities following `assumir`."
+      },
+      {
+        "token_indices": [
+          29
+        ],
+        "anticipated_concept": "The noun `estágio` following the truncated `está`."
+      },
+      {
+        "token_indices": [
+          32
+        ],
+        "anticipated_concept": "The completion of `desenv` as `desenvolvimento`."
+      },
+      {
+        "token_indices": [
+          35
+        ],
+        "anticipated_concept": "The completion of `respons` as `responsabilidade`."
+      },
+      {
+        "token_indices": [
+          38
+        ],
+        "anticipated_concept": "The completion of `capac` as `capacidades`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        38,
+        39
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        2,
+        4,
+        7,
+        15,
+        16,
+        20,
+        23,
+        30,
+        33,
+        40
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "protesters and political groups"
+      },
+      {
+        "token_idx": 16,
+        "substituted_concept": "entrepreneurs and petitioners"
+      },
+      {
+        "token_idx": 23,
+        "substituted_concept": "developing countries"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "children and participants"
+      },
+      {
+        "token_idx": 40,
+        "substituted_concept": "UN and child-rights institutions"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 17,
+        "actual_word": "solicitados",
+        "synonym_used": "requisitados"
+      },
+      {
+        "token_idx": 20,
+        "actual_word": "assumir",
+        "synonym_used": "ser obrigados a assumir"
+      },
+      {
+        "token_idx": 23,
+        "actual_word": "obrigações",
+        "synonym_used": "commitments"
+      },
+      {
+        "token_idx": 39,
+        "actual_word": "capacidades",
+        "synonym_used": "competências e habilidades"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          20,
+          31,
+          37,
+          39
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 23,
+        "hybrid_word": "超越其能力",
+        "description": "Chinese insertion into a Portuguese diplomatic explanation"
+      }
+    ],
+    "token_reduplication_indices": [
+      36,
+      39
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          16,
+          19,
+          21,
+          22,
+          25,
+          29,
+          32,
+          40
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Rio de Janeiro",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          7,
+          12
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P3",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Latin Americ",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P1",
+        "token_indices": [
+          30,
+          35,
+          36
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P2",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P1",
+        "token_indices": [
+          31,
+          37,
+          39
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "children",
+        "paragraph": "P2",
+        "token_indices": [
+          33,
+          34,
+          36
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "children",
+        "paragraph": "P1",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P2",
+        "token_indices": [
+          35
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P3",
+        "token_indices": [
+          37
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P1",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P2",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "immigra",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "migrant",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          18
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "refugee",
+        "paragraph": "P2",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "refugee",
+        "paragraph": "P1",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "African",
+        "paragraph": "P1",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P3",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          7,
+          9,
+          27
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          16,
+          32
+        ]
+      },
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          29
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "negative_tone": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      17,
+      19
+    ]
+  }
+}

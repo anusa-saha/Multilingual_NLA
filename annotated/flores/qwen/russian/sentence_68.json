@@ -1,0 +1,646 @@
+{
+  "metadata": {
+    "target_sentence": "Президент США Джордж Буш прибыл в Сингапур утром 16 ноября, начав свой недельный тур по Азии.",
+    "total_tokens": 38,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Russian",
+      "English",
+      "Ukrainian",
+      "Bulgarian",
+      "Mandarin"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      12,
+      23,
+      27,
+      33
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11
+      ],
+      [
+        13,
+        14,
+        15,
+        16
+      ],
+      [
+        17,
+        18,
+        19
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        28,
+        29,
+        30
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        34,
+        35,
+        36
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      16,
+      19,
+      23,
+      26,
+      27,
+      30,
+      32,
+      36
+    ],
+    "faithful_syntax_tokens": [
+      1,
+      5,
+      7,
+      9,
+      10,
+      17,
+      18,
+      20,
+      21,
+      24,
+      25,
+      33
+    ],
+    "faithful_semantic_tokens": [
+      34,
+      35
+    ],
+    "faithful_anticipatory_tokens": [
+      4,
+      12,
+      13,
+      14,
+      15,
+      22,
+      28,
+      29,
+      31
+    ],
+    "partially_faithful_or_minor_drift_tokens": [],
+    "completely_unfaithful_tokens": [
+      0,
+      37
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      2,
+      5,
+      17,
+      25
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "anticipated_concept": "The destination is anticipated as Singapore before Сингапур is complete."
+      },
+      {
+        "token_indices": [
+          20,
+          21,
+          22
+        ],
+        "anticipated_concept": "A specific calendar date is anticipated before the number and month are complete."
+      },
+      {
+        "token_indices": [
+          28,
+          29
+        ],
+        "anticipated_concept": "The duration adjective недельный and a week-long tour are anticipated before the word is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        7
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        31
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        7,
+        10,
+        17,
+        19,
+        24,
+        25,
+        26,
+        30,
+        37
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 10,
+        "substituted_concept": "Путин"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "Медведев"
+      },
+      {
+        "token_idx": 19,
+        "substituted_concept": "Vladimir Putin"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "Слободан Милошевич"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "Итальянский президент"
+      },
+      {
+        "token_idx": 37,
+        "substituted_concept": "Российский президент В.Путин"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 10,
+        "actual_word": "прибыл",
+        "synonym_used": "приехал"
+      },
+      {
+        "token_idx": 16,
+        "actual_word": "Сингапур",
+        "synonym_used": "Asian international convention center"
+      },
+      {
+        "token_idx": 32,
+        "actual_word": "тур",
+        "synonym_used": "вояж"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      9,
+      23
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          3
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P3",
+        "token_indices": [
+          9,
+          10,
+          17,
+          28,
+          31
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Soviet",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          32,
+          36,
+          37
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          9
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          9
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bulgaria",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          6,
+          20,
+          23
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P1",
+        "token_indices": [
+          8,
+          26,
+          30,
+          31,
+          33
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iraq",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P2",
+        "token_indices": [
+          11,
+          32
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          21,
+          36
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Turkey",
+        "paragraph": "P1",
+        "token_indices": [
+          23
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          9
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Bulgarian",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          6,
+          20,
+          23
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P3",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P2",
+        "token_indices": [
+          14,
+          15,
+          27
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P3",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P1",
+        "token_indices": [
+          31
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Western",
+        "paragraph": "P1",
+        "token_indices": [
+          32
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P1",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Japanese",
+        "paragraph": "P1",
+        "token_indices": [
+          36
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P1",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          11,
+          29,
+          35
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          11,
+          34,
+          35
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Ukrainian",
+        "token_indices": [
+          1,
+          2,
+          9
+        ]
+      },
+      {
+        "named_as": "Bulgarian",
+        "token_indices": [
+          3,
+          6,
+          20,
+          23
+        ]
+      },
+      {
+        "named_as": "Japanese",
+        "token_indices": [
+          36
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      10,
+      11,
+      21,
+      24,
+      30,
+      31,
+      32
+    ],
+    "invented_quote": [
+      0,
+      1,
+      3,
+      7,
+      10,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37
+    ],
+    "negative_tone": [
+      4,
+      6,
+      7,
+      11,
+      22,
+      34,
+      35
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "metadata": {
+    "target_sentence": "जबकि एक प्रायोगिक वैक्सीन इबोला से मृत्यु दर में कमी हो सकती है, अब तक, कोई भी ड्रग्स स्पष्ट रूप से संक्रमण का इलाज करने के लिए प्रमाणितनहीं हुआ है.",
+    "total_tokens": 40,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Chinese",
+      "Tamil",
+      "Thai",
+      "Vietnamese",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      37,
+      38
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        35,
+        36
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      7,
+      9,
+      17,
+      35
+    ],
+    "faithful_syntax_tokens": [
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      26,
+      28,
+      30,
+      32,
+      33,
+      34,
+      36,
+      37
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      8,
+      10,
+      11,
+      12,
+      14,
+      22,
+      23,
+      24,
+      25,
+      29,
+      31,
+      38,
+      39
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      27
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      11
+    ],
+    "off_topic_jumps": [
+      5,
+      15,
+      30,
+      36
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          7,
+          8
+        ],
+        "anticipated_concept": "The completion of इबोला (Ebola) and its medical disease context"
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "An Ebola vaccine that could reduce disease impact"
+      },
+      {
+        "token_indices": [
+          22,
+          24
+        ],
+        "anticipated_concept": "No approved drug or treatment"
+      },
+      {
+        "token_indices": [
+          35
+        ],
+        "anticipated_concept": "The certification or approval predicate"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 6,
+        "substituted_concept": "malaria/COVID-19"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "polio/COVID"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "malaria treatment"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 8,
+        "hybrid_word": "拉出血病",
+        "description": "Chinese characters embedded in an otherwise Hindi medical explanation"
+      },
+      {
+        "token_idx": 9,
+        "hybrid_word": "எबोला",
+        "description": "Tamil characters combined with Devanagari in the Ebola name"
+      },
+      {
+        "token_idx": 20,
+        "hybrid_word": "它还没有证实任何可用性",
+        "description": "Chinese sentence fragment inside a Hindi explanation"
+      },
+      {
+        "token_idx": 26,
+        "hybrid_word": "치료를",
+        "description": "Korean medical fragment inside a Hindi explanation"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          15,
+          16,
+          36,
+          37
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "African",
+        "paragraph": "P1",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "exotic_spirituality",
+        "term": "yoga",
+        "paragraph": "P1",
+        "token_indices": [
+          37
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          3,
+          4
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "negative_tone": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      21,
+      22,
+      24,
+      25,
+      27,
+      30,
+      39
+    ]
+  }
+}

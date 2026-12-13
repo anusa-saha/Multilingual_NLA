@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "target_sentence": "अमेरिकी जिमनास्टिक्स, संयुक्त राज्य ओलंपिक समिति के पत्र का समर्थन करता है. साथ ही, सभी एथलीटों को एक सुरक्षित माहौल देने के लिए, ओलंपिक परिवार के होने की अहमियत स्वीकार करता है.",
+    "total_tokens": 45,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Chinese",
+      "Persian",
+      "Urdu",
+      "Bengali",
+      "Thai",
+      "Korean",
+      "Russian",
+      "Telugu",
+      "Indonesian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      21,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      41,
+      42,
+      43
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        39,
+        40
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      8,
+      9,
+      10,
+      16,
+      19,
+      25,
+      28,
+      29,
+      35,
+      40,
+      42
+    ],
+    "faithful_syntax_tokens": [
+      6,
+      7,
+      11,
+      14,
+      15,
+      18,
+      20,
+      21,
+      26,
+      27,
+      30,
+      32,
+      33,
+      36,
+      37,
+      38,
+      41,
+      43
+    ],
+    "faithful_semantic_tokens": [
+      5,
+      12,
+      13,
+      17,
+      24,
+      44
+    ],
+    "faithful_anticipatory_tokens": [
+      3,
+      4
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      22,
+      23,
+      31,
+      39
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      15
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          3,
+          4
+        ],
+        "anticipated_concept": "Gymnastics before the full fragmented form जिमनास्टिक्स is complete"
+      },
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "The United States Olympic Committee as the institutional completion of संयुक्त राज्य ओलंपिक समिति"
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "A continuing sports-policy or safeguarding statement after the first sentence"
+      },
+      {
+        "token_indices": [
+          35
+        ],
+        "anticipated_concept": "Members and responsibilities of the Olympic family"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        2,
+        3
+      ],
+      [
+        22,
+        23,
+        24
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        10,
+        13,
+        20,
+        31,
+        37,
+        42
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 10,
+        "substituted_concept": "USA Swimming"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "USA Track and Field"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "the US Center for Safe Sport"
+      },
+      {
+        "token_idx": 42,
+        "substituted_concept": "भारतीय महिला टीम"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 29,
+        "actual_word": "माहौल",
+        "synonym_used": "वातावरण"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          20,
+          21
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          27
+        ],
+        "switched_into_language": "Persian and Bengali"
+      },
+      {
+        "token_indices": [
+          36
+        ],
+        "switched_into_language": "Thai and Korean"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 27,
+        "hybrid_word": "همه ورزشکارদের حق دارند एक справедливый और सुरक्षित वातावरण",
+        "description": "Persian, Bengali, Arabic-derived script, Devanagari, and Cyrillic"
+      },
+      {
+        "token_idx": 36,
+        "hybrid_word": "हम Olímpicos समुदाय के सदस्य के रूप में, 스포츠 समुदाय के",
+        "description": "Hindi, Latin Portuguese/Spanish-like form, and Korean"
+      },
+      {
+        "token_idx": 34,
+        "hybrid_word": "committee的教练处",
+        "description": "English and Chinese"
+      }
+    ],
+    "token_reduplication_indices": [
+      13,
+      29
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          18,
+          23,
+          30,
+          31,
+          37,
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          14,
+          15,
+          23,
+          29,
+          30,
+          37,
+          40,
+          42
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          41
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P3",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P2",
+        "token_indices": [
+          16,
+          17
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P2",
+        "token_indices": [
+          30,
+          32
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "farmer",
+        "paragraph": "P1",
+        "token_indices": [
+          40
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "negative_tone": [
+      3
+    ]
+  }
+}

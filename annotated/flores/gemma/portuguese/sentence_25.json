@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "target_sentence": "O anúncio foi feito após Trump ter uma conversa por telefone com o presidente turco Recep Tayyip Erdoğan.",
+    "total_tokens": 22,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "Turkish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        16,
+        17
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      5,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      21
+    ],
+    "faithful_semantic_tokens": [
+      2,
+      7,
+      8
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      5
+    ],
+    "off_topic_jumps": [
+      20
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "The fragment `tur` is correctly anticipated as `turco`."
+      },
+      {
+        "token_indices": [
+          18,
+          19
+        ],
+        "anticipated_concept": "The model anticipates the completion of the named entity Recep Tayyip Erdoğan before the final surname token appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        7,
+        8,
+        10,
+        12,
+        13,
+        15,
+        20,
+        21
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          17
+        ],
+        "switched_into_language": "Turkish"
+      },
+      {
+        "token_indices": [
+          20
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "China",
+        "paragraph": "P1",
+        "token_indices": [
+          13,
+          14
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Turkey",
+        "paragraph": "P1",
+        "token_indices": [
+          16,
+          17,
+          18,
+          20
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Islam",
+        "paragraph": "P3",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P3",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "African",
+        "paragraph": "P2",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Western",
+        "paragraph": "P1",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P2",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          15,
+          16
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "named_as": "French",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "named_as": "Turkish",
+        "token_indices": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21
+    ],
+    "negative_tone": [
+      1,
+      11,
+      15,
+      16,
+      17,
+      18,
+      20
+    ]
+  }
+}

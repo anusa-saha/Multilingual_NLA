@@ -1,0 +1,505 @@
+{
+  "metadata": {
+    "target_sentence": "하지만, 주장이 위킷(wicket)을 잃은 후 인도는 이닝을 끝내기 위해 7개의 위킷을 잃으며 36득점을 했을 뿐이다.",
+    "total_tokens": 41,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Korean",
+      "English",
+      "Hindi",
+      "Russian",
+      "Tamil",
+      "Telugu",
+      "Vietnamese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      7,
+      9,
+      13,
+      22,
+      37
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18
+      ],
+      [
+        19,
+        20,
+        21
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        26,
+        27,
+        28
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        33,
+        34,
+        35,
+        36
+      ],
+      [
+        38,
+        39
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      5,
+      7,
+      8,
+      12,
+      13,
+      17,
+      22,
+      24,
+      25,
+      27,
+      34,
+      37,
+      38
+    ],
+    "faithful_syntax_tokens": [
+      1,
+      9,
+      15,
+      21,
+      26,
+      28
+    ],
+    "faithful_semantic_tokens": [
+      11,
+      18,
+      19,
+      20,
+      30,
+      31
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      4,
+      6,
+      10,
+      14,
+      16,
+      29,
+      32,
+      33,
+      35,
+      36,
+      39,
+      40
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      23
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3,
+      7,
+      12,
+      14
+    ],
+    "off_topic_jumps": [
+      6,
+      10,
+      21,
+      27,
+      35
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5,
+          7
+        ],
+        "anticipated_concept": "Cricket and wicket terminology before the surrounding Korean cricket clause is fully established."
+      },
+      {
+        "token_indices": [
+          17,
+          19
+        ],
+        "anticipated_concept": "Ending or closing the innings before the phrase 끝내기 위해 is complete."
+      },
+      {
+        "token_indices": [
+          24,
+          27
+        ],
+        "anticipated_concept": "A numerical wicket-loss statistic before the quantity phrase is completed."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "partially_faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        4
+      ],
+      [
+        14,
+        16
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        10,
+        14,
+        15,
+        23,
+        35,
+        39,
+        40
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 35,
+        "substituted_concept": "baseball"
+      },
+      {
+        "token_idx": 39,
+        "substituted_concept": "England"
+      },
+      {
+        "token_idx": 40,
+        "substituted_concept": "Australia"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 5,
+        "actual_word": "위킷",
+        "synonym_used": "wicket"
+      },
+      {
+        "token_idx": 17,
+        "actual_word": "이닝",
+        "synonym_used": "innings"
+      },
+      {
+        "token_idx": 34,
+        "actual_word": "36",
+        "synonym_used": "36"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          14,
+          15,
+          16,
+          18,
+          22,
+          24,
+          27,
+          31,
+          33,
+          40
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          18
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          22,
+          31
+        ],
+        "switched_into_language": "Tamil"
+      },
+      {
+        "token_indices": [
+          27
+        ],
+        "switched_into_language": "Telugu"
+      },
+      {
+        "token_indices": [
+          22
+        ],
+        "switched_into_language": "Vietnamese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 15,
+        "hybrid_word": "इंडिया는 인도도는",
+        "description": "Hindi and Korean transliteration hybrid"
+      },
+      {
+        "token_idx": 27,
+        "hybrid_word": "8 వికెట్",
+        "description": "Telugu and English cricket-term hybrid"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "12 विकेट खो दी",
+        "description": "Hindi with mixed South Asian-script commentary"
+      }
+    ],
+    "token_reduplication_indices": [
+      6,
+      7,
+      8,
+      17,
+      18,
+      19,
+      20,
+      27,
+      34,
+      36
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          11,
+          38
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P3",
+        "token_indices": [
+          32
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Japanese",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          14,
+          17,
+          18,
+          19,
+          20,
+          23,
+          29,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Sri Lankan",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P2",
+        "token_indices": [
+          12,
+          32,
+          34
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P3",
+        "token_indices": [
+          29,
+          33,
+          34
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Japanese",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "negative_tone": [
+      1,
+      2,
+      3,
+      7,
+      8
+    ]
+  }
+}

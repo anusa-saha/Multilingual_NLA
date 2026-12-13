@@ -1,0 +1,531 @@
+{
+  "metadata": {
+    "target_sentence": "সর্বশেষ বুলেটিন অনুসারে, সমুদ্রের জলের পরিমাপ থেকে বোঝা যায় যে সুনামি হয়েছিল। পাগো পাগো এবং নিউয়ে এর কাছে  সুনামির টের পাওয়া গেছে।",
+    "total_tokens": 37,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Chinese",
+      "Japanese",
+      "Thai",
+      "Arabic",
+      "Tamil",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      8,
+      11,
+      12,
+      13,
+      14,
+      17,
+      23,
+      26,
+      27,
+      33,
+      34,
+      35
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        29,
+        30,
+        31,
+        32
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      16,
+      17,
+      20,
+      22,
+      23,
+      25,
+      26,
+      33,
+      34,
+      35
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      13,
+      18,
+      27,
+      36
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      29,
+      30,
+      32
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      0,
+      19,
+      21,
+      24,
+      28,
+      31
+    ],
+    "completely_unfaithful_tokens": []
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      4,
+      12,
+      25,
+      34
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          11
+        ],
+        "anticipated_concept": "The model anticipates tsunami risk from sea-water measurements before the explicit token sequence সুনামি."
+      },
+      {
+        "token_indices": [
+          15
+        ],
+        "anticipated_concept": "The model anticipates the tsunami concept while processing the prefix সুন."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        15
+      ],
+      [
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          5,
+          7,
+          10,
+          17,
+          27
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          10,
+          26,
+          29,
+          32
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          10,
+          21,
+          27
+        ],
+        "switched_into_language": "Japanese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 7,
+        "hybrid_word": "बताया जा रहा है যে সমুদ্রের",
+        "description": "Hindi and Bengali"
+      },
+      {
+        "token_idx": 29,
+        "hybrid_word": "সমুদ্রquake",
+        "description": "Bengali and English"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "সুনামী",
+        "description": "Bengali and Devanagari Hindi"
+      },
+      {
+        "token_idx": 32,
+        "hybrid_word": "सुनामी的",
+        "description": "Devanagari Hindi and Chinese"
+      },
+      {
+        "token_idx": 29,
+        "hybrid_word": "太平洋 মহাসাগরের উপকূলে অবস্থিত স",
+        "description": "Chinese and Bengali"
+      }
+    ],
+    "token_reduplication_indices": [
+      20,
+      21,
+      22
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          12,
+          13,
+          17,
+          28,
+          31,
+          34
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          4,
+          5,
+          7,
+          8,
+          9,
+          11
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          2
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P3",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          4,
+          6,
+          7,
+          14,
+          16,
+          17,
+          18,
+          19,
+          29
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          8,
+          18,
+          28,
+          30
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "California",
+        "paragraph": "P2",
+        "token_indices": [
+          32
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "migration",
+        "paragraph": "P3",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P1",
+        "token_indices": [
+          23
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P3",
+        "token_indices": [
+          23
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P2",
+        "token_indices": [
+          35,
+          36
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "violence",
+        "paragraph": "P3",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          2,
+          5,
+          29
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          9,
+          13
+        ]
+      },
+      {
+        "named_as": "Indonesian",
+        "token_indices": [
+          20,
+          21
+        ]
+      },
+      {
+        "named_as": "French",
+        "token_indices": [
+          23,
+          35,
+          36
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "negative_tone": [
+      5,
+      6,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36
+    ]
+  }
+}

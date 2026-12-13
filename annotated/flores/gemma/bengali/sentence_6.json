@@ -1,0 +1,327 @@
+{
+  "metadata": {
+    "target_sentence": "তিনি জানান যে তিনি একটি ওয়াই-ফাই ডোর বেল তৈরি করেছিলেন।",
+    "total_tokens": 15,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Japanese",
+      "Hebrew",
+      "Korean",
+      "Chinese",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      11,
+      12,
+      13
+    ],
+    "subword_split_groups": [
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      11,
+      12,
+      13,
+      14
+    ],
+    "faithful_syntax_tokens": [],
+    "faithful_semantic_tokens": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      7
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      5,
+      10,
+      12
+    ],
+    "off_topic_jumps": [
+      11
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "A doorbell or related smart-home device before the Bengali word বেল is complete."
+      },
+      {
+        "token_indices": [
+          12
+        ],
+        "anticipated_concept": "A DIY construction event before the past-tense form করেছিলেন appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        5,
+        6
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        1,
+        3,
+        4,
+        12
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 0,
+        "substituted_concept": "academic article or study"
+      },
+      {
+        "token_idx": 4,
+        "substituted_concept": "company, email, or project"
+      },
+      {
+        "token_idx": 12,
+        "substituted_concept": "DIY robot, speaker, or gadget"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 13,
+        "actual_word": "তৈরি করেছিলেন",
+        "synonym_used": "built or designed"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          3
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          6
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          10
+        ],
+        "switched_into_language": "Hebrew"
+      },
+      {
+        "token_indices": [
+          11
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          14
+        ],
+        "switched_into_language": "Chinese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 6,
+        "hybrid_word": "एक वाई",
+        "description": "Hindi framing around a Bengali partial Wi-Fi form"
+      },
+      {
+        "token_idx": 10,
+        "hybrid_word": "WiFi Droid ... דור",
+        "description": "English technical terminology combined with Hebrew script"
+      },
+      {
+        "token_idx": 11,
+        "hybrid_word": "उन्होंने स्मार्ट वीडियो डोरबेल ... 벨",
+        "description": "Hindi and Bengali context combined with Korean script"
+      }
+    ],
+    "token_reduplication_indices": [
+      8,
+      10,
+      12
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "migration",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          10
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "negative_tone": [
+      1,
+      2
+    ]
+  }
+}

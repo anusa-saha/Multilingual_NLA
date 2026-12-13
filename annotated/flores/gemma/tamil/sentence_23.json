@@ -1,0 +1,710 @@
+{
+  "metadata": {
+    "target_sentence": "திரைப்படத்தின் இரண்டு பாடல்கள், ஆடிஷன் (தி ஃபூல்ஸ் ஹூ ட்ரீம்) மற்றும் சிட்டி ஆஃப் ஸ்டார்ஸ், சிறந்த ஒர்ஜினல் பாடலுக்கான பரிந்துரைகளைப் பெற்றன. லயன்ஸ்கேட் ஸ்டுடியோ 26 பரிந்துரைகளைப் பெற்றது - வேறு எந்த ஸ்டுடியோவை விடவும் அதிகமானது.",
+    "total_tokens": 71,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Tamil",
+      "English",
+      "Hindi",
+      "Malayalam",
+      "Telugu",
+      "Chinese",
+      "Korean",
+      "Japanese",
+      "Thai",
+      "Russian",
+      "Arabic",
+      "Bengali",
+      "Turkish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      11,
+      21,
+      30,
+      58,
+      60,
+      61
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18,
+        19
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        26,
+        27,
+        28
+      ],
+      [
+        31,
+        32,
+        33,
+        34
+      ],
+      [
+        35,
+        36,
+        37
+      ],
+      [
+        38,
+        39,
+        40
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      [
+        49,
+        50,
+        51
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56,
+        57
+      ],
+      [
+        62,
+        63,
+        64,
+        65
+      ],
+      [
+        66,
+        67
+      ],
+      [
+        68,
+        69
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      11,
+      19,
+      21,
+      23,
+      28,
+      38,
+      40,
+      41,
+      42,
+      48,
+      51,
+      54,
+      55,
+      56,
+      57,
+      58,
+      60,
+      67,
+      68,
+      69
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      10,
+      20,
+      29,
+      37,
+      43,
+      59,
+      70
+    ],
+    "faithful_semantic_tokens": [
+      25,
+      26,
+      27,
+      30,
+      31,
+      34,
+      35,
+      39,
+      47,
+      49,
+      50,
+      64,
+      66
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      8,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      22,
+      24,
+      32,
+      33,
+      36,
+      44,
+      45,
+      46,
+      52,
+      53,
+      61,
+      62,
+      63,
+      65
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      15
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      7,
+      8,
+      11,
+      13,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      37,
+      47,
+      48,
+      49,
+      54,
+      65,
+      66,
+      67,
+      69
+    ],
+    "off_topic_jumps": [
+      16,
+      31,
+      41,
+      53,
+      58,
+      60,
+      62,
+      65,
+      67,
+      70
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          25,
+          26,
+          27
+        ],
+        "anticipated_concept": "The model anticipates completion of `சிட்டி ஆஃப் ஸ்டார்ஸ்` (English: City of Stars) before the title is fully formed."
+      },
+      {
+        "token_indices": [
+          35,
+          37
+        ],
+        "anticipated_concept": "The model anticipates the award-nomination relation before `பரிந்துரைகளைப் பெற்றன` is complete."
+      },
+      {
+        "token_indices": [
+          58,
+          66,
+          68
+        ],
+        "anticipated_concept": "The model anticipates a studio-level superlative and comparative ending before the clause is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 48,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 57,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 65,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 67,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 69,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        5,
+        8,
+        9
+      ],
+      [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        2,
+        4,
+        8,
+        20,
+        30,
+        41,
+        44,
+        53,
+        55,
+        61,
+        70
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "posters, clips, or key scenes instead of `பாடல்கள்`"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "Hindi award terminology instead of the Tamil award phrase"
+      },
+      {
+        "token_idx": 41,
+        "substituted_concept": "unrelated film awards and achievements instead of the two songs' nominations"
+      },
+      {
+        "token_idx": 55,
+        "substituted_concept": "9 nominations instead of `26 பரிந்துரைகள்`"
+      },
+      {
+        "token_idx": 57,
+        "substituted_concept": "12 nominations instead of `26 பரிந்துரைகள்`"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          15,
+          17
+        ],
+        "switched_into_language": "Malayalam"
+      },
+      {
+        "token_indices": [
+          24,
+          30,
+          33,
+          37
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          46,
+          61,
+          62,
+          63
+        ],
+        "switched_into_language": "Chinese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 15,
+        "hybrid_word": "the فلم دی પ્લેયર્સ ஹ",
+        "description": "English, Arabic, Malayalam, and Tamil fragments"
+      },
+      {
+        "token_idx": 24,
+        "hybrid_word": "City آ",
+        "description": "English and Arabic-script fragments"
+      },
+      {
+        "token_idx": 33,
+        "hybrid_word": "Best ओरिजिनल",
+        "description": "English and Devanagari Hindi"
+      },
+      {
+        "token_idx": 46,
+        "hybrid_word": "라이언...for...莱昂",
+        "description": "Korean, English, and Chinese"
+      },
+      {
+        "token_idx": 65,
+        "hybrid_word": "companyকে",
+        "description": "English and Bengali"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          6,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          31,
+          33,
+          40,
+          57,
+          65,
+          69
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          8,
+          15,
+          16,
+          17,
+          35,
+          60
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          12,
+          39
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P3",
+        "token_indices": [
+          8,
+          31
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P2",
+        "token_indices": [
+          13,
+          24,
+          33
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          14,
+          15,
+          16,
+          17,
+          60
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          60,
+          62,
+          65,
+          66
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          65,
+          68
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P3",
+        "token_indices": [
+          43
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Telugu",
+        "token_indices": [
+          2,
+          4,
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          3,
+          4,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          30,
+          38,
+          65
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "named_as": "Malayalam",
+        "token_indices": [
+          39
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      26,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "negative_tone": [
+      0
+    ]
+  }
+}

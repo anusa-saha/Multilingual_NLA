@@ -1,0 +1,313 @@
+{
+  "metadata": {
+    "target_sentence": "Durante los años 60, Brzezinski trabajó para John F. Kennedy en el puesto de asesor y, posteriormente, para el gobierno de Lyndon B. Johnson.",
+    "total_tokens": 35,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English",
+      "Polish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      33
+    ],
+    "subword_split_groups": [
+      [
+        5,
+        6
+      ],
+      [
+        8,
+        9,
+        10
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      9,
+      10,
+      14,
+      16,
+      30,
+      31,
+      33
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      3,
+      11,
+      12,
+      13,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      32
+    ],
+    "faithful_semantic_tokens": [
+      7,
+      15,
+      25,
+      34
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      4,
+      5,
+      8
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3
+    ],
+    "off_topic_jumps": [
+      6,
+      11,
+      30,
+      33
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5
+        ],
+        "anticipated_concept": "The model anticipates a 1960s time period before the digit sequence is complete."
+      },
+      {
+        "token_indices": [
+          14
+        ],
+        "anticipated_concept": "The model correctly anticipates Kennedy before the full name sequence is completed."
+      },
+      {
+        "token_indices": [
+          30,
+          31
+        ],
+        "anticipated_concept": "The model anticipates Johnson as the completion of `Lyndon B.`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        8
+      ],
+      [
+        11,
+        17,
+        22
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        11,
+        17,
+        22,
+        24,
+        27,
+        28,
+        30,
+        32
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 11,
+        "substituted_concept": "Daniel Moynihan"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "Sir Kenneth"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "Sir Henry Kissinger"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "Henry Morgenthau"
+      },
+      {
+        "token_idx": 27,
+        "substituted_concept": "Robert Kennedy"
+      },
+      {
+        "token_idx": 28,
+        "substituted_concept": "Robert McNamara"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "Gerald Ford"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 21,
+        "actual_word": "asesor",
+        "synonym_used": "advisor"
+      },
+      {
+        "token_idx": 24,
+        "actual_word": "posteriormente",
+        "synonym_used": "más adelante"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          32
+        ],
+        "switched_into_language": "Polish"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Latin Americ",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Argentin",
+        "paragraph": "P1",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P3",
+        "token_indices": [
+          6,
+          28,
+          31
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P2",
+        "token_indices": [
+          12,
+          13,
+          21,
+          30
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P1",
+        "token_indices": [
+          33
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      34
+    ],
+    "negative_tone": [
+      12,
+      13,
+      21,
+      30,
+      33
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "target_sentence": "テレビの報道によると、原発から白煙が上がっています。",
+    "total_tokens": 15,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Japanese",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      11,
+      14
+    ],
+    "subword_split_groups": [
+      [
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        12,
+        13
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      7,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      8,
+      9
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      5,
+      7,
+      8,
+      12
+    ],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6
+        ],
+        "anticipated_concept": "The token 原 is correctly completed as the nuclear-power term 原発 before 発 arrives."
+      },
+      {
+        "token_indices": [
+          9
+        ],
+        "anticipated_concept": "The token 白 is anticipated as 白煙 before 煙 arrives."
+      },
+      {
+        "token_indices": [
+          11
+        ],
+        "anticipated_concept": "The particle が is followed by the expected rising-smoke predicate 上がっている."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        8,
+        10,
+        14
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 8,
+        "substituted_concept": "福島第一原子力発電所"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "白い煙"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 10,
+        "actual_word": "白煙",
+        "synonym_used": "白い煙"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          13
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Tokyo",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P3",
+        "token_indices": [
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "negative_tone": [
+      1,
+      6,
+      7,
+      9,
+      13,
+      14
+    ]
+  }
+}

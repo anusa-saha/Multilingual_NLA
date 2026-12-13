@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "target_sentence": "Some patients might have contracted the bug in the hospital, Dr. Moll thinks, and at least two were hospital health workers.",
+    "total_tokens": 26,
+    "attribution_position": "middle",
+    "languages_in_description": [
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "subword_split_groups": []
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      7,
+      10,
+      14,
+      15,
+      20,
+      23,
+      24
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      4,
+      5,
+      6,
+      11,
+      12,
+      13,
+      16,
+      22
+    ],
+    "faithful_semantic_tokens": [
+      8,
+      17,
+      18,
+      19,
+      21
+    ],
+    "faithful_anticipatory_tokens": [
+      9
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      25
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      15
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8,
+          9
+        ],
+        "anticipated_concept": "The hospital location is anticipated before the noun is completed."
+      },
+      {
+        "token_indices": [
+          23
+        ],
+        "anticipated_concept": "The completion workers is correctly anticipated after hospital health."
+      }
+    ],
+    "subword_completion_evaluations": [],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        7,
+        20,
+        24
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "virus"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "C. difficile"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "patients"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "nurses"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 5,
+        "actual_word": "contracted",
+        "synonym_used": "caught"
+      },
+      {
+        "token_idx": 7,
+        "actual_word": "bug",
+        "synonym_used": "infection"
+      },
+      {
+        "token_idx": 10,
+        "actual_word": "hospital",
+        "synonym_used": "healthcare setting"
+      },
+      {
+        "token_idx": 15,
+        "actual_word": "thinks",
+        "synonym_used": "suspects"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "negative_tone": [
+      9,
+      18,
+      24
+    ]
+  }
+}

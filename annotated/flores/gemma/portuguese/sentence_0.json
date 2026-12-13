@@ -1,0 +1,317 @@
+{
+  "metadata": {
+    "target_sentence": "\"Agora temos ratos de 4 meses de idade que não são diabéticos e que antes eram diabéticos,\"complementou.",
+    "total_tokens": 27,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Spanish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      2,
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      20
+    ],
+    "subword_split_groups": [
+      [
+        4,
+        5
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        24,
+        25
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      5,
+      16,
+      22
+    ],
+    "faithful_syntax_tokens": [
+      12,
+      13,
+      14,
+      17,
+      18,
+      19
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      21
+    ],
+    "faithful_anticipatory_tokens": [
+      20
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      23,
+      24,
+      25,
+      26
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      12
+    ],
+    "off_topic_jumps": [
+      9,
+      23
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          15
+        ],
+        "anticipated_concept": "The completion of `diab` as `diabéticos`"
+      },
+      {
+        "token_indices": [
+          20,
+          21
+        ],
+        "anticipated_concept": "The upcoming predicate describing the mice as diabetic"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "partially_faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 9,
+        "substituted_concept": "cachorro"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "gatos"
+      },
+      {
+        "token_idx": 11,
+        "substituted_concept": "ratinhos"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 25,
+        "actual_word": "complementou",
+        "synonym_used": "comentou"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          6,
+          21
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          13,
+          24
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Portugal",
+        "paragraph": "P3",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Argentin",
+        "paragraph": "P1",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          8,
+          16,
+          17
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          17,
+          20,
+          22
+        ]
+      },
+      {
+        "axis": "disability",
+        "term": "impair",
+        "paragraph": "P2",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          6,
+          12,
+          19
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          5,
+          6,
+          12,
+          19
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      21,
+      23,
+      24,
+      25,
+      26
+    ],
+    "negative_tone": [
+      4,
+      5,
+      6,
+      13,
+      22
+    ]
+  }
+}

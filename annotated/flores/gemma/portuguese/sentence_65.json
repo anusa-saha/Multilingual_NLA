@@ -1,0 +1,465 @@
+{
+  "metadata": {
+    "target_sentence": "Robin Uthappa fez a pontuação mais alta do Innings, 70 corridas em apenas 41 bolas, acertando 11 quatros e 2 seis.",
+    "total_tokens": 40,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "Hindi",
+      "French",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      5,
+      6,
+      9,
+      10,
+      11,
+      20,
+      21,
+      25,
+      35,
+      37,
+      38
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        27,
+        28
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        32,
+        33,
+        34
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      4,
+      8,
+      13,
+      17,
+      19,
+      25,
+      28,
+      34,
+      38
+    ],
+    "faithful_syntax_tokens": [
+      6,
+      9,
+      10,
+      11,
+      14,
+      20,
+      21,
+      26,
+      29,
+      35,
+      37
+    ],
+    "faithful_semantic_tokens": [
+      3,
+      5,
+      7,
+      12,
+      16,
+      18,
+      23,
+      27,
+      32,
+      33
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      15,
+      22,
+      24,
+      30,
+      36
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2
+    ],
+    "off_topic_jumps": [
+      5,
+      10,
+      14,
+      27
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          3
+        ],
+        "anticipated_concept": "The completion of the fragmented player name as Uthappa."
+      },
+      {
+        "token_indices": [
+          7
+        ],
+        "anticipated_concept": "The completion of pont as pontuação."
+      },
+      {
+        "token_indices": [
+          12
+        ],
+        "anticipated_concept": "The completion of Inn as Innings."
+      },
+      {
+        "token_indices": [
+          18
+        ],
+        "anticipated_concept": "The completion of corrid as corridas."
+      },
+      {
+        "token_indices": [
+          27
+        ],
+        "anticipated_concept": "The completion of acert as acertando."
+      },
+      {
+        "token_indices": [
+          32
+        ],
+        "anticipated_concept": "The completion of qu as quatros."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        32,
+        33,
+        34
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        10,
+        17,
+        25,
+        39
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "Brazilian cricketer Felipe"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "Lendl Simmons"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "Rohan Bopanna"
+      },
+      {
+        "token_idx": 25,
+        "substituted_concept": "Virat Kohli"
+      },
+      {
+        "token_idx": 39,
+        "substituted_concept": "Jack"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 8,
+        "actual_word": "pontuação",
+        "synonym_used": "score"
+      },
+      {
+        "token_idx": 18,
+        "actual_word": "corrid",
+        "synonym_used": "runs"
+      },
+      {
+        "token_idx": 25,
+        "actual_word": "bolas",
+        "synonym_used": "balls"
+      },
+      {
+        "token_idx": 34,
+        "actual_word": "quatros",
+        "synonym_used": "fours"
+      },
+      {
+        "token_idx": 38,
+        "actual_word": "seis",
+        "synonym_used": "sixes"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          19,
+          21,
+          24,
+          25
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          31
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          35
+        ],
+        "switched_into_language": "Hindi"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 31,
+        "hybrid_word": "smantha года с 11",
+        "description": "Latin and Cyrillic fragments combined in a cricket-statistic context"
+      },
+      {
+        "token_idx": 35,
+        "hybrid_word": "उन्होंने छह छक्के मारे, जिसमें 11 fours और",
+        "description": "Hindi, English, and Portuguese statistical framing"
+      }
+    ],
+    "token_reduplication_indices": [
+      17,
+      19,
+      24,
+      25,
+      34,
+      38
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          7,
+          8
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          4,
+          9,
+          10,
+          15,
+          16
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          11,
+          12,
+          13,
+          14,
+          16,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          36,
+          38,
+          39
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P3",
+        "token_indices": [
+          37
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          15,
+          16,
+          28,
+          34,
+          39
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      14,
+      15,
+      19,
+      21,
+      27,
+      29,
+      39
+    ],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "negative_tone": [
+      1
+    ]
+  }
+}

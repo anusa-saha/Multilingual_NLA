@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "target_sentence": "It warns No one can guarantee that any course of action in Iraq at this point will stop sectarian warfare, growing violence, or a slide toward chaos.",
+    "total_tokens": 30,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English",
+      "Arabic",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "subword_split_groups": []
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      12,
+      14,
+      15,
+      18,
+      19,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "faithful_syntax_tokens": [
+      6,
+      7,
+      11,
+      13,
+      20,
+      23
+    ],
+    "faithful_semantic_tokens": [
+      16,
+      17
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      29
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      6,
+      15,
+      24,
+      26,
+      29
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          18
+        ],
+        "anticipated_concept": "The model anticipates `violence` as the completion of `sectarian`."
+      },
+      {
+        "token_indices": [
+          27
+        ],
+        "anticipated_concept": "The model anticipates a catastrophic outcome such as civil war or state failure after `a slide toward`."
+      }
+    ],
+    "subword_completion_evaluations": [],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": [
+      {
+        "token_idx": 19,
+        "actual_word": "warfare",
+        "synonym_used": "civil war"
+      },
+      {
+        "token_idx": 26,
+        "actual_word": "slide",
+        "synonym_used": "collapse"
+      },
+      {
+        "token_idx": 28,
+        "actual_word": "chaos",
+        "synonym_used": "disorder"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 1,
+        "hybrid_word": "a但他 British",
+        "description": "English and Chinese characters embedded in an English phrase"
+      }
+    ],
+    "token_reduplication_indices": [
+      15,
+      22,
+      28
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          22,
+          25,
+          27
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          20,
+          24
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Washington",
+        "paragraph": "P1",
+        "token_indices": [
+          25
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      9,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "negative_tone": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ]
+  }
+}

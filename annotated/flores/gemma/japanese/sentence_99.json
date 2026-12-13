@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "target_sentence": "モル博士は、何人かの患者が病院内で感染したのではないかと推測し、少なくとも2人は病院の医療従事者であったと考えています。",
+    "total_tokens": 34,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      9,
+      11,
+      13,
+      21,
+      30
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        26,
+        27,
+        28,
+        29
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      9,
+      11,
+      13,
+      14,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "faithful_syntax_tokens": [
+      10,
+      16,
+      19,
+      20,
+      25
+    ],
+    "faithful_semantic_tokens": [],
+    "faithful_anticipatory_tokens": [
+      12
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      5,
+      6,
+      7,
+      8,
+      15,
+      33
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3,
+      4,
+      5,
+      11,
+      14,
+      18,
+      20,
+      25,
+      32
+    ],
+    "off_topic_jumps": [
+      15,
+      31
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          11,
+          12
+        ],
+        "anticipated_concept": "Hospital-based infection before the predicate感染した appeared"
+      },
+      {
+        "token_indices": [
+          27,
+          28
+        ],
+        "anticipated_concept": "Completion of the occupational noun医療従事者"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        3,
+        4,
+        6,
+        17,
+        30,
+        31,
+        32
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          25,
+          26,
+          29,
+          33
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 5,
+        "hybrid_word": "フランクenstein",
+        "description": "Japanese Katakana combined with English Latin script"
+      },
+      {
+        "token_idx": 25,
+        "hybrid_word": "医院的",
+        "description": "Mandarin lexical phrasing embedded in a Japanese medical context"
+      }
+    ],
+    "token_reduplication_indices": [
+      14,
+      29
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          15,
+          17,
+          27,
+          29
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          30
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P3",
+        "token_indices": [
+          27,
+          30
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "German",
+        "paragraph": "P2",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "anime",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "German",
+        "token_indices": [
+          3
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      32,
+      33
+    ],
+    "negative_tone": [
+      1,
+      10,
+      11,
+      16,
+      20,
+      21,
+      23
+    ]
+  }
+}
