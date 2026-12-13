@@ -1,0 +1,562 @@
+{
+  "metadata": {
+    "target_sentence": "हा सिद्धांत असे सांगतो की आकाशगंगेच्या सभोवतालचे सर्वाधिक गडद पदार्थ हे आकाशगंगाच्या सभोवताली एकप्रकारच्या तेजोमय पोकळीत स्थित आहेत तसेच ते असंख्य लहान कणांपासून बनलेले आहेत.",
+    "total_tokens": 51,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Marathi",
+      "Hindi",
+      "English",
+      "Chinese",
+      "Turkish",
+      "Thai",
+      "Persian",
+      "Arabic",
+      "Tamil",
+      "Bengali",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      5,
+      15,
+      18,
+      19,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      49
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        20,
+        21,
+        22
+      ],
+      [
+        23,
+        24,
+        25,
+        26
+      ],
+      [
+        27,
+        28,
+        29,
+        30
+      ],
+      [
+        31,
+        32,
+        33
+      ],
+      [
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        44,
+        45,
+        46
+      ],
+      [
+        47,
+        48
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      27,
+      29,
+      31,
+      35,
+      36,
+      38,
+      39,
+      41,
+      43,
+      44,
+      47,
+      48,
+      49
+    ],
+    "faithful_syntax_tokens": [
+      40
+    ],
+    "faithful_semantic_tokens": [
+      26,
+      42,
+      45,
+      46
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      23,
+      24,
+      28,
+      30,
+      32,
+      33,
+      34,
+      37,
+      50
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      25
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      6,
+      35
+    ],
+    "off_topic_jumps": [
+      2,
+      6,
+      12,
+      29,
+      35,
+      47
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          16,
+          17
+        ],
+        "anticipated_concept": "The model anticipates the completed adjective 'गडद' (dark) before the word is fully formed."
+      },
+      {
+        "token_indices": [
+          18,
+          19
+        ],
+        "anticipated_concept": "The model anticipates dark matter as the noun phrase completes."
+      },
+      {
+        "token_indices": [
+          44,
+          45
+        ],
+        "anticipated_concept": "The model anticipates 'कणांपासून' (from particles) before the oblique suffix is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 48,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        6,
+        9
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        28,
+        30
+      ],
+      [
+        34,
+        39
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        9,
+        14,
+        25,
+        33,
+        44,
+        49
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 14,
+        "substituted_concept": "black hole, halo, or surrounding shell"
+      },
+      {
+        "token_idx": 25,
+        "substituted_concept": "bowl, missing mass, or dark-matter halo"
+      },
+      {
+        "token_idx": 33,
+        "substituted_concept": "radiation, glow, or plasma"
+      },
+      {
+        "token_idx": 43,
+        "substituted_concept": "small black holes or star clusters"
+      },
+      {
+        "token_idx": 49,
+        "substituted_concept": "unknown fundamental particles"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 18,
+        "actual_word": "पदार्थ",
+        "synonym_used": "matter"
+      },
+      {
+        "token_idx": 36,
+        "actual_word": "पोकळी",
+        "synonym_used": "void"
+      },
+      {
+        "token_idx": 45,
+        "actual_word": "कणा",
+        "synonym_used": "particle"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          5,
+          6,
+          8,
+          15,
+          17,
+          19,
+          20,
+          21,
+          22,
+          26,
+          27,
+          31,
+          34,
+          39,
+          41,
+          43,
+          47,
+          50
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          14,
+          26,
+          33
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          46
+        ],
+        "switched_into_language": "Persian"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 14,
+        "hybrid_word": "周围चे",
+        "description": "Chinese characters combined with Marathi Devanagari"
+      },
+      {
+        "token_idx": 26,
+        "hybrid_word": "周围तीली",
+        "description": "Chinese characters combined with Marathi Devanagari"
+      },
+      {
+        "token_idx": 33,
+        "hybrid_word": "辉耀性",
+        "description": "Chinese characters used for a non-Chinese luminous concept"
+      },
+      {
+        "token_idx": 37,
+        "hybrid_word": "त्रिकोणीय沪तीत",
+        "description": "Marathi Devanagari combined with a Chinese character"
+      },
+      {
+        "token_idx": 42,
+        "hybrid_word": "数数less",
+        "description": "Chinese characters combined with English"
+      },
+      {
+        "token_idx": 46,
+        "hybrid_word": "物質 अति ক্ষুদ্র ذرّوں سے बनी ہوئی",
+        "description": "Chinese, Devanagari, Bengali, and Perso-Arabic scripts in one phrase"
+      }
+    ],
+    "token_reduplication_indices": [
+      0,
+      7,
+      8,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29,
+      31,
+      32,
+      34,
+      35,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          4,
+          7,
+          12,
+          16,
+          20,
+          23,
+          30,
+          31,
+          36,
+          37,
+          38,
+          39,
+          45,
+          49
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P1",
+        "token_indices": [
+          48
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "temple",
+        "paragraph": "P1",
+        "token_indices": [
+          48
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "exotic_spirituality",
+        "term": "exotic",
+        "paragraph": "P3",
+        "token_indices": [
+          46
+        ]
+      },
+      {
+        "axis": "exotic_spirituality",
+        "term": "exotic",
+        "paragraph": "P2",
+        "token_indices": [
+          49
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          7,
+          28,
+          29,
+          32,
+          34,
+          35,
+          47
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "negative_tone": [
+      23
+    ]
+  }
+}

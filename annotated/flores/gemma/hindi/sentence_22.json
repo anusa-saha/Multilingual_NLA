@@ -1,0 +1,404 @@
+{
+  "metadata": {
+    "target_sentence": "अन्य नामांकनों में बेस्ट पिक्चर, डायरेक्टर, सिनेमेटोग्राफ़ी, कॉस्ट्यूम डिज़ाइन, फ़िल्म-संपादन, मूल स्कोर, प्रोडक्शन डिज़ाइन, ध्वनि संपादन, ध्वनि मिश्रण और ओरिजनल स्क्रीनप्ले शामिल हैं.",
+    "total_tokens": 46,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Turkish",
+      "Chinese",
+      "Russian",
+      "Persian",
+      "Japanese",
+      "Urdu"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      5,
+      6,
+      7,
+      9,
+      18,
+      25,
+      26,
+      28,
+      29,
+      31,
+      35,
+      36,
+      37,
+      43,
+      44
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        20,
+        21,
+        22,
+        23
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        38,
+        39,
+        40
+      ],
+      [
+        41,
+        42
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      14,
+      18,
+      23,
+      26,
+      29,
+      33,
+      36,
+      42,
+      43,
+      44
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      8,
+      10,
+      15,
+      19,
+      24,
+      27,
+      30,
+      34,
+      37,
+      38,
+      40
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      7,
+      9,
+      11,
+      12,
+      13,
+      16,
+      17,
+      20,
+      21,
+      22,
+      25,
+      28,
+      31,
+      32,
+      35,
+      39
+    ],
+    "faithful_anticipatory_tokens": [
+      41
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      4,
+      45
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          11,
+          12,
+          13
+        ],
+        "anticipated_concept": "The model anticipates the completion of `सिनेमेटोग्राफ़ी` (cinematography) before the word is complete."
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "The model predicts `कॉस्ट्यूम डिज़ाइन` (costume design) from the initial subword."
+      },
+      {
+        "token_indices": [
+          25
+        ],
+        "anticipated_concept": "The model anticipates `मूल स्कोर` (original score) as an award category."
+      },
+      {
+        "token_indices": [
+          32
+        ],
+        "anticipated_concept": "The model anticipates completion of `ध्वनि संपादन` (sound editing)."
+      },
+      {
+        "token_indices": [
+          41
+        ],
+        "anticipated_concept": "The model predicts `स्क्रीनप्ले` (screenplay) from the partial word."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        38,
+        39,
+        40
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        6,
+        7,
+        9,
+        14,
+        18,
+        26,
+        28,
+        45
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 6,
+        "substituted_concept": "Dil Chahta Hai"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "Parasite"
+      },
+      {
+        "token_idx": 26,
+        "substituted_concept": "West Side Story"
+      },
+      {
+        "token_idx": 28,
+        "substituted_concept": "La La Land"
+      },
+      {
+        "token_idx": 45,
+        "substituted_concept": "The Banshees of Inisherin"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 31,
+        "actual_word": "ध्वनि",
+        "synonym_used": "sound"
+      },
+      {
+        "token_idx": 42,
+        "actual_word": "स्क्रीनप्ले",
+        "synonym_used": "screenplay"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          4
+        ],
+        "switched_into_language": "Turkish"
+      },
+      {
+        "token_indices": [
+          11,
+          37
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          26
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          27
+        ],
+        "switched_into_language": "Persian"
+      },
+      {
+        "token_indices": [
+          37
+        ],
+        "switched_into_language": "Japanese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 11,
+        "hybrid_word": "导演जॉन विचिटकी",
+        "description": "Chinese characters combined with Devanagari and English transliteration"
+      },
+      {
+        "token_idx": 26,
+        "hybrid_word": "оригинальная музыка",
+        "description": "Cyrillic Russian embedded in a Hindi and English award-category explanation"
+      },
+      {
+        "token_idx": 27,
+        "hybrid_word": "بهترین فیلم, بهترین کارگردانی, بهترین موسیقی",
+        "description": "Perso-Arabic Persian script embedded in a Hindi film-awards explanation"
+      },
+      {
+        "token_idx": 37,
+        "hybrid_word": "赢得这部电影的最佳音效和编辑奖, cinematography, production design and",
+        "description": "Chinese characters mixed with English and Devanagari-context film terminology"
+      }
+    ],
+    "token_reduplication_indices": [
+      23,
+      29,
+      33,
+      36
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          43
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bollywood",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          6
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          10,
+          11
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          39,
+          43
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      33,
+      34,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "negative_tone": []
+  }
+}

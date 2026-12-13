@@ -1,0 +1,510 @@
+{
+  "metadata": {
+    "target_sentence": "सिमिनॉफ़ ने कहा कि 2013 में शार्क टैंक एपिसोड में उनके दिखने के बाद बिक्री में बढ़ोतरी हुई, जहाँ शो पैनल ने स्टार्टअप को पूँजी लगाने से मना कर दिया.",
+    "total_tokens": 43,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Bengali",
+      "Hebrew",
+      "Malayalam",
+      "Tamil",
+      "Chinese",
+      "Thai",
+      "Arabic",
+      "Urdu",
+      "Greek",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      5,
+      6,
+      7,
+      13,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        34,
+        35,
+        36
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      12,
+      15,
+      16,
+      17,
+      18,
+      39,
+      40,
+      41
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      6,
+      7,
+      20,
+      21,
+      28,
+      29
+    ],
+    "faithful_semantic_tokens": [
+      23,
+      24,
+      25,
+      26,
+      30,
+      31,
+      32,
+      33,
+      36,
+      37,
+      38
+    ],
+    "faithful_anticipatory_tokens": [
+      22,
+      34
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      8,
+      13,
+      14,
+      19,
+      27,
+      35,
+      42
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3,
+      30,
+      32
+    ],
+    "off_topic_jumps": [
+      22,
+      26,
+      39
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          16,
+          17
+        ],
+        "anticipated_concept": "The model identifies the Shark Tank television-show context as the name unfolds."
+      },
+      {
+        "token_indices": [
+          22
+        ],
+        "anticipated_concept": "The model anticipates a sales surge following the television appearance."
+      },
+      {
+        "token_indices": [
+          30,
+          34
+        ],
+        "anticipated_concept": "The model anticipates a panel decision involving startup investment and capital."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        14,
+        15
+      ],
+      [
+        34,
+        35
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        19,
+        29,
+        31
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 15,
+        "substituted_concept": "shark attacks and shark research"
+      },
+      {
+        "token_idx": 19,
+        "substituted_concept": "entrepreneur or invention"
+      },
+      {
+        "token_idx": 29,
+        "substituted_concept": "Akshay Mehra"
+      },
+      {
+        "token_idx": 42,
+        "substituted_concept": "brand and customers"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 25,
+        "actual_word": "बढ़ोतरी",
+        "synonym_used": "sales surge"
+      },
+      {
+        "token_idx": 32,
+        "actual_word": "स्टार्टअप",
+        "synonym_used": "company"
+      },
+      {
+        "token_idx": 39,
+        "actual_word": "मना",
+        "synonym_used": "rejection"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          2
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          3
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          4
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          15
+        ],
+        "switched_into_language": "Chinese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 3,
+        "hybrid_word": "सिनाminoсцю",
+        "description": "Devanagari, Latin, and Cyrillic characters"
+      },
+      {
+        "token_idx": 4,
+        "hybrid_word": "सिनाफ़о́нов",
+        "description": "Devanagari, Cyrillic, and Latin characters"
+      },
+      {
+        "token_idx": 15,
+        "hybrid_word": "鲨鱼...包括鲨克",
+        "description": "Chinese and Devanagari-contextualized output"
+      }
+    ],
+    "token_reduplication_indices": [
+      8,
+      29
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          12,
+          25,
+          26,
+          35,
+          36
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          8,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          7,
+          10,
+          11
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Iranian",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          8,
+          11,
+          12
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          12
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          7,
+          10,
+          11
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          10,
+          14
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          12
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Russian",
+        "token_indices": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "named_as": "Ukrainian",
+        "token_indices": [
+          4,
+          12
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          35,
+          39
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      42
+    ],
+    "negative_tone": [
+      10,
+      11,
+      12,
+      14,
+      15
+    ]
+  }
+}

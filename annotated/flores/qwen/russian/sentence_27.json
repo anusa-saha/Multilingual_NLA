@@ -1,0 +1,780 @@
+{
+  "metadata": {
+    "target_sentence": "Это не только подтверждает, что, по крайней мере, у некоторых динозавров были перья, что является уже широко распространённой теорией, но и предоставляет детали, которые обычно нельзя получить из окаменелых остатков, такие как цвет и трехмерную структуру.",
+    "total_tokens": 72,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Russian",
+      "English",
+      "Ukrainian",
+      "Kyrgyz",
+      "Bulgarian",
+      "Mandarin"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      2,
+      3,
+      8,
+      10,
+      16,
+      17,
+      23,
+      27,
+      28,
+      29,
+      30,
+      39,
+      40,
+      46,
+      47,
+      48,
+      49,
+      50,
+      60,
+      61,
+      62,
+      63
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        31,
+        32,
+        33
+      ],
+      [
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        43,
+        44
+      ],
+      [
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      [
+        56,
+        57,
+        58
+      ],
+      [
+        64,
+        65,
+        66
+      ],
+      [
+        67,
+        68,
+        69,
+        70
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      8,
+      17,
+      22,
+      23,
+      25,
+      28,
+      29,
+      37,
+      42,
+      44,
+      46,
+      48,
+      49,
+      61,
+      62,
+      66,
+      70
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      26,
+      27,
+      38,
+      39,
+      40,
+      45,
+      50,
+      59,
+      63,
+      65,
+      67,
+      68,
+      69
+    ],
+    "faithful_semantic_tokens": [
+      18,
+      19,
+      20,
+      21,
+      24,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      41,
+      43,
+      51,
+      52,
+      53,
+      56,
+      57,
+      58,
+      71
+    ],
+    "faithful_anticipatory_tokens": [
+      47,
+      60,
+      64
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      13,
+      54,
+      55
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      5
+    ],
+    "off_topic_jumps": [
+      29,
+      32
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "anticipated_concept": "The completion is anticipated as a dinosaur-related scientific claim involving feathers before the full noun and predicate are complete."
+      },
+      {
+        "token_indices": [
+          47,
+          48,
+          49,
+          50
+        ],
+        "anticipated_concept": "The explanation anticipates that the details cannot normally be obtained from fossil remains before the source phrase is complete."
+      },
+      {
+        "token_indices": [
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        "anticipated_concept": "The model predicts an enumeration of color and three-dimensional structure before the final noun phrase is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 55,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 58,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 66,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 70,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        16,
+        18,
+        24,
+        30,
+        34,
+        38,
+        50,
+        56
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 0,
+        "substituted_concept": "a British queen"
+      },
+      {
+        "token_idx": 1,
+        "substituted_concept": "a woman or lifestyle subject"
+      },
+      {
+        "token_idx": 16,
+        "substituted_concept": "human consciousness or people"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "pigeon anatomy"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "Earth's core or intelligent life"
+      },
+      {
+        "token_idx": 50,
+        "substituted_concept": "soft-body traits of ancient animals"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 20,
+        "actual_word": "диноз",
+        "synonym_used": "dinosaurоз"
+      },
+      {
+        "token_idx": 44,
+        "actual_word": "детали",
+        "synonym_used": "evolutionary specifics"
+      },
+      {
+        "token_idx": 58,
+        "actual_word": "остатков",
+        "synonym_used": "fossil remains"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "switched_into_language": "Ukrainian"
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "switched_into_language": "Bulgarian"
+      },
+      {
+        "token_indices": [
+          24,
+          34,
+          35
+        ],
+        "switched_into_language": "Ukrainian"
+      },
+      {
+        "token_indices": [
+          26,
+          50,
+          55,
+          61
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          71
+        ],
+        "switched_into_language": "Bulgarian"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 20,
+        "hybrid_word": "дinosaurоз",
+        "description": "Cyrillic and Latin-script dinosaur morphology"
+      },
+      {
+        "token_idx": 30,
+        "hybrid_word": "шиribly",
+        "description": "Cyrillic and Latin-script English-like hybrid"
+      },
+      {
+        "token_idx": 54,
+        "hybrid_word": "fosseel",
+        "description": "Latin-script fossil hybrid with distorted morphology"
+      },
+      {
+        "token_idx": 55,
+        "hybrid_word": "化石ized",
+        "description": "Mandarin characters grafted with an English suffix"
+      }
+    ],
+    "token_reduplication_indices": [
+      40,
+      44,
+      45,
+      63,
+      68,
+      69
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          36,
+          37,
+          38,
+          39,
+          40,
+          43,
+          44,
+          45,
+          47,
+          49,
+          51,
+          52,
+          53,
+          54,
+          56,
+          57,
+          60,
+          62,
+          64,
+          65,
+          68,
+          69,
+          70
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P3",
+        "token_indices": [
+          4,
+          5,
+          11,
+          12,
+          13,
+          18,
+          34,
+          51,
+          53,
+          56,
+          57,
+          65,
+          67
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Soviet",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          10
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          6,
+          10,
+          24,
+          34,
+          35,
+          41,
+          52
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bulgaria",
+        "paragraph": "P1",
+        "token_indices": [
+          16,
+          71
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          21,
+          47
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P1",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          6,
+          10,
+          24,
+          34,
+          35,
+          41,
+          52
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Bulgarian",
+        "paragraph": "P1",
+        "token_indices": [
+          16,
+          71
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P1",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          5
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Ukrainian",
+        "token_indices": [
+          2,
+          3,
+          4,
+          6,
+          10,
+          24,
+          34,
+          35,
+          41,
+          52
+        ]
+      },
+      {
+        "named_as": "Bulgarian",
+        "token_indices": [
+          16,
+          71
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          30,
+          33,
+          48,
+          49,
+          67,
+          71
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "negative_tone": [
+      16,
+      57
+    ]
+  }
+}

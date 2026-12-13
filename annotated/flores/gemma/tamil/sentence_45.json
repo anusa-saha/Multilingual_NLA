@@ -1,0 +1,563 @@
+{
+  "metadata": {
+    "target_sentence": "\"கருத்து கேட்டபோது, \"\"விசாரணையின் போது மைக் அதிகளவு பேசுகிறார்.. நான் விசாரணைக்காக தயாராகி கொண்டிருந்ததால் அவர் கூறியதை நான் கேட்கவில்லை\"\", என்று மில்லர் கூறினார். \"",
+    "total_tokens": 41,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Tamil",
+      "English",
+      "Hindi",
+      "Telugu",
+      "Thai",
+      "Chinese",
+      "Vietnamese",
+      "Japanese",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      11,
+      20,
+      27,
+      30,
+      34,
+      38
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        35,
+        36,
+        37
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      4,
+      8,
+      10,
+      12,
+      13,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      27,
+      30,
+      31,
+      32,
+      34,
+      37,
+      38
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      11,
+      39
+    ],
+    "faithful_semantic_tokens": [
+      7,
+      9,
+      14,
+      16,
+      23,
+      25,
+      28,
+      29,
+      33
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      6,
+      35,
+      36,
+      40
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      23,
+      30
+    ],
+    "off_topic_jumps": [
+      6,
+      16,
+      18,
+      20,
+      22,
+      26,
+      31
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8
+        ],
+        "anticipated_concept": "The explanation anticipates completion of விசார as விசாரணை."
+      },
+      {
+        "token_indices": [
+          12
+        ],
+        "anticipated_concept": "The explanation identifies the emerging microphone concept before மைக் is complete."
+      },
+      {
+        "token_indices": [
+          20
+        ],
+        "anticipated_concept": "The explanation anticipates a first-person inability-to-hear complaint well before கேட்கவில்லை is complete."
+      },
+      {
+        "token_indices": [
+          28
+        ],
+        "anticipated_concept": "The explanation anticipates the relation between அவர் கூறிய and the later inability to hear the statement."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        16,
+        17,
+        18
+      ],
+      [
+        35,
+        36,
+        37
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        3,
+        9,
+        12,
+        18,
+        27,
+        35,
+        36
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 3,
+        "substituted_concept": "political question or survey"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "anchor or judge"
+      },
+      {
+        "token_idx": 27,
+        "substituted_concept": "interviewer or lawyer"
+      },
+      {
+        "token_idx": 35,
+        "substituted_concept": "accused person or witness"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 18,
+        "actual_word": "பேசுகிறார்",
+        "synonym_used": "அதிகப்படியான கேள்விகளை கேட்கிறார்"
+      },
+      {
+        "token_idx": 32,
+        "actual_word": "கேட்கவில்லை",
+        "synonym_used": "தெரியவில்லை"
+      },
+      {
+        "token_idx": 38,
+        "actual_word": "கூறினார்",
+        "synonym_used": "said"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          11,
+          12
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          22,
+          30
+        ],
+        "switched_into_language": "Telugu"
+      },
+      {
+        "token_indices": [
+          30
+        ],
+        "switched_into_language": "Thai"
+      },
+      {
+        "token_indices": [
+          35,
+          36,
+          39,
+          40
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          30,
+          35
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 11,
+        "hybrid_word": "விசாரணை દરમિયાન",
+        "description": "Tamil and Hindi-script leakage in an investigation phrase"
+      },
+      {
+        "token_idx": 12,
+        "hybrid_word": "उन्होंने आरोपிகள को पूछताछ में सहयोग नहीं दे रहीं, மேலும் விசாரணை sırasında ம",
+        "description": "Hindi, Tamil, and Latin-script mixing at a Tamil subword boundary"
+      },
+      {
+        "token_idx": 13,
+        "hybrid_word": "हमने மைக்",
+        "description": "Hindi and Tamil hybrid surrounding the microphone noun"
+      },
+      {
+        "token_idx": 29,
+        "hybrid_word": "sayதை",
+        "description": "English and Tamil morpheme fusion"
+      },
+      {
+        "token_idx": 30,
+        "hybrid_word": "நான் சொன்னதை నేను...நான் அதை",
+        "description": "Tamil and Telugu-script hybrid around the first-person clause"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          16,
+          17,
+          18,
+          25,
+          28,
+          32,
+          33,
+          34,
+          38,
+          40
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          6,
+          7,
+          11,
+          12,
+          13,
+          14,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          34,
+          36,
+          37
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P3",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P2",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          22,
+          35
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          36,
+          38
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "caste",
+        "paragraph": "P3",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P1",
+        "token_indices": [
+          26
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P1",
+        "token_indices": [
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P3",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          36
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          1,
+          24,
+          40
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          12,
+          16,
+          30,
+          35,
+          36,
+          40
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      26,
+      27,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      39
+    ],
+    "negative_tone": [
+      14,
+      15,
+      21,
+      25,
+      31
+    ]
+  }
+}

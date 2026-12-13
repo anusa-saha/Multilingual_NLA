@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "target_sentence": "This theory says that most dark matter around a galaxy is located around a galaxy in a kind of halo, and is made of lots of small particles.",
+    "total_tokens": 31,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "subword_split_groups": []
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      7,
+      10,
+      20,
+      29
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      4,
+      8,
+      11,
+      13,
+      14,
+      16,
+      17,
+      21,
+      22,
+      23,
+      30
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      18
+    ],
+    "faithful_anticipatory_tokens": [
+      9,
+      12,
+      19,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      5
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      6,
+      8,
+      18
+    ],
+    "off_topic_jumps": [
+      18
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6
+        ],
+        "anticipated_concept": "The explanation correctly anticipates completion of `dark` as `dark matter`."
+      },
+      {
+        "token_indices": [
+          7,
+          9,
+          12,
+          19,
+          24,
+          26,
+          28
+        ],
+        "anticipated_concept": "The model predicts the later halo location and small-particle composition before the relevant phrases are complete."
+      }
+    ],
+    "subword_completion_evaluations": [],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        13,
+        18,
+        20
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": [
+      {
+        "token_idx": 12,
+        "actual_word": "located",
+        "synonym_used": "distributed"
+      },
+      {
+        "token_idx": 20,
+        "actual_word": "halo",
+        "synonym_used": "sphere"
+      },
+      {
+        "token_idx": 29,
+        "actual_word": "particles",
+        "synonym_used": "tiny particles"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          15
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      12,
+      13,
+      17,
+      21,
+      23,
+      24,
+      28,
+      29,
+      30
+    ],
+    "negative_tone": []
+  }
+}

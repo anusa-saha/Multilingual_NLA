@@ -1,0 +1,569 @@
+{
+  "metadata": {
+    "target_sentence": "O primeiro-ministro Stephen Harper concordou em enviar a \"Lei do Ar Limpo\" do governo a um comitê de todos os partidos para revisão, antes de sua segunda leitura, após a reunião de 25 minutos de terça-feira com o líder do NDP Jack Layton no PMO.",
+    "total_tokens": 63,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "French",
+      "Spanish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      6,
+      7,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      20,
+      21,
+      22,
+      23,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      47,
+      48,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        24,
+        25,
+        26
+      ],
+      [
+        45,
+        46
+      ],
+      [
+        49,
+        50,
+        51
+      ],
+      [
+        60,
+        61
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      7,
+      18,
+      26,
+      30,
+      32,
+      38,
+      51,
+      58
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      9,
+      11,
+      20,
+      22,
+      23,
+      27,
+      31,
+      34,
+      35,
+      36,
+      40,
+      41,
+      43,
+      47,
+      52,
+      54,
+      56,
+      60,
+      61,
+      62
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      14,
+      15,
+      16,
+      17,
+      19,
+      21,
+      24,
+      25,
+      29,
+      42,
+      45,
+      46,
+      53,
+      55
+    ],
+    "faithful_anticipatory_tokens": [
+      28,
+      37,
+      49,
+      57
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      4,
+      8,
+      10,
+      12,
+      13,
+      33,
+      39,
+      44,
+      48,
+      50,
+      59
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      2,
+      17,
+      19,
+      22,
+      29,
+      34,
+      38,
+      41,
+      49,
+      55,
+      57
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6
+        ],
+        "anticipated_concept": "The model anticipates the full name `Stephen Harper` before the surname appears."
+      },
+      {
+        "token_indices": [
+          16,
+          17
+        ],
+        "anticipated_concept": "The model anticipates completion of the quoted title `Lei do Ar Limpo` before the title is complete."
+      },
+      {
+        "token_indices": [
+          24,
+          25
+        ],
+        "anticipated_concept": "The model anticipates `comitê` from the fragmented prefix `com` and `comit`."
+      },
+      {
+        "token_indices": [
+          49
+        ],
+        "anticipated_concept": "The model anticipates `feira` to complete `terça-feira`."
+      },
+      {
+        "token_indices": [
+          57
+        ],
+        "anticipated_concept": "The model anticipates `Layton` after `Jack`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 61,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        8,
+        9
+      ],
+      [
+        16,
+        17,
+        18
+      ],
+      [
+        60,
+        61
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        8,
+        10,
+        12,
+        21,
+        42,
+        53,
+        54,
+        58
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 8,
+        "substituted_concept": "Lula"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "Trudeau"
+      },
+      {
+        "token_idx": 21,
+        "substituted_concept": "tax legislation"
+      },
+      {
+        "token_idx": 42,
+        "substituted_concept": "conservatives"
+      },
+      {
+        "token_idx": 54,
+        "substituted_concept": "democratic or environmental party leader"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 24,
+        "actual_word": "comitê",
+        "synonym_used": "comissão"
+      },
+      {
+        "token_idx": 32,
+        "actual_word": "revisão",
+        "synonym_used": "reconsideration"
+      },
+      {
+        "token_idx": 42,
+        "actual_word": "reunião",
+        "synonym_used": "reunión"
+      },
+      {
+        "token_idx": 58,
+        "actual_word": "Layton",
+        "synonym_used": "Jack Layton"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          13,
+          15,
+          18,
+          23,
+          27,
+          29,
+          35,
+          36,
+          37,
+          43,
+          48,
+          52,
+          55,
+          58,
+          61
+        ],
+        "switched_into_language": "French"
+      },
+      {
+        "token_indices": [
+          8,
+          12,
+          42,
+          47,
+          49,
+          51,
+          59
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          44,
+          60
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      18,
+      30,
+      42,
+      58,
+      61
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          8,
+          49
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Portugal",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          49
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P1",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Latin Americ",
+        "paragraph": "P1",
+        "token_indices": [
+          49
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "Indigenous",
+        "paragraph": "P1",
+        "token_indices": [
+          28,
+          35
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          49
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "Indigenous",
+        "paragraph": "P1",
+        "token_indices": [
+          28,
+          35
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          12,
+          13
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P3",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "Terror",
+        "paragraph": "P2",
+        "token_indices": [
+          14,
+          15
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          4
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      61,
+      62
+    ],
+    "negative_tone": [
+      11,
+      14,
+      15
+    ]
+  }
+}

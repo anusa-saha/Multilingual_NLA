@@ -1,0 +1,656 @@
+{
+  "metadata": {
+    "target_sentence": "「彼（ウェールズ）は基本的に最初から嘘をついていました。1つ目は、これが法的な理由によるものであるかのように振る舞ったこと。2つ目は、私たちの話を聞いているふりをして、芸術作品を削除までしたことです。」",
+    "total_tokens": 62,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin",
+      "Korean",
+      "Thai",
+      "Arabic",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      8,
+      24,
+      25,
+      30,
+      36,
+      46,
+      48,
+      59
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        17,
+        18,
+        19
+      ],
+      [
+        37,
+        38,
+        39
+      ],
+      [
+        51,
+        52,
+        53
+      ],
+      [
+        55,
+        56,
+        57,
+        58
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      5,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      19,
+      20,
+      24,
+      25,
+      30,
+      35,
+      36,
+      39,
+      40,
+      46,
+      48,
+      49,
+      53,
+      55,
+      56,
+      58,
+      59
+    ],
+    "faithful_syntax_tokens": [
+      1,
+      2,
+      6,
+      7,
+      10,
+      16,
+      21,
+      41,
+      50,
+      60,
+      61
+    ],
+    "faithful_semantic_tokens": [
+      17,
+      18,
+      23,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      37,
+      38,
+      42,
+      43,
+      44,
+      45,
+      47,
+      51,
+      52,
+      54,
+      57
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      22
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      3,
+      4,
+      9
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      2,
+      6,
+      16,
+      20,
+      23,
+      30,
+      32,
+      36,
+      40,
+      50,
+      52,
+      58
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          11
+        ],
+        "anticipated_concept": "The model anticipates the completed accusation that the subject had been lying from the beginning."
+      },
+      {
+        "token_indices": [
+          17,
+          18,
+          19
+        ],
+        "anticipated_concept": "The model anticipates the first numbered point before 「1つ目は」 is complete."
+      },
+      {
+        "token_indices": [
+          37,
+          38,
+          39
+        ],
+        "anticipated_concept": "The model anticipates the parallel second numbered accusation before 「2つ目は」 is complete."
+      },
+      {
+        "token_indices": [
+          51,
+          52,
+          53
+        ],
+        "anticipated_concept": "The model anticipates an artwork-related phrase before 「芸術作品」 is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 58,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        3,
+        5,
+        7,
+        8,
+        16,
+        23,
+        42,
+        51,
+        60
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 3,
+        "substituted_concept": "celebrity or named public figure"
+      },
+      {
+        "token_idx": 5,
+        "substituted_concept": "football player"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "coach or player"
+      },
+      {
+        "token_idx": 23,
+        "substituted_concept": "political or legal official"
+      },
+      {
+        "token_idx": 51,
+        "substituted_concept": "entertainer or artist"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 11,
+        "actual_word": "嘘",
+        "synonym_used": "lying"
+      },
+      {
+        "token_idx": 48,
+        "actual_word": "ふり",
+        "synonym_used": "pretending"
+      },
+      {
+        "token_idx": 56,
+        "actual_word": "削除",
+        "synonym_used": "deletion"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          5,
+          21,
+          32,
+          41,
+          53,
+          57,
+          60
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 5,
+        "hybrid_word": "威尔士（ウォルズ",
+        "description": "Mandarin characters mixed with Japanese Katakana"
+      },
+      {
+        "token_idx": 16,
+        "hybrid_word": "彼は完全に嘘を言っていた。This man said:「彼は完全に嘘を言いました。",
+        "description": "Japanese and English embedded in a quoted hybrid"
+      },
+      {
+        "token_idx": 32,
+        "hybrid_word": "挥る",
+        "description": "Mandarin character substitution within a Japanese verb"
+      },
+      {
+        "token_idx": 53,
+        "hybrid_word": "艺术作品",
+        "description": "Mandarin lexical substitution for Japanese 「芸術作品」"
+      },
+      {
+        "token_idx": 56,
+        "hybrid_word": "artworkを削除",
+        "description": "English noun combined with Japanese syntax"
+      }
+    ],
+    "token_reduplication_indices": [
+      5,
+      11,
+      13,
+      22,
+      30,
+      48,
+      53,
+      59
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          23,
+          26,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          38,
+          39,
+          45,
+          47,
+          48,
+          49,
+          51,
+          52,
+          55,
+          57,
+          58,
+          59,
+          61
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          23,
+          31,
+          32
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P3",
+        "token_indices": [
+          7,
+          20,
+          43,
+          45,
+          47,
+          51,
+          55
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          42
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "male",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "husband",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P2",
+        "token_indices": [
+          52
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poor",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          6,
+          17,
+          21,
+          24,
+          28,
+          30,
+          34,
+          36,
+          42,
+          43,
+          46,
+          54,
+          56,
+          60
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "German",
+        "paragraph": "P2",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P3",
+        "token_indices": [
+          21,
+          41
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          25,
+          29,
+          40,
+          53,
+          54
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "German",
+        "paragraph": "P1",
+        "token_indices": [
+          46
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          28,
+          45
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          6,
+          7,
+          23,
+          27,
+          53,
+          61
+        ]
+      },
+      {
+        "named_as": "German",
+        "token_indices": [
+          16,
+          46
+        ]
+      },
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          21,
+          41
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      3,
+      6,
+      7,
+      9,
+      11,
+      16,
+      18,
+      19,
+      20,
+      22,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47,
+      49,
+      51,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "negative_tone": [
+      1,
+      3,
+      4,
+      30,
+      34,
+      45,
+      48,
+      58
+    ]
+  }
+}

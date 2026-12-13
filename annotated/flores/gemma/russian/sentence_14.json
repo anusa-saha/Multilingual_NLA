@@ -1,0 +1,461 @@
+{
+  "metadata": {
+    "target_sentence": "Мы согласны с заявлением USOC о том, что интересам наших спортсменов, клубов, а также их видов спорта, больше соответствует проведение реформ внутри нашей организации, а не аннулирование ее сертификации.",
+    "total_tokens": 46,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Russian",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      4,
+      9,
+      10,
+      12,
+      15,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      33,
+      34,
+      35,
+      37,
+      38,
+      42
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        39,
+        40,
+        41
+      ],
+      [
+        43,
+        44
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      6,
+      8,
+      10,
+      12,
+      14,
+      17,
+      20,
+      25,
+      26,
+      29,
+      32,
+      35,
+      41,
+      44
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      9,
+      11,
+      15,
+      18,
+      21,
+      22,
+      23,
+      24,
+      27,
+      30,
+      33,
+      34,
+      36,
+      37,
+      38,
+      42
+    ],
+    "faithful_semantic_tokens": [
+      7,
+      13,
+      16,
+      19,
+      28,
+      31,
+      39,
+      40,
+      43
+    ],
+    "faithful_anticipatory_tokens": [
+      5
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      45
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2
+    ],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5
+        ],
+        "anticipated_concept": "The fragment `заяв` is correctly anticipated to continue into `заявлением`."
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "The fragment `спортс` is correctly anticipated to complete as `спортсменов`."
+      },
+      {
+        "token_indices": [
+          31
+        ],
+        "anticipated_concept": "The fragment `ре` is associated with a forthcoming reform-related completion, although the specific prediction is noisy."
+      },
+      {
+        "token_indices": [
+          39
+        ],
+        "anticipated_concept": "The fragment `ан` is correctly anticipated to begin `аннулирование`."
+      },
+      {
+        "token_indices": [
+          43
+        ],
+        "anticipated_concept": "The fragment `сертифика` is correctly anticipated to complete as `сертификации`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        7,
+        8
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        31,
+        32
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        7,
+        9,
+        12,
+        28,
+        39,
+        43,
+        45
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "WADA / IOC / USATF"
+      },
+      {
+        "token_idx": 12,
+        "substituted_concept": "Olympic or anti-doping policy"
+      },
+      {
+        "token_idx": 39,
+        "substituted_concept": "sanction or disciplinary intervention"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 29,
+        "actual_word": "соответствует",
+        "synonym_used": "целесообразным"
+      },
+      {
+        "token_idx": 41,
+        "actual_word": "аннулирование",
+        "synonym_used": "отмена"
+      },
+      {
+        "token_idx": 44,
+        "actual_word": "сертификации",
+        "synonym_used": "аккредитации"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          37,
+          38,
+          39,
+          40,
+          41,
+          43,
+          45
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Soviet",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          28
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          5,
+          7,
+          12,
+          15,
+          16,
+          19,
+          20,
+          21,
+          25,
+          27,
+          30,
+          33,
+          34
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P1",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P1",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P3",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P2",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          42
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "independence",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Ukrainian",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          45
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "negative_tone": [
+      32,
+      33,
+      38,
+      39
+    ]
+  }
+}

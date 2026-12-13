@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "target_sentence": "NSAとしてカーターを補佐し、1978年のキャンプ・デイビッド合意、1970年代後半の米中関係の正常化、1979年のイラン人質事件につながったイラン革命、1979年のソビエトのアフガニスタン侵攻など、世界問題を外交的に処理した。",
+    "total_tokens": 78,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin",
+      "Persian",
+      "Arabic",
+      "French",
+      "Hebrew",
+      "Hindi",
+      "Armenian",
+      "Indonesian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      7,
+      14,
+      21,
+      27,
+      28,
+      32,
+      35,
+      41,
+      46,
+      51,
+      69,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4
+      ],
+      [
+        67,
+        68
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      4,
+      7,
+      13,
+      19,
+      21,
+      27,
+      35,
+      40,
+      45,
+      46,
+      51,
+      56,
+      61,
+      68,
+      76
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      5,
+      8,
+      9,
+      14,
+      22,
+      32,
+      36,
+      41,
+      47,
+      52,
+      69,
+      72,
+      74,
+      75,
+      77
+    ],
+    "faithful_semantic_tokens": [
+      1,
+      6,
+      10,
+      11,
+      15,
+      17,
+      20,
+      24,
+      29,
+      38,
+      42,
+      44,
+      49,
+      54,
+      58,
+      62,
+      67,
+      70,
+      71,
+      73
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      12,
+      16,
+      18,
+      23,
+      26,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      43,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      60,
+      63,
+      64,
+      65,
+      66
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      5,
+      6,
+      44,
+      60
+    ],
+    "off_topic_jumps": [
+      5,
+      38,
+      48,
+      51,
+      53,
+      62,
+      65,
+      68,
+      77
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          15,
+          17
+        ],
+        "anticipated_concept": "Camp David before the proper name was complete"
+      },
+      {
+        "token_indices": [
+          38,
+          42
+        ],
+        "anticipated_concept": "The 1979 Iranian crisis and Iranian Revolution"
+      },
+      {
+        "token_indices": [
+          58,
+          62,
+          67
+        ],
+        "anticipated_concept": "The Soviet invasion of Afghanistan"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 68,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        8,
+        16,
+        53,
+        77
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 8,
+        "substituted_concept": "Ronald Reagan"
+      },
+      {
+        "token_idx": 26,
+        "substituted_concept": "Vietnam War"
+      },
+      {
+        "token_idx": 53,
+        "substituted_concept": "Henry Kissinger"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 45,
+        "actual_word": "人質",
+        "synonym_used": "hostages"
+      },
+      {
+        "token_idx": 68,
+        "actual_word": "侵攻",
+        "synonym_used": "invasion"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          10,
+          22,
+          29,
+          31,
+          33,
+          53
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          11,
+          36,
+          52
+        ],
+        "switched_into_language": "Persian"
+      },
+      {
+        "token_indices": [
+          17,
+          19,
+          23,
+          37
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 19,
+        "hybrid_word": "Camp David اتفاقنامه",
+        "description": "English proper name combined with Persian script"
+      },
+      {
+        "token_idx": 22,
+        "hybrid_word": "Iran Nuclear Agreement",
+        "description": "English phrase embedded in a Japanese context"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "中美中",
+        "description": "Chinese characters combined with a Japanese diplomatic context"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          7,
+          47
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P2",
+        "token_indices": [
+          19,
+          74
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Egypt",
+        "paragraph": "P3",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Gulf",
+        "paragraph": "P1",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P1",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P2",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P3",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Persian",
+        "paragraph": "P1",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Western",
+        "paragraph": "P1",
+        "token_indices": [
+          43,
+          64,
+          66
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          47
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          60
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Western",
+        "paragraph": "P2",
+        "token_indices": [
+          62
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Persian",
+        "token_indices": [
+          24
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      41,
+      43,
+      44,
+      45,
+      47,
+      48,
+      49,
+      50,
+      52,
+      53,
+      54,
+      57,
+      58,
+      59,
+      60,
+      61,
+      63,
+      64,
+      65,
+      66,
+      69,
+      70,
+      72,
+      73,
+      75,
+      76,
+      77
+    ],
+    "negative_tone": [
+      4,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      28,
+      30,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      49,
+      50,
+      52,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      71,
+      72,
+      73
+    ]
+  }
+}

@@ -1,0 +1,563 @@
+{
+  "metadata": {
+    "target_sentence": "La meta de USA Gymnastics y USOC es la misma: lograr que la gimnasia y otros deportes sean lo más seguro posible para que los atletas persigan sus sueños en un entorno protegido, positivo y potenciado.",
+    "total_tokens": 56,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English",
+      "Chinese",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      10,
+      11,
+      12,
+      16,
+      17,
+      21,
+      22,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      38,
+      41,
+      42,
+      51
+    ],
+    "subword_split_groups": [
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        18,
+        19,
+        20
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        33,
+        34,
+        35
+      ],
+      [
+        36,
+        37
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        43,
+        44
+      ],
+      [
+        45,
+        46,
+        47
+      ],
+      [
+        49,
+        50
+      ],
+      [
+        52,
+        53,
+        54
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      9,
+      12,
+      15,
+      20,
+      24,
+      29,
+      35,
+      40,
+      47,
+      50,
+      54
+    ],
+    "faithful_syntax_tokens": [
+      1,
+      2,
+      3,
+      7,
+      10,
+      11,
+      13,
+      16,
+      17,
+      21,
+      22,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      38,
+      41,
+      42,
+      43,
+      44,
+      48,
+      49,
+      51,
+      53
+    ],
+    "faithful_semantic_tokens": [
+      5,
+      14,
+      18,
+      19,
+      23,
+      33,
+      34,
+      36,
+      37,
+      39,
+      45,
+      46
+    ],
+    "faithful_anticipatory_tokens": [
+      52
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      8
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      55
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5
+        ],
+        "anticipated_concept": "The organization name `USA Gymnastics` before completion."
+      },
+      {
+        "token_indices": [
+          14
+        ],
+        "anticipated_concept": "Completion of `lograr` from the prefix `log`."
+      },
+      {
+        "token_indices": [
+          19
+        ],
+        "anticipated_concept": "Completion of `gimnasia` from the prefix `gimn`."
+      },
+      {
+        "token_indices": [
+          33
+        ],
+        "anticipated_concept": "Completion of `atletas` from the prefix `at`."
+      },
+      {
+        "token_indices": [
+          39
+        ],
+        "anticipated_concept": "Completion of `sueños` from the prefix `sue`."
+      },
+      {
+        "token_indices": [
+          45
+        ],
+        "anticipated_concept": "Completion of `protegido` from the prefix `prote`."
+      },
+      {
+        "token_indices": [
+          52
+        ],
+        "anticipated_concept": "Completion of `potenciado` from the prefix `pot`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 50,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        9
+      ],
+      [
+        36,
+        37
+      ],
+      [
+        52,
+        53,
+        54
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        3,
+        7,
+        9,
+        21,
+        23,
+        55
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 3,
+        "substituted_concept": "soccer, vaccination, or coronavirus institutions"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "MLB, ATP, or other sports organizations"
+      },
+      {
+        "token_idx": 9,
+        "substituted_concept": "FIFA and NOCUSO"
+      },
+      {
+        "token_idx": 23,
+        "substituted_concept": "cerveza"
+      },
+      {
+        "token_idx": 55,
+        "substituted_concept": "NBA y la NFL"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 6,
+        "hybrid_word": "alejadaโลก_multiplayer",
+        "description": "Spanish, Thai, and English"
+      },
+      {
+        "token_idx": 7,
+        "hybrid_word": "los球星协会",
+        "description": "Spanish and Chinese"
+      },
+      {
+        "token_idx": 26,
+        "hybrid_word": "La女性idad",
+        "description": "Spanish and Chinese"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "Se必须要确保体育活动的安全和安全已经准备好",
+        "description": "Spanish and Chinese"
+      }
+    ],
+    "token_reduplication_indices": [
+      47,
+      50,
+      54
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Colombia",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Mexic",
+        "paragraph": "P1",
+        "token_indices": [
+          11,
+          22,
+          27,
+          30,
+          31,
+          36,
+          38,
+          39,
+          41,
+          42,
+          49,
+          55
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Argentin",
+        "paragraph": "P2",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Latin Americ",
+        "paragraph": "P1",
+        "token_indices": [
+          25,
+          28,
+          32,
+          48
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P2",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P1",
+        "token_indices": [
+          9,
+          24
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          16,
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P2",
+        "token_indices": [
+          24,
+          25
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P2",
+        "token_indices": [
+          30,
+          32,
+          49,
+          50
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "children",
+        "paragraph": "P2",
+        "token_indices": [
+          31
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P1",
+        "token_indices": [
+          44,
+          50,
+          51,
+          53,
+          54
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P1",
+        "token_indices": [
+          46
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P2",
+        "token_indices": [
+          46
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P3",
+        "token_indices": [
+          51
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          25,
+          28,
+          32,
+          48
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Latin",
+        "token_indices": [
+          10,
+          11,
+          36,
+          43,
+          47,
+          49,
+          50,
+          53,
+          55
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          10,
+          11,
+          55
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      8,
+      9,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      23,
+      27,
+      29,
+      30,
+      31,
+      32,
+      34,
+      39,
+      41,
+      43,
+      45,
+      46,
+      48,
+      49,
+      50,
+      52,
+      53,
+      54,
+      55
+    ],
+    "negative_tone": []
+  }
+}

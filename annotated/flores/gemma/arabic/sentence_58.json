@@ -1,0 +1,540 @@
+{
+  "metadata": {
+    "target_sentence": "النقد الليبرالي لمجهود إعادة الإعمار قد ركز على منح عقود إعادة الإعمار للمطلعين في واشنطن.",
+    "total_tokens": 32,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Arabic",
+      "English",
+      "Hindi"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      9,
+      13,
+      16,
+      17,
+      20,
+      27
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        24,
+        25,
+        26
+      ],
+      [
+        28,
+        29,
+        30
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      5,
+      8,
+      12,
+      15,
+      19,
+      23,
+      26,
+      30
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      4,
+      6,
+      13,
+      14,
+      16,
+      18,
+      20,
+      21,
+      24,
+      27
+    ],
+    "faithful_semantic_tokens": [
+      9,
+      17,
+      25
+    ],
+    "faithful_anticipatory_tokens": [
+      11,
+      28,
+      29
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      7,
+      10,
+      22,
+      31
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2
+    ],
+    "off_topic_jumps": [
+      6,
+      10,
+      16
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          11
+        ],
+        "anticipated_concept": "The explanation anticipates completion of the fragmented reconstruction term before الإعمار is complete."
+      },
+      {
+        "token_indices": [
+          28,
+          29
+        ],
+        "anticipated_concept": "The explanation predicts واشنطن before the final subword طن appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        10,
+        11,
+        12
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        1,
+        3,
+        7,
+        10,
+        18,
+        22,
+        31
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          14,
+          18,
+          22,
+          28,
+          30,
+          31
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 28,
+        "hybrid_word": "Washington द्वारा",
+        "description": "English and Hindi"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Egypt",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          25
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Saudi",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Middle East",
+        "paragraph": "P1",
+        "token_indices": [
+          9,
+          12,
+          17
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Gulf",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          11
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Saudi",
+        "paragraph": "P3",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Gulf",
+        "paragraph": "P1",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Leban",
+        "paragraph": "P1",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Iraq",
+        "paragraph": "P1",
+        "token_indices": [
+          12,
+          18,
+          19,
+          22,
+          24
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Egypt",
+        "paragraph": "P2",
+        "token_indices": [
+          15,
+          25
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Leban",
+        "paragraph": "P2",
+        "token_indices": [
+          16,
+          25
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Middle East",
+        "paragraph": "P2",
+        "token_indices": [
+          17,
+          18,
+          20
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Iraq",
+        "paragraph": "P2",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Iraq",
+        "paragraph": "P3",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Soviet",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Muslim",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P3",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Western",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          10,
+          13,
+          16,
+          19,
+          21
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Eastern",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Western",
+        "paragraph": "P1",
+        "token_indices": [
+          18,
+          19
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Eastern",
+        "paragraph": "P2",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Western",
+        "paragraph": "P3",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "colonial",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          13
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "colonial",
+        "paragraph": "P3",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          22
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "colonial",
+        "paragraph": "P2",
+        "token_indices": [
+          10,
+          11
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P2",
+        "token_indices": [
+          12,
+          20,
+          24
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          17,
+          19
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P1",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P3",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "negative_tone": [
+      9,
+      12,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ]
+  }
+}

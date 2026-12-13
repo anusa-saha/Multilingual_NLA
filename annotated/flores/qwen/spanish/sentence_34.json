@@ -1,0 +1,287 @@
+{
+  "metadata": {
+    "target_sentence": "Desde el gobierno informaron que diecinueve de las personas heridas eran policías.",
+    "total_tokens": 20,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      5,
+      10,
+      11,
+      12
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      4,
+      9,
+      14,
+      16,
+      18
+    ],
+    "faithful_syntax_tokens": [
+      1,
+      2,
+      5,
+      10,
+      11,
+      12,
+      15
+    ],
+    "faithful_semantic_tokens": [],
+    "faithful_anticipatory_tokens": [
+      3,
+      6,
+      13,
+      17
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      7,
+      8
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      19
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      8,
+      15
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          3
+        ],
+        "anticipated_concept": "The completion of inform into informaron and the following reported clause."
+      },
+      {
+        "token_indices": [
+          6,
+          7
+        ],
+        "anticipated_concept": "A Spanish spelled-out number beginning with diec-."
+      },
+      {
+        "token_indices": [
+          13
+        ],
+        "anticipated_concept": "The completion of her into heridas."
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The completion of polic into policías."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        7,
+        8
+      ],
+      [
+        13
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        6,
+        8,
+        12,
+        17,
+        19
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 6,
+        "substituted_concept": "casos"
+      },
+      {
+        "token_idx": 12,
+        "substituted_concept": "detenidas"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "soldiers"
+      },
+      {
+        "token_idx": 19,
+        "substituted_concept": "muertos"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 14,
+        "actual_word": "heridas",
+        "synonym_used": "lesionadas"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Argentin",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          17,
+          19
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Colombia",
+        "paragraph": "P1",
+        "token_indices": [
+          9,
+          10,
+          12,
+          13,
+          14,
+          16,
+          18
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "school",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "schools",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "violence",
+        "paragraph": "P3",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "violence",
+        "paragraph": "P1",
+        "token_indices": [
+          19
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "negative_tone": [
+      9,
+      13,
+      14,
+      15,
+      18,
+      19
+    ]
+  }
+}

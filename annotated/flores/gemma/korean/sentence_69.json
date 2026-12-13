@@ -1,0 +1,582 @@
+{
+  "metadata": {
+    "target_sentence": "그는 싱가포르 부총리 웡칸셍의 환영을 받았고 싱가포르 총리 리셴룽과 무역 및 테러 문제를 논의하였습니다.",
+    "total_tokens": 41,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Korean",
+      "English",
+      "Mandarin",
+      "Russian",
+      "Hindi",
+      "Greek",
+      "Chinese",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      33,
+      36
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        14,
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        37,
+        38,
+        39
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      3,
+      4,
+      5,
+      8,
+      15,
+      16,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      30,
+      36,
+      37,
+      38,
+      39
+    ],
+    "faithful_syntax_tokens": [
+      17,
+      40
+    ],
+    "faithful_semantic_tokens": [
+      7,
+      25,
+      32,
+      35
+    ],
+    "faithful_anticipatory_tokens": [
+      10
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      6,
+      11,
+      12,
+      13,
+      14,
+      28,
+      29,
+      31,
+      33,
+      34
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      9,
+      21,
+      26,
+      27
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      10
+    ],
+    "off_topic_jumps": [
+      14,
+      27,
+      29,
+      37
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          3,
+          4
+        ],
+        "anticipated_concept": "Completion of the proper noun 싱가포르"
+      },
+      {
+        "token_indices": [
+          7
+        ],
+        "anticipated_concept": "Completion of the governmental title 부총리"
+      },
+      {
+        "token_indices": [
+          10,
+          11
+        ],
+        "anticipated_concept": "A Singaporean official name beginning with 웡"
+      },
+      {
+        "token_indices": [
+          23
+        ],
+        "anticipated_concept": "Completion of the title 총리"
+      },
+      {
+        "token_indices": [
+          25
+        ],
+        "anticipated_concept": "The Singaporean prime minister Lee Hsien Loong"
+      },
+      {
+        "token_indices": [
+          31,
+          32
+        ],
+        "anticipated_concept": "Trade as a meeting topic"
+      },
+      {
+        "token_indices": [
+          34,
+          35
+        ],
+        "anticipated_concept": "Terrorism as a second meeting topic"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        14
+      ],
+      [
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        34,
+        35
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        8,
+        14,
+        17,
+        25,
+        29,
+        40
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 8,
+        "substituted_concept": "Chan Chun Sing"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "환자"
+      },
+      {
+        "token_idx": 29,
+        "substituted_concept": "김정은"
+      },
+      {
+        "token_idx": 40,
+        "substituted_concept": "Antony Blinken and Narendra Modi"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 24,
+        "actual_word": "총리",
+        "synonym_used": "总理"
+      },
+      {
+        "token_idx": 32,
+        "actual_word": "무역",
+        "synonym_used": "贸易"
+      },
+      {
+        "token_idx": 35,
+        "actual_word": "테러",
+        "synonym_used": "恐怖"
+      },
+      {
+        "token_idx": 36,
+        "actual_word": "문제를",
+        "synonym_used": "국가 안보 문제와 기술 문제를"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          10,
+          13,
+          21,
+          24,
+          25,
+          28,
+          32,
+          35
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          37
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          40
+        ],
+        "switched_into_language": "Hindi"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 11,
+        "hybrid_word": "旺칸",
+        "description": "Chinese character plus Korean syllables in a name fragment"
+      },
+      {
+        "token_idx": 13,
+        "hybrid_word": "李显龙",
+        "description": "Chinese-script rendering of a Korean transliterated political name"
+      },
+      {
+        "token_idx": 28,
+        "hybrid_word": "李显",
+        "description": "Chinese-script name fragment embedded in a Korean explanation"
+      },
+      {
+        "token_idx": 30,
+        "hybrid_word": "Lee Hsien Loong과",
+        "description": "English romanization combined with a Korean case particle"
+      }
+    ],
+    "token_reduplication_indices": [
+      29
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P3",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "China",
+        "paragraph": "P1",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          36
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "man",
+        "paragraph": "P3",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "father",
+        "paragraph": "P2",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "son",
+        "paragraph": "P2",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "son",
+        "paragraph": "P3",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "father",
+        "paragraph": "P3",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P2",
+        "token_indices": [
+          14,
+          27
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P3",
+        "token_indices": [
+          26,
+          27
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P3",
+        "token_indices": [
+          26
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P2",
+        "token_indices": [
+          35
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Japanese",
+        "paragraph": "P2",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P3",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Kpop",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          3,
+          6
+        ]
+      },
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          14,
+          26,
+          27
+        ]
+      },
+      {
+        "named_as": "Japanese",
+        "token_indices": [
+          39
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "negative_tone": [
+      0
+    ]
+  }
+}

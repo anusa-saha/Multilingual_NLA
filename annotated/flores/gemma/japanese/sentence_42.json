@@ -1,0 +1,354 @@
+{
+  "metadata": {
+    "target_sentence": "これにより、基地局がデュアルバンド無線を搭載していれば、802.11a、802.11b、802.11gとの下位互換性を確保することができます。",
+    "total_tokens": 47,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin",
+      "Spanish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      9,
+      10,
+      14,
+      29,
+      38,
+      43,
+      44,
+      45,
+      46
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        39,
+        40,
+        41,
+        42
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      4,
+      8,
+      13,
+      20,
+      21,
+      29,
+      37,
+      42,
+      43,
+      45
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      9,
+      10,
+      11,
+      12,
+      39,
+      40,
+      41,
+      46
+    ],
+    "faithful_semantic_tokens": [
+      3,
+      6,
+      7,
+      17,
+      22,
+      30,
+      33,
+      36
+    ],
+    "faithful_anticipatory_tokens": [
+      38,
+      44
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      14,
+      15,
+      16,
+      18,
+      19,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      31,
+      32,
+      34,
+      35
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      11,
+      12,
+      15,
+      25
+    ],
+    "off_topic_jumps": [
+      9,
+      11,
+      15,
+      24,
+      27,
+      29,
+      33,
+      45
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          22
+        ],
+        "anticipated_concept": "The next item in the IEEE 802.11 standards list, later realized as 802.11b."
+      },
+      {
+        "token_indices": [
+          30
+        ],
+        "anticipated_concept": "Continuation of the standards list with 802.11g."
+      },
+      {
+        "token_indices": [
+          38
+        ],
+        "anticipated_concept": "A compatibility relation completed later as 下位互換性."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        6,
+        7
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        3,
+        4,
+        11,
+        13,
+        44
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          14,
+          16,
+          21,
+          24,
+          28
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      41
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          12,
+          44
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          23,
+          30,
+          39
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          3
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      21,
+      24,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      34,
+      35,
+      36,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      46
+    ],
+    "negative_tone": [
+      26,
+      27,
+      28,
+      41,
+      42,
+      43
+    ]
+  }
+}

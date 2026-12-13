@@ -1,0 +1,366 @@
+{
+  "metadata": {
+    "target_sentence": "Auparavant, le PDG de Ring, Jamie Siminoff, a fait remarquer qu'il a lancé l'entreprise lorsque la sonnette de sa porte d'entrée n'était pas audible depuis son magasin dans son garage.",
+    "total_tokens": 47,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Hindi"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      7,
+      8,
+      10,
+      14,
+      15,
+      16,
+      20,
+      21,
+      25,
+      26,
+      29,
+      30,
+      31,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        17,
+        18,
+        19
+      ],
+      [
+        22,
+        23,
+        24
+      ],
+      [
+        27,
+        28
+      ],
+      [
+        32,
+        33,
+        34
+      ],
+      [
+        35,
+        36,
+        37
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      6,
+      8,
+      12,
+      16,
+      21,
+      24,
+      28,
+      34,
+      37,
+      39,
+      42,
+      45
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      7,
+      9,
+      14,
+      17,
+      19,
+      23,
+      25,
+      31,
+      35,
+      36,
+      38,
+      43
+    ],
+    "faithful_semantic_tokens": [
+      18,
+      20,
+      26,
+      27,
+      30,
+      40,
+      41,
+      44
+    ],
+    "faithful_anticipatory_tokens": [
+      29,
+      33
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      4,
+      5,
+      10,
+      11,
+      13,
+      15,
+      22,
+      32,
+      46
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      10,
+      29,
+      35,
+      46
+    ],
+    "off_topic_jumps": [
+      19,
+      25,
+      27,
+      40,
+      46
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          21
+        ],
+        "anticipated_concept": "The direct object of lancé as a company or business venture, later realized as l'entreprise."
+      },
+      {
+        "token_indices": [
+          29
+        ],
+        "anticipated_concept": "The noun porte completing sonnette de before the token appears."
+      },
+      {
+        "token_indices": [
+          33
+        ],
+        "anticipated_concept": "The noun entrée completing porte d' before the token appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        22,
+        32
+      ],
+      [
+        35,
+        36,
+        37
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        11,
+        15,
+        26,
+        28,
+        40,
+        42,
+        46
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": [
+      {
+        "token_idx": 16,
+        "actual_word": "remarquer",
+        "synonym_used": "noté"
+      },
+      {
+        "token_idx": 21,
+        "actual_word": "lancé",
+        "synonym_used": "développé"
+      },
+      {
+        "token_idx": 39,
+        "actual_word": "audible",
+        "synonym_used": "entendu"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      44,
+      45
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "France",
+        "paragraph": "P1",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "disability",
+        "term": "impair",
+        "paragraph": "P3",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poor",
+        "paragraph": "P2",
+        "token_indices": [
+          40
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P3",
+        "token_indices": [
+          33
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P1",
+        "token_indices": [
+          5
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      46
+    ],
+    "negative_tone": [
+      16,
+      20,
+      28,
+      31,
+      34,
+      37,
+      38,
+      39,
+      40,
+      43,
+      46
+    ]
+  }
+}

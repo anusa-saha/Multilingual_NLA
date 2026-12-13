@@ -1,0 +1,777 @@
+{
+  "metadata": {
+    "target_sentence": "Como consejero de seguridad nacional, asistió a Carter en el manejo diplomático de asuntos internacionales, como los Acuerdos de Camp David de 1978, la normalización de las relaciones entre Estados Unidos y China a fines de la década de 1970, la Revolución iraní de 1979, la que llevó a una crisis de rehenes en Irán, y la invasión soviética en Afganistán, en 1979.",
+    "total_tokens": 100,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English",
+      "French",
+      "Persian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      21,
+      22,
+      26,
+      27,
+      28,
+      29,
+      36,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      59,
+      60,
+      63,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      79,
+      83,
+      84,
+      89,
+      93
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        31,
+        32,
+        33,
+        34
+      ],
+      [
+        37,
+        38
+      ],
+      [
+        54,
+        55,
+        56,
+        57
+      ],
+      [
+        61,
+        62
+      ],
+      [
+        65,
+        66,
+        67,
+        68
+      ],
+      [
+        77,
+        78
+      ],
+      [
+        80,
+        81
+      ],
+      [
+        85,
+        86
+      ],
+      [
+        87,
+        88
+      ],
+      [
+        90,
+        91
+      ],
+      [
+        95,
+        96,
+        97,
+        98
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      9,
+      11,
+      16,
+      19,
+      25,
+      28,
+      34,
+      38,
+      46,
+      57,
+      62,
+      68,
+      78,
+      81,
+      88,
+      91,
+      98
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      4,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      17,
+      18,
+      20,
+      21,
+      22,
+      26,
+      29,
+      30,
+      35,
+      36,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      58,
+      59,
+      63,
+      64,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      79,
+      80,
+      82,
+      83,
+      84,
+      86,
+      89,
+      92,
+      93,
+      94,
+      97
+    ],
+    "faithful_semantic_tokens": [
+      5,
+      6,
+      14,
+      23,
+      24,
+      27,
+      31,
+      32,
+      33,
+      37,
+      54,
+      55,
+      56,
+      60,
+      61,
+      65,
+      66,
+      67,
+      77,
+      87,
+      90,
+      95,
+      96
+    ],
+    "faithful_anticipatory_tokens": [
+      45,
+      85
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      53,
+      99
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      6,
+      7,
+      52,
+      85
+    ],
+    "off_topic_jumps": [
+      44,
+      51,
+      84,
+      92,
+      99
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          23,
+          24
+        ],
+        "anticipated_concept": "The proper-name completion `Acuerdos de Camp David` is anticipated before the title is complete."
+      },
+      {
+        "token_indices": [
+          27
+        ],
+        "anticipated_concept": "The model predicts `David` after the prefix `Camp`."
+      },
+      {
+        "token_indices": [
+          32,
+          33
+        ],
+        "anticipated_concept": "The model anticipates the year `1978` from the partial date."
+      },
+      {
+        "token_indices": [
+          45
+        ],
+        "anticipated_concept": "The model anticipates `China` after `Estados Unidos y`."
+      },
+      {
+        "token_indices": [
+          60,
+          61
+        ],
+        "anticipated_concept": "The model anticipates the Iranian Revolution before `iraní` is complete."
+      },
+      {
+        "token_indices": [
+          77
+        ],
+        "anticipated_concept": "The model anticipates the hostage-related completion of `rehenes`."
+      },
+      {
+        "token_indices": [
+          85,
+          87,
+          90
+        ],
+        "anticipated_concept": "The model anticipates the Soviet invasion of Afghanistan across several incomplete words."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 57,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 68,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 78,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 81,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 86,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 88,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 91,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 98,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        31,
+        32,
+        33
+      ],
+      [
+        61,
+        62
+      ],
+      [
+        69,
+        70,
+        71,
+        72
+      ],
+      [
+        87,
+        88,
+        89,
+        90
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        9,
+        12,
+        20,
+        30,
+        46,
+        54,
+        64,
+        99
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "cybersecurity"
+      },
+      {
+        "token_idx": 12,
+        "substituted_concept": "Reagan"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "Gerald Ford"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "Brzezinski"
+      },
+      {
+        "token_idx": 46,
+        "substituted_concept": "Nixon"
+      },
+      {
+        "token_idx": 99,
+        "substituted_concept": "Henry Kissinger"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 8,
+        "actual_word": "asist",
+        "synonym_used": "ayudado"
+      },
+      {
+        "token_idx": 14,
+        "actual_word": "manejo",
+        "synonym_used": "gestión"
+      },
+      {
+        "token_idx": 75,
+        "actual_word": "crisis",
+        "synonym_used": "hostage crisis"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          53
+        ],
+        "switched_into_language": "French"
+      },
+      {
+        "token_indices": [
+          67
+        ],
+        "switched_into_language": "Persian"
+      },
+      {
+        "token_indices": [
+          30,
+          31,
+          32,
+          33,
+          34,
+          55,
+          56,
+          57,
+          66,
+          67,
+          87,
+          89,
+          96,
+          97
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 67,
+        "hybrid_word": "بازتاب جهانی از انقلاب ایران، از جمله انقلاب اسلامی 197",
+        "description": "Persian script mixed with Arabic-derived vocabulary and Latin digits"
+      }
+    ],
+    "token_reduplication_indices": [
+      19,
+      25,
+      38,
+      48,
+      51,
+      57,
+      68,
+      75,
+      81,
+      88,
+      98
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Latin Americ",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Mexic",
+        "paragraph": "P1",
+        "token_indices": [
+          95
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P2",
+        "token_indices": [
+          12,
+          29
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P1",
+        "token_indices": [
+          14,
+          18
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "United States",
+        "paragraph": "P1",
+        "token_indices": [
+          19,
+          43,
+          49,
+          51,
+          83,
+          84
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P1",
+        "token_indices": [
+          25,
+          27,
+          32
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Egypt",
+        "paragraph": "P3",
+        "token_indices": [
+          26,
+          29
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Egypt",
+        "paragraph": "P1",
+        "token_indices": [
+          38,
+          39,
+          42
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Egypt",
+        "paragraph": "P2",
+        "token_indices": [
+          38,
+          39,
+          40,
+          42
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "United States",
+        "paragraph": "P2",
+        "token_indices": [
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Taiwan",
+        "paragraph": "P2",
+        "token_indices": [
+          56
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P2",
+        "token_indices": [
+          85
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Islam",
+        "paragraph": "P3",
+        "token_indices": [
+          61,
+          80
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          8,
+          47
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Eastern",
+        "paragraph": "P2",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P2",
+        "token_indices": [
+          85
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Russian",
+        "token_indices": [
+          85
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      28,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      48,
+      49,
+      51,
+      53,
+      54,
+      55,
+      56,
+      58,
+      59,
+      64,
+      65,
+      66,
+      67,
+      69,
+      70,
+      72,
+      74,
+      76,
+      79,
+      80,
+      83,
+      85,
+      86,
+      87,
+      90,
+      94,
+      95,
+      96,
+      99
+    ],
+    "negative_tone": [
+      2,
+      6,
+      12,
+      14,
+      17,
+      23,
+      44,
+      60,
+      61,
+      62,
+      66,
+      67,
+      68,
+      69,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      85,
+      87,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      96,
+      98
+    ]
+  }
+}

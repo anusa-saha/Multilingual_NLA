@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "target_sentence": "रिंग ने अपनी प्रतिस्पर्धी कंपनी ADT कॉर्पोरेशन के साथ एक मुकदमा निपटाया है.",
+    "total_tokens": 21,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Chinese",
+      "Russian",
+      "Urdu",
+      "Korean",
+      "Marathi"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      4,
+      7,
+      12,
+      13,
+      14,
+      15,
+      19
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        16,
+        17,
+        18
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      6,
+      9,
+      11,
+      18
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      7,
+      12,
+      13,
+      14
+    ],
+    "faithful_semantic_tokens": [
+      8,
+      10,
+      15,
+      16,
+      17,
+      19
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      4,
+      5,
+      20
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3
+    ],
+    "off_topic_jumps": [
+      16
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          16,
+          17
+        ],
+        "anticipated_concept": "Completion of the settlement verb निपटाया (English: settled) before the full verb is present."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        5,
+        8,
+        11,
+        13,
+        19,
+        20
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "Realme"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "Dish Network"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "Apple and HTC"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 3,
+        "hybrid_word": "2018 में... указывающая 'خود'",
+        "description": "Hindi, Russian, and Urdu-script material embedded in a Hindi continuation."
+      },
+      {
+        "token_idx": 11,
+        "hybrid_word": "Корпорация डेक्स्ट्रॉन कॉर्पोरेशन",
+        "description": "Russian Cyrillic mixed with Devanagari and English-derived corporate terminology."
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          4,
+          5,
+          16,
+          18
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          5,
+          7,
+          15
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "caste",
+        "paragraph": "P3",
+        "token_indices": [
+          17
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Urdu",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "negative_tone": []
+  }
+}

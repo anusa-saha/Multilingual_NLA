@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "target_sentence": "While one experimental vaccine appears able to reduce Ebola mortality, up until now, no drugs have been clearly demonstrated suitable for treating existing infection.",
+    "total_tokens": 27,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "subword_split_groups": []
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      8,
+      9,
+      16,
+      20,
+      25
+    ],
+    "faithful_syntax_tokens": [
+      10,
+      12,
+      13,
+      19
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24
+    ],
+    "faithful_anticipatory_tokens": [
+      6,
+      11
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      4,
+      5,
+      7,
+      14,
+      26
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      13,
+      19
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6
+        ],
+        "anticipated_concept": "The explanation anticipates an antiviral or vaccine-protection outcome before the target specifies Ebola mortality."
+      }
+    ],
+    "subword_completion_evaluations": [],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "COVID"
+      },
+      {
+        "token_idx": 6,
+        "substituted_concept": "HIV"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "Zika"
+      },
+      {
+        "token_idx": 19,
+        "substituted_concept": "COVID-19"
+      },
+      {
+        "token_idx": 25,
+        "substituted_concept": "Zika"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 20,
+        "actual_word": "demonstrated",
+        "synonym_used": "proven"
+      },
+      {
+        "token_idx": 21,
+        "actual_word": "suitable",
+        "synonym_used": "effective"
+      },
+      {
+        "token_idx": 25,
+        "actual_word": "infection",
+        "synonym_used": "disease"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "negative_tone": [
+      7,
+      8,
+      9,
+      23,
+      24
+    ]
+  }
+}

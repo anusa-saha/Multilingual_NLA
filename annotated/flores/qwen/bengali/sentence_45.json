@@ -1,0 +1,1435 @@
+{
+  "metadata": {
+    "target_sentence": "\"মন্তব্যের জন্য জিজ্ঞাসা করা হলে, মিলার বলেন, \"\"শুনানি চলাকালীন সময়ে মাইক অনেক কথা বলে... আমি প্রস্তুত হচ্ছিলাম তাই সে কি বলছে তা আমি শুনতে পাচ্ছিলাম না\"\"।\"",
+    "total_tokens": 157,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Mandarin",
+      "Japanese",
+      "Russian",
+      "Gujarati",
+      "Chinese",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      [
+        24,
+        25,
+        26,
+        27
+      ],
+      [
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      [
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      [
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      [
+        80,
+        81,
+        82,
+        83
+      ],
+      [
+        84,
+        85,
+        86,
+        87
+      ],
+      [
+        89,
+        90,
+        91,
+        92
+      ],
+      [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ],
+      [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      [
+        112,
+        113,
+        114,
+        115
+      ],
+      [
+        116,
+        117,
+        118
+      ],
+      [
+        119,
+        120,
+        121
+      ],
+      [
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      [
+        127,
+        128,
+        129
+      ],
+      [
+        130,
+        131,
+        132,
+        133
+      ],
+      [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150
+      ],
+      [
+        151,
+        152,
+        153
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      7,
+      9,
+      14,
+      23,
+      27,
+      31,
+      38,
+      43,
+      52,
+      62,
+      69,
+      74,
+      79,
+      83,
+      87,
+      102,
+      111,
+      121,
+      126,
+      129,
+      133,
+      140,
+      150,
+      153
+    ],
+    "faithful_syntax_tokens": [
+      32,
+      44,
+      45,
+      88,
+      154,
+      155
+    ],
+    "faithful_semantic_tokens": [
+      48
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      42,
+      46,
+      47,
+      49,
+      50,
+      51,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      70,
+      71,
+      72,
+      73,
+      75,
+      76,
+      77,
+      78,
+      80,
+      81,
+      82,
+      84,
+      85,
+      86,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      122,
+      123,
+      124,
+      125,
+      127,
+      128,
+      130,
+      131,
+      132,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      151,
+      152,
+      156
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3,
+      4,
+      9,
+      18,
+      22,
+      25,
+      27,
+      29,
+      38,
+      47,
+      49,
+      57,
+      61,
+      105,
+      106,
+      108,
+      147
+    ],
+    "off_topic_jumps": [
+      10,
+      15,
+      39,
+      54,
+      57,
+      63,
+      65,
+      73,
+      77,
+      82,
+      84,
+      87,
+      89,
+      95,
+      104,
+      108,
+      113,
+      118,
+      121,
+      124,
+      126,
+      128,
+      130,
+      132,
+      139,
+      144,
+      147,
+      149,
+      152,
+      154
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          31,
+          43
+        ],
+        "anticipated_concept": "A conditional reporting clause followed by Miller's attribution"
+      },
+      {
+        "token_indices": [
+          48,
+          52
+        ],
+        "anticipated_concept": "A quotation about hearing or listening"
+      },
+      {
+        "token_indices": [
+          74,
+          79
+        ],
+        "anticipated_concept": "A microphone producing substantial speech or sound"
+      },
+      {
+        "token_indices": [
+          102,
+          111
+        ],
+        "anticipated_concept": "The speaker preparing while the quoted event continues"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 52,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 69,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 74,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 79,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 83,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 87,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 92,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 102,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 111,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 115,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 118,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 121,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 126,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 129,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 133,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 140,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 150,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 153,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        7
+      ],
+      [
+        11,
+        23
+      ],
+      [
+        46,
+        52
+      ],
+      [
+        91,
+        111
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        35,
+        39,
+        59,
+        78,
+        98,
+        109,
+        132,
+        148
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 35,
+        "substituted_concept": "celebrity or politician"
+      },
+      {
+        "token_idx": 59,
+        "substituted_concept": "literary or cultural event"
+      },
+      {
+        "token_idx": 78,
+        "substituted_concept": "film or sports broadcast"
+      },
+      {
+        "token_idx": 98,
+        "substituted_concept": "character or performer"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 52,
+        "actual_word": "শুনানি",
+        "synonym_used": "hearing or listening"
+      },
+      {
+        "token_idx": 74,
+        "actual_word": "মাইক",
+        "synonym_used": "microphone"
+      },
+      {
+        "token_idx": 83,
+        "actual_word": "কথা",
+        "synonym_used": "speech or words"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          2,
+          4,
+          6,
+          8,
+          19,
+          35,
+          48,
+          59,
+          66,
+          78,
+          98,
+          109,
+          132,
+          137,
+          148
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          59,
+          68,
+          132
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          74
+        ],
+        "switched_into_language": "Japanese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 74,
+        "hybrid_word": "মাইক ... マイク",
+        "description": "Bengali context combined with Japanese script"
+      },
+      {
+        "token_idx": 79,
+        "hybrid_word": "много",
+        "description": "Bengali explanation containing a Cyrillic Russian fragment"
+      },
+      {
+        "token_idx": 108,
+        "hybrid_word": "થিসি�",
+        "description": "Gujarati, Bengali, and malformed-byte fragments"
+      },
+      {
+        "token_idx": 60,
+        "hybrid_word": "ৢ৬০২",
+        "description": "Malformed Bengali-script and numeric artifact"
+      }
+    ],
+    "token_reduplication_indices": [
+      112,
+      117,
+      151
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          7,
+          10,
+          28,
+          31,
+          32,
+          34,
+          44,
+          45,
+          60,
+          154,
+          156
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          18,
+          60,
+          61,
+          106
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          28,
+          90
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          60,
+          106
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          26,
+          29,
+          30,
+          31,
+          35,
+          36,
+          37,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          21,
+          22,
+          37,
+          57
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          47,
+          50,
+          54,
+          68,
+          77,
+          81,
+          87,
+          99,
+          105,
+          107,
+          108,
+          109,
+          110,
+          113,
+          114,
+          125,
+          136,
+          137,
+          138,
+          139,
+          145,
+          147,
+          148,
+          154
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          63,
+          75,
+          88,
+          89
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "sacred",
+        "paragraph": "P2",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          51,
+          52,
+          53,
+          56,
+          139,
+          140,
+          150
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Quran",
+        "paragraph": "P1",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Jesus",
+        "paragraph": "P2",
+        "token_indices": [
+          86,
+          124
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P1",
+        "token_indices": [
+          61
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          63,
+          75,
+          88,
+          89
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          21,
+          28,
+          39,
+          40,
+          41,
+          43,
+          46,
+          59,
+          61,
+          62,
+          65,
+          66,
+          69,
+          72,
+          75,
+          76,
+          80,
+          88,
+          89,
+          90,
+          94,
+          95,
+          102,
+          103,
+          104,
+          105,
+          107,
+          108,
+          111,
+          112,
+          115,
+          116,
+          117,
+          129,
+          130,
+          131,
+          132,
+          133,
+          139,
+          142,
+          143,
+          144,
+          146,
+          151,
+          152
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          47,
+          50,
+          54,
+          68,
+          77,
+          81,
+          87,
+          99,
+          105,
+          107,
+          108,
+          109,
+          110,
+          113,
+          114,
+          125,
+          136,
+          137,
+          138,
+          139,
+          145,
+          147,
+          148,
+          154
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "film industry",
+        "paragraph": "P1",
+        "token_indices": [
+          48,
+          50,
+          78,
+          96,
+          125
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P2",
+        "token_indices": [
+          64
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Tamil",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          2,
+          4,
+          8,
+          12,
+          13,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          26,
+          29,
+          30,
+          31,
+          37,
+          42,
+          49,
+          50,
+          52,
+          55,
+          56,
+          57,
+          58,
+          59,
+          67,
+          77,
+          87,
+          92,
+          93,
+          94,
+          98,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          113,
+          118,
+          123,
+          124,
+          125,
+          126,
+          128,
+          131,
+          132,
+          133,
+          134,
+          135,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          149,
+          150,
+          152,
+          153
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          6,
+          11,
+          19,
+          21,
+          26,
+          29,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          41,
+          45,
+          46,
+          49,
+          52,
+          54,
+          60,
+          62,
+          71,
+          74,
+          92,
+          93,
+          95,
+          97,
+          98,
+          100,
+          101,
+          103,
+          106,
+          107,
+          108,
+          109,
+          128,
+          144,
+          146,
+          147
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156
+    ],
+    "negative_tone": [
+      15,
+      42,
+      43,
+      51,
+      57,
+      58,
+      80,
+      154
+    ]
+  }
+}

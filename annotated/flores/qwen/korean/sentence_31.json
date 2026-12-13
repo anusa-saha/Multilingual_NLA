@@ -1,0 +1,882 @@
+{
+  "metadata": {
+    "target_sentence": "깃털의 구조는 비행 용이 아니라 체온 조절이나 과시용으로 쓰였음을 암시한다. 연구원들은 어린 공룡의 꼬리에서 나온 샘플을 조사하니 유아의 솜털이 아닌 성인 공룡의 깃털이라고 이야기하였다.",
+    "total_tokens": 76,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Korean",
+      "English",
+      "Japanese",
+      "Mandarin",
+      "Turkish",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      11,
+      63
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      [
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        33,
+        34,
+        35
+      ],
+      [
+        36,
+        37
+      ],
+      [
+        38,
+        39,
+        40
+      ],
+      [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      [
+        46,
+        47
+      ],
+      [
+        48,
+        49,
+        50,
+        51
+      ],
+      [
+        52,
+        53,
+        54,
+        55
+      ],
+      [
+        56,
+        57,
+        58
+      ],
+      [
+        59,
+        60,
+        61,
+        62
+      ],
+      [
+        64,
+        65
+      ],
+      [
+        66,
+        67,
+        68
+      ],
+      [
+        69,
+        70,
+        71,
+        72
+      ],
+      [
+        73,
+        74
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      11,
+      14,
+      15,
+      16,
+      21,
+      22,
+      27,
+      30,
+      31,
+      34,
+      35,
+      37,
+      39,
+      40,
+      43,
+      44,
+      45,
+      46,
+      47,
+      49,
+      50,
+      51,
+      53,
+      55,
+      57,
+      58,
+      61,
+      62,
+      63,
+      65,
+      66,
+      67,
+      68,
+      70,
+      71,
+      72,
+      73
+    ],
+    "faithful_syntax_tokens": [
+      17,
+      32,
+      74,
+      75
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      13,
+      18,
+      19,
+      20,
+      23,
+      26,
+      33,
+      64
+    ],
+    "faithful_anticipatory_tokens": [
+      38
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      8,
+      9,
+      12,
+      24,
+      25,
+      28,
+      29,
+      36,
+      41,
+      42,
+      48,
+      52,
+      54,
+      56,
+      59,
+      60,
+      69
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      60,
+      70
+    ],
+    "off_topic_jumps": [
+      2,
+      9,
+      13,
+      19,
+      22,
+      24,
+      28,
+      31,
+      46,
+      53,
+      60,
+      62,
+      69,
+      72
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6,
+          7
+        ],
+        "anticipated_concept": "Feather biology and flight-related function before the contrast is complete."
+      },
+      {
+        "token_indices": [
+          30,
+          31
+        ],
+        "anticipated_concept": "The implication predicate 암시한다 before the sentence boundary."
+      },
+      {
+        "token_indices": [
+          38,
+          39
+        ],
+        "anticipated_concept": "Dinosaur identity before 공룡 is complete."
+      },
+      {
+        "token_indices": [
+          57,
+          60,
+          61
+        ],
+        "anticipated_concept": "Infant fluff or hair before 유아의 솜털 is fully realized."
+      },
+      {
+        "token_indices": [
+          64,
+          65,
+          66,
+          67
+        ],
+        "anticipated_concept": "Adult dinosaur classification before 성인 공룡 is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 55,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 58,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 65,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 68,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 72,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 74,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        14,
+        15,
+        16
+      ],
+      [
+        64,
+        65,
+        66,
+        67
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        3,
+        8,
+        13,
+        15,
+        23,
+        24,
+        25,
+        34,
+        35,
+        41,
+        42,
+        56,
+        59,
+        60,
+        63,
+        69,
+        75
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 0,
+        "substituted_concept": "historical figures, farms, oceans, and numerical examples"
+      },
+      {
+        "token_idx": 3,
+        "substituted_concept": "과일의 구조"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "plant or food imagery"
+      },
+      {
+        "token_idx": 23,
+        "substituted_concept": "dog's tail"
+      },
+      {
+        "token_idx": 41,
+        "substituted_concept": "껍질"
+      },
+      {
+        "token_idx": 60,
+        "substituted_concept": "cat bedding and cotton-like material"
+      },
+      {
+        "token_idx": 75,
+        "substituted_concept": "bird skin and unrelated fossil findings"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 6,
+        "actual_word": "비",
+        "synonym_used": "bird"
+      },
+      {
+        "token_idx": 14,
+        "actual_word": "체온",
+        "synonym_used": "体温"
+      },
+      {
+        "token_idx": 21,
+        "actual_word": "과시용",
+        "synonym_used": "display or decorative purpose"
+      },
+      {
+        "token_idx": 39,
+        "actual_word": "공룡",
+        "synonym_used": "dinosaurs"
+      },
+      {
+        "token_idx": 61,
+        "actual_word": "솜털",
+        "synonym_used": "baby fur"
+      },
+      {
+        "token_idx": 71,
+        "actual_word": "깃털",
+        "synonym_used": "bird feathers"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          35
+        ],
+        "switched_into_language": "Turkish"
+      },
+      {
+        "token_indices": [
+          63
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          75
+        ],
+        "switched_into_language": "Turkish"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 10,
+        "hybrid_word": "항공이 용이로 비행이이",
+        "description": "Korean with malformed spacing and semantic recombination"
+      },
+      {
+        "token_idx": 14,
+        "hybrid_word": "体温",
+        "description": "Korean 체온 represented through shared Sino-CJK characters"
+      },
+      {
+        "token_idx": 34,
+        "hybrid_word": "연구원们的科学家们",
+        "description": "Korean, Mandarin, and Chinese grammatical morphology"
+      },
+      {
+        "token_idx": 39,
+        "hybrid_word": "드inosaur",
+        "description": "Korean syllabic material fused with English"
+      },
+      {
+        "token_idx": 47,
+        "hybrid_word": "出来的",
+        "description": "Mandarin characters embedded in a Korean explanation"
+      },
+      {
+        "token_idx": 61,
+        "hybrid_word": "고양이의 비듬 털",
+        "description": "Korean lexical hybridization around a mistaken animal analogy"
+      }
+    ],
+    "token_reduplication_indices": [
+      20,
+      32,
+      34,
+      73
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29,
+          30,
+          32,
+          33,
+          34,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P3",
+        "token_indices": [
+          2,
+          5,
+          8,
+          12,
+          15,
+          23,
+          28,
+          36,
+          40,
+          41,
+          43,
+          46,
+          48,
+          49,
+          51,
+          52,
+          54,
+          55,
+          56,
+          58,
+          59,
+          66,
+          68,
+          69,
+          70
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          12,
+          18,
+          28,
+          29,
+          48
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          39,
+          44,
+          57,
+          60,
+          62,
+          64,
+          65,
+          67,
+          68
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          64,
+          68
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P3",
+        "token_indices": [
+          64
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P2",
+        "token_indices": [
+          57
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Japanese",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Turkish",
+        "paragraph": "P1",
+        "token_indices": [
+          35,
+          75
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P3",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "mytholog",
+        "paragraph": "P2",
+        "token_indices": [
+          66
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Japanese",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          11,
+          12,
+          28,
+          30,
+          31,
+          35,
+          40,
+          44,
+          47,
+          54,
+          75
+        ]
+      },
+      {
+        "named_as": "Turkish",
+        "token_indices": [
+          35,
+          75
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          63
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "negative_tone": [
+      14,
+      16,
+      39
+    ]
+  }
+}

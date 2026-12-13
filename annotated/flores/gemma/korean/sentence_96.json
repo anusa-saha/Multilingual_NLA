@@ -1,0 +1,503 @@
+{
+  "metadata": {
+    "target_sentence": "당국은 이것이 현장에서 우라늄 연료를 보관하는 컨테이너가 파열되어 누출되고 있다는 것을 나타낸다고 추정한다.",
+    "total_tokens": 34,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Korean",
+      "English",
+      "Japanese",
+      "Mandarin",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      25,
+      26
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        19,
+        20,
+        21
+      ],
+      [
+        22,
+        23,
+        24
+      ],
+      [
+        27,
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      30,
+      31,
+      32
+    ],
+    "faithful_syntax_tokens": [
+      29,
+      33
+    ],
+    "faithful_semantic_tokens": [
+      8,
+      19,
+      27,
+      28
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      5,
+      7
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      2,
+      8,
+      13,
+      23,
+      32
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          15,
+          16
+        ],
+        "anticipated_concept": "The explanation anticipates the full technical noun 컨테이너 before its final subword arrives."
+      },
+      {
+        "token_indices": [
+          19,
+          20
+        ],
+        "anticipated_concept": "The model anticipates rupture or structural failure before 파열 is complete."
+      },
+      {
+        "token_indices": [
+          22,
+          23
+        ],
+        "anticipated_concept": "The model anticipates leakage before 누출 is completed."
+      },
+      {
+        "token_indices": [
+          30,
+          31
+        ],
+        "anticipated_concept": "The explanation correctly anticipates the completion of 추정."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        18,
+        25,
+        32
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 1,
+        "substituted_concept": "정부"
+      },
+      {
+        "token_idx": 6,
+        "substituted_concept": "문제"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "탱크"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "방사성 물질"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 17,
+        "actual_word": "컨테이너",
+        "synonym_used": "탱크"
+      },
+      {
+        "token_idx": 23,
+        "actual_word": "누출",
+        "synonym_used": "유출"
+      },
+      {
+        "token_idx": 20,
+        "actual_word": "파열",
+        "synonym_used": "파손"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          8,
+          9
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          10,
+          11
+        ],
+        "switched_into_language": "Mandarin and English"
+      },
+      {
+        "token_indices": [
+          33
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 9,
+        "hybrid_word": "ウランium",
+        "description": "Japanese script combined with English spelling"
+      },
+      {
+        "token_idx": 10,
+        "hybrid_word": "铀酸化燃料...또는放射性燃料",
+        "description": "Mandarin characters combined with Korean and Japanese-style material"
+      },
+      {
+        "token_idx": 11,
+        "hybrid_word": "fuel을",
+        "description": "English lexical material combined with a Korean particle"
+      }
+    ],
+    "token_reduplication_indices": [
+      2,
+      11,
+      25
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          20,
+          23,
+          24,
+          31
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P3",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          8,
+          10,
+          25,
+          29,
+          30,
+          33
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          8,
+          11
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P3",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P3",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P1",
+        "token_indices": [
+          8,
+          10,
+          29,
+          33
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P2",
+        "token_indices": [
+          8,
+          11
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P3",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P3",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          27,
+          29
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Russian",
+        "token_indices": [
+          8,
+          10,
+          11,
+          29,
+          30,
+          33
+        ]
+      },
+      {
+        "named_as": "Ukrainian",
+        "token_indices": [
+          8
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "negative_tone": [
+      0,
+      2,
+      5,
+      13,
+      25,
+      26,
+      30,
+      32,
+      33
+    ]
+  }
+}

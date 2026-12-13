@@ -1,0 +1,1316 @@
+{
+  "metadata": {
+    "target_sentence": "পূর্বে, রিং এর সিইও, জেমি সিমিনোফ মন্তব্য করেছিলেন যে প্রতিষ্ঠানটি শুরু হয়েছিল যখন তার গ্যারেজের দোকান থেকে তাঁর ডোরবেল শোনা যেত না।",
+    "total_tokens": 141,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Urdu",
+      "Mandarin",
+      "Chinese",
+      "Japanese",
+      "Korean",
+      "Arabic",
+      "Persian",
+      "Sinhala",
+      "Assamese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      [
+        52,
+        53,
+        54
+      ],
+      [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      [
+        84,
+        85,
+        86,
+        87
+      ],
+      [
+        88,
+        89,
+        90,
+        91
+      ],
+      [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      [
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      [
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      [
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132
+      ],
+      [
+        133,
+        134,
+        135,
+        136
+      ],
+      [
+        137,
+        138,
+        139
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      5,
+      6,
+      11,
+      19,
+      25,
+      42,
+      51,
+      54,
+      71,
+      74,
+      83,
+      91,
+      98,
+      99,
+      108,
+      111,
+      126,
+      132,
+      139
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      20,
+      45,
+      46,
+      48,
+      49,
+      50,
+      53,
+      85,
+      86,
+      87,
+      88,
+      90,
+      92,
+      94,
+      100,
+      101,
+      109,
+      110,
+      112,
+      113,
+      117,
+      118,
+      119,
+      127,
+      131,
+      133,
+      135,
+      136,
+      137,
+      140
+    ],
+    "faithful_semantic_tokens": [
+      63,
+      79
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      43,
+      44,
+      47,
+      52,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      72,
+      73,
+      75,
+      76,
+      77,
+      78,
+      80,
+      81,
+      82,
+      84,
+      89,
+      93,
+      95,
+      96,
+      97,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      114,
+      115,
+      116,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      128,
+      129,
+      130,
+      134,
+      138
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      86,
+      104,
+      121,
+      133
+    ],
+    "off_topic_jumps": [
+      8,
+      13,
+      15,
+      20,
+      23,
+      25,
+      28,
+      32,
+      34,
+      39,
+      49,
+      56,
+      65,
+      70,
+      73,
+      79,
+      82,
+      86,
+      90,
+      92,
+      95,
+      98,
+      100,
+      104,
+      110,
+      116,
+      123
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          42,
+          51
+        ],
+        "anticipated_concept": "A reported statement by the CEO"
+      },
+      {
+        "token_indices": [
+          74,
+          83
+        ],
+        "anticipated_concept": "The institution had started or been founded"
+      },
+      {
+        "token_indices": [
+          98,
+          99
+        ],
+        "anticipated_concept": "The CEO's garage"
+      },
+      {
+        "token_indices": [
+          126,
+          132
+        ],
+        "anticipated_concept": "A doorbell sound that was heard or not heard"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 67,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 74,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 83,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 87,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 91,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 101,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 108,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 113,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 118,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 126,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 132,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 136,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 139,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        11,
+        18
+      ],
+      [
+        24,
+        34
+      ],
+      [
+        98,
+        108
+      ],
+      [
+        123,
+        126
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        8,
+        16,
+        22,
+        34,
+        62,
+        98,
+        126
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 11,
+        "substituted_concept": "boxing ring or sports ring"
+      },
+      {
+        "token_idx": 19,
+        "substituted_concept": "COO or departing executive"
+      },
+      {
+        "token_idx": 34,
+        "substituted_concept": "Russian or Indian executive surname"
+      },
+      {
+        "token_idx": 98,
+        "substituted_concept": "car garage or automotive inventory"
+      },
+      {
+        "token_idx": 108,
+        "substituted_concept": "market shop or retail stall"
+      },
+      {
+        "token_idx": 126,
+        "substituted_concept": "vehicle model or car ownership"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 108,
+        "actual_word": "দোকান",
+        "synonym_used": "shop"
+      },
+      {
+        "token_idx": 126,
+        "actual_word": "ডোরবেল",
+        "synonym_used": "doorbell"
+      },
+      {
+        "token_idx": 139,
+        "actual_word": "শোনা যেত না",
+        "synonym_used": "could not be heard"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          16,
+          18,
+          22,
+          24,
+          25,
+          27,
+          33,
+          36,
+          45,
+          61,
+          62,
+          71,
+          72,
+          79,
+          83,
+          86,
+          89,
+          91,
+          95
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          29,
+          34,
+          90,
+          100,
+          113
+        ],
+        "switched_into_language": "Mandarin or Chinese"
+      },
+      {
+        "token_indices": [
+          125
+        ],
+        "switched_into_language": "Arabic and Persian"
+      },
+      {
+        "token_indices": [
+          126
+        ],
+        "switched_into_language": "Korean"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 59,
+        "hybrid_word": "পrat",
+        "description": "Bengali and Latin-script English"
+      },
+      {
+        "token_idx": 98,
+        "hybrid_word": "ガレ",
+        "description": "Japanese script embedded in a Bengali garage sequence"
+      },
+      {
+        "token_idx": 100,
+        "hybrid_word": "গarageje",
+        "description": "Bengali and Latin-script English with malformed transliteration"
+      },
+      {
+        "token_idx": 125,
+        "hybrid_word": "ب eve",
+        "description": "Perso-Arabic script, Latin English, and Bengali context"
+      },
+      {
+        "token_idx": 126,
+        "hybrid_word": "볼델",
+        "description": "Korean script embedded in an automotive interpretation"
+      }
+    ],
+    "token_reduplication_indices": [
+      37,
+      38,
+      89,
+      133
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          4,
+          9,
+          12,
+          13,
+          14,
+          15,
+          32,
+          55,
+          65,
+          67,
+          68,
+          69,
+          102,
+          127,
+          132,
+          140
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          6,
+          8,
+          15,
+          66,
+          102
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          112
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          2,
+          9,
+          17,
+          70,
+          73
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          6,
+          11,
+          13,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          74,
+          75,
+          76,
+          77,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          93,
+          94,
+          95,
+          96,
+          98,
+          99,
+          100,
+          101,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          113,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          17,
+          53,
+          72,
+          75,
+          83,
+          103,
+          129,
+          135,
+          138
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          33
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          37,
+          40,
+          41,
+          51
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          54,
+          90,
+          106,
+          114,
+          139
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          110
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          40
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "farmer",
+        "paragraph": "P2",
+        "token_indices": [
+          103,
+          104,
+          108
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "market stall",
+        "paragraph": "P2",
+        "token_indices": [
+          106
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "farmer",
+        "paragraph": "P1",
+        "token_indices": [
+          118
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P2",
+        "token_indices": [
+          41
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          54,
+          90,
+          106,
+          114,
+          139
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "legend",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          108
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          12,
+          13,
+          15,
+          16,
+          18,
+          32,
+          35,
+          37,
+          39,
+          42,
+          45,
+          46,
+          48,
+          49,
+          50,
+          51,
+          54,
+          57,
+          60,
+          62,
+          63,
+          85,
+          94,
+          110,
+          111,
+          116,
+          119,
+          132,
+          137,
+          138
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          17,
+          53,
+          72,
+          75,
+          83,
+          103,
+          129,
+          135,
+          138
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "film industry",
+        "paragraph": "P1",
+        "token_indices": [
+          53,
+          61,
+          129
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          8,
+          11,
+          13,
+          16,
+          17,
+          30,
+          47,
+          48,
+          49,
+          50,
+          64,
+          76,
+          77,
+          80,
+          81,
+          82,
+          95,
+          100,
+          103,
+          104,
+          105,
+          114,
+          115,
+          120,
+          128
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          16,
+          36,
+          40,
+          41,
+          42,
+          46,
+          61,
+          71,
+          86,
+          89,
+          103,
+          106,
+          107,
+          110,
+          131,
+          134,
+          135,
+          136
+        ]
+      },
+      {
+        "named_as": "Russian",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "named_as": "Urdu",
+        "token_indices": [
+          53
+        ]
+      },
+      {
+        "named_as": "Sanskrit",
+        "token_indices": [
+          62
+        ]
+      },
+      {
+        "named_as": "Sinhala",
+        "token_indices": [
+          63
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          125
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      3,
+      4,
+      8,
+      9,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "negative_tone": [
+      9,
+      19,
+      23,
+      26,
+      27,
+      28,
+      33,
+      34,
+      49,
+      88,
+      97,
+      105,
+      109
+    ]
+  }
+}

@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "target_sentence": "歴史家たちは、過去のFBIの方針が、解決しやすい事件、特に盗難車事件にリソースを集中させ、FBIの成功率を上げることを目的としていると批判しています。",
+    "total_tokens": 47,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin",
+      "Korean",
+      "Vietnamese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      7,
+      18,
+      20,
+      24,
+      30,
+      36,
+      41,
+      46
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        26,
+        27,
+        28
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        38,
+        39
+      ],
+      [
+        42,
+        43
+      ],
+      [
+        44,
+        45
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      10,
+      15,
+      18,
+      23,
+      28,
+      36,
+      45,
+      46
+    ],
+    "faithful_syntax_tokens": [
+      6,
+      8,
+      13,
+      16,
+      19,
+      25,
+      29,
+      32,
+      35,
+      37,
+      40,
+      42
+    ],
+    "faithful_semantic_tokens": [
+      17,
+      20,
+      21,
+      24,
+      30,
+      38,
+      41,
+      44
+    ],
+    "faithful_anticipatory_tokens": [
+      26
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14,
+      22,
+      27,
+      31,
+      33,
+      34,
+      39,
+      43
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      15,
+      21
+    ],
+    "off_topic_jumps": [
+      21,
+      43
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The model anticipates easy-to-solve cases before the noun 事件 is complete."
+      },
+      {
+        "token_indices": [
+          26,
+          27
+        ],
+        "anticipated_concept": "The model anticipates resource allocation before リソース is completed."
+      },
+      {
+        "token_indices": [
+          30,
+          36,
+          38
+        ],
+        "anticipated_concept": "The model anticipates concentration of resources and an increased FBI success rate before the purpose clause is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        4,
+        5
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        21,
+        22
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        13,
+        18,
+        25,
+        34,
+        43
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 13,
+        "substituted_concept": "彼"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "重大な事件"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "盗窃"
+      },
+      {
+        "token_idx": 34,
+        "substituted_concept": "調査活動"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 18,
+        "actual_word": "事件",
+        "synonym_used": "crime cases"
+      },
+      {
+        "token_idx": 28,
+        "actual_word": "リソース",
+        "synonym_used": "資金"
+      },
+      {
+        "token_idx": 36,
+        "actual_word": "成功率",
+        "synonym_used": "効率"
+      },
+      {
+        "token_idx": 44,
+        "actual_word": "批判",
+        "synonym_used": "critique"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          14,
+          22,
+          29,
+          31,
+          33,
+          34,
+          41,
+          43
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          17,
+          26,
+          27,
+          28,
+          30,
+          36,
+          38,
+          44,
+          45
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          31,
+          42
+        ],
+        "switched_into_language": "Vietnamese"
+      },
+      {
+        "token_indices": [
+          26
+        ],
+        "switched_into_language": "Korean"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 14,
+        "hybrid_word": "ブロムズベリーの研究者 fragmented claimsは、",
+        "description": "Japanese, English, and punctuation hybrid"
+      },
+      {
+        "token_idx": 29,
+        "hybrid_word": "some政界者が公共問題に資源を振り分けるとき、 abduction",
+        "description": "English, Japanese, and English lexical insertion"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "集中させlegateしかして",
+        "description": "Japanese and English morphological hybrid"
+      }
+    ],
+    "token_reduplication_indices": [
+      31
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          15,
+          16,
+          18,
+          21,
+          22,
+          23,
+          25,
+          26,
+          29,
+          30,
+          31,
+          36,
+          37,
+          38,
+          40,
+          41,
+          42,
+          44,
+          46
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P3",
+        "token_indices": [
+          4,
+          6,
+          8,
+          13,
+          26,
+          27,
+          35,
+          43
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P2",
+        "token_indices": [
+          14,
+          20
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P1",
+        "token_indices": [
+          20,
+          33
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P3",
+        "token_indices": [
+          33
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          14
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P3",
+        "token_indices": [
+          14,
+          21
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P1",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "German",
+        "paragraph": "P1",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P1",
+        "token_indices": [
+          27,
+          28
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P2",
+        "token_indices": [
+          28
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P3",
+        "token_indices": [
+          28
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          41,
+          45,
+          46
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "anime",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          12,
+          28,
+          43,
+          44,
+          45,
+          46
+        ]
+      },
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "named_as": "German",
+        "token_indices": [
+          39
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      6,
+      8,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      42,
+      43,
+      44,
+      46
+    ],
+    "negative_tone": [
+      4,
+      5,
+      16,
+      26,
+      27,
+      28,
+      34,
+      43
+    ]
+  }
+}

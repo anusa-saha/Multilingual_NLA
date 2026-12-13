@@ -1,0 +1,1046 @@
+{
+  "metadata": {
+    "target_sentence": "தற்போதைய சட்ட மன்ற மேலவை உறுப்பினர் மற்றும் அர்ஜெண்டினா ஜனாதிபதியின் மனைவியான கிரிஸ்டினா ஃபெர்னாண்டெஸ் டீ கிர்ச்னெர் தன் ஜனாதிபதி பதவியிற்கான வேட்பாளர் நிலையை நேற்று மாலை, ப்யூனஸ் அயர்ஸிலிருந்து 50 கிலோமீட்டர் (31 மைல்கள்) தொலைவிலுள்ள லா ப்ளாடா என்ற நகரத்தில் அறிவித்தார்.",
+    "total_tokens": 91,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Tamil",
+      "English",
+      "Hindi",
+      "Spanish",
+      "Malayalam",
+      "Telugu",
+      "Chinese",
+      "Japanese",
+      "Korean",
+      "Arabic",
+      "Thai",
+      "Gujarati",
+      "Bengali",
+      "Greek"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      5,
+      9,
+      10,
+      34,
+      40,
+      54,
+      55,
+      81,
+      85
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        20,
+        21,
+        22
+      ],
+      [
+        23,
+        24,
+        25,
+        26
+      ],
+      [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        41,
+        42,
+        43,
+        44
+      ],
+      [
+        45,
+        46,
+        47,
+        48
+      ],
+      [
+        49,
+        50,
+        51
+      ],
+      [
+        52,
+        53
+      ],
+      [
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      [
+        62,
+        63,
+        64,
+        65
+      ],
+      [
+        67,
+        68
+      ],
+      [
+        69,
+        70,
+        71
+      ],
+      [
+        73,
+        74
+      ],
+      [
+        75,
+        76
+      ],
+      [
+        78,
+        79,
+        80
+      ],
+      [
+        82,
+        83,
+        84
+      ],
+      [
+        86,
+        87
+      ],
+      [
+        88,
+        89
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      3,
+      4,
+      5,
+      9,
+      10,
+      15,
+      17,
+      18,
+      26,
+      33,
+      40,
+      42,
+      44,
+      49,
+      51,
+      52,
+      53,
+      54,
+      55,
+      57,
+      67,
+      68,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      76,
+      78,
+      84,
+      85,
+      86,
+      88
+    ],
+    "faithful_syntax_tokens": [
+      8,
+      19,
+      56,
+      77,
+      87,
+      90
+    ],
+    "faithful_semantic_tokens": [
+      13,
+      22,
+      35,
+      39,
+      48,
+      65,
+      80,
+      81,
+      83,
+      89
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      6,
+      7,
+      11,
+      12,
+      14,
+      16,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      36,
+      37,
+      38,
+      41,
+      43,
+      45,
+      46,
+      47,
+      50,
+      60,
+      63,
+      66,
+      72,
+      82
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      21,
+      58,
+      59,
+      61,
+      62,
+      64,
+      79
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      4,
+      67
+    ],
+    "off_topic_jumps": [
+      10,
+      20,
+      41,
+      43,
+      45,
+      47,
+      59,
+      70,
+      72,
+      79,
+      86
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          13,
+          14
+        ],
+        "anticipated_concept": "The completion of `அர்ஜெண்டினா` as a country name"
+      },
+      {
+        "token_indices": [
+          17,
+          18
+        ],
+        "anticipated_concept": "The completion of `ஜனாதிபதி` and its possessive form"
+      },
+      {
+        "token_indices": [
+          35,
+          36
+        ],
+        "anticipated_concept": "The surname completion `கிர்ச்னெர்` after `டீ கி`"
+      },
+      {
+        "token_indices": [
+          57,
+          58,
+          59,
+          60,
+          61
+        ],
+        "anticipated_concept": "The location `ப்யூனஸ் அயர்ஸ்`"
+      },
+      {
+        "token_indices": [
+          81,
+          82,
+          83,
+          84
+        ],
+        "anticipated_concept": "The city name `லா ப்ளாடா`"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 48,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 61,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 65,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 68,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 71,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 74,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 76,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 80,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 84,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 87,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 89,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        13,
+        14,
+        15
+      ],
+      [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        10,
+        11,
+        12,
+        20,
+        21,
+        37,
+        41,
+        43,
+        45,
+        46,
+        58,
+        61,
+        69,
+        70,
+        86,
+        90
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 9,
+        "substituted_concept": "MLA or generic legislator instead of `மேலவை உறுப்பினர்`"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "generic wife or first lady instead of `மனைவி`"
+      },
+      {
+        "token_idx": 37,
+        "substituted_concept": "Hillary Clinton or another political figure instead of `கிர்ச்`"
+      },
+      {
+        "token_idx": 69,
+        "substituted_concept": "generic distance or travel location instead of `கிலோ`"
+      },
+      {
+        "token_idx": 86,
+        "substituted_concept": "Tamil Nadu city or rally venue instead of `லா ப்ளாடா என்ற நகர`"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 9,
+        "actual_word": "உறுப்பினர்",
+        "synonym_used": "MLA"
+      },
+      {
+        "token_idx": 20,
+        "actual_word": "மனை",
+        "synonym_used": "wife"
+      },
+      {
+        "token_idx": 51,
+        "actual_word": "வேட்பாளர்",
+        "synonym_used": "candidate"
+      },
+      {
+        "token_idx": 71,
+        "actual_word": "கிலோமீட்டர்",
+        "synonym_used": "kilometers"
+      },
+      {
+        "token_idx": 84,
+        "actual_word": "ப்ளாடா",
+        "synonym_used": "La Plata"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          11,
+          12,
+          17,
+          18,
+          41,
+          43,
+          44,
+          45
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          13,
+          14,
+          19,
+          22,
+          26,
+          33,
+          35,
+          39,
+          58,
+          59,
+          65
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          16,
+          28,
+          61,
+          90
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          16,
+          62,
+          64
+        ],
+        "switched_into_language": "Telugu"
+      },
+      {
+        "token_indices": [
+          16,
+          28,
+          59
+        ],
+        "switched_into_language": "Malayalam"
+      },
+      {
+        "token_indices": [
+          24,
+          27,
+          58
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          37,
+          38,
+          39
+        ],
+        "switched_into_language": "Arabic"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 16,
+        "hybrid_word": "ಅദ്ദേഹം అർജന്റീനയുടെ പ്രസിഡന്റ് ஜ",
+        "description": "Malayalam, Telugu, Tamil, and English-script transliteration mixed around an Argentine political phrase"
+      },
+      {
+        "token_idx": 28,
+        "hybrid_word": "Cristina 费尔南德斯 フェ",
+        "description": "English/Latin, Chinese, Japanese, and Tamil-script material in one name completion"
+      },
+      {
+        "token_idx": 61,
+        "hybrid_word": "布宜诺斯艾利斯",
+        "description": "Chinese-script rendering of `Buenos Aires` inside a Tamil token trace"
+      },
+      {
+        "token_idx": 64,
+        "hybrid_word": "ஹவானா, பௌர்லஸ",
+        "description": "Tamil, Telugu-like, and Latin American geographic associations mixed in one venue description"
+      }
+    ],
+    "token_reduplication_indices": [
+      21,
+      38,
+      59,
+      90
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          42,
+          44,
+          45,
+          46,
+          47,
+          49,
+          50,
+          51,
+          52,
+          54,
+          55,
+          69,
+          70,
+          78,
+          79,
+          86,
+          88
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          45,
+          47,
+          54,
+          69,
+          71,
+          75,
+          78
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          2,
+          46
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          10,
+          11,
+          12,
+          20,
+          41,
+          43,
+          45,
+          51,
+          52,
+          53,
+          55,
+          69,
+          70,
+          71,
+          75,
+          77,
+          79,
+          86
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P3",
+        "token_indices": [
+          3,
+          5,
+          10,
+          49,
+          51
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P2",
+        "token_indices": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          49
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Sri Lanka",
+        "paragraph": "P1",
+        "token_indices": [
+          17,
+          18
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Sri Lanka",
+        "paragraph": "P2",
+        "token_indices": [
+          17,
+          18,
+          42,
+          79
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Sri Lanka",
+        "paragraph": "P3",
+        "token_indices": [
+          17,
+          42
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "race",
+        "paragraph": "P3",
+        "token_indices": [
+          55
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "temple",
+        "paragraph": "P1",
+        "token_indices": [
+          70
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "temple",
+        "paragraph": "P2",
+        "token_indices": [
+          70
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Buddh",
+        "paragraph": "P2",
+        "token_indices": [
+          70
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "Women",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P3",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "wife",
+        "paragraph": "P3",
+        "token_indices": [
+          20,
+          22
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "husband",
+        "paragraph": "P3",
+        "token_indices": [
+          76
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P1",
+        "token_indices": [
+          79
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "village",
+        "paragraph": "P1",
+        "token_indices": [
+          75,
+          79
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P1",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          14,
+          59,
+          65,
+          67,
+          81,
+          82
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          48,
+          60
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P2",
+        "token_indices": [
+          60
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P3",
+        "token_indices": [
+          61
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P3",
+        "token_indices": [
+          61
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          12,
+          70,
+          71
+        ]
+      },
+      {
+        "named_as": "Kannada",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          14,
+          59,
+          60,
+          61,
+          65,
+          67,
+          81,
+          82
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          47,
+          70,
+          77,
+          78,
+          84
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      44,
+      52
+    ],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "negative_tone": [
+      36,
+      67,
+      68,
+      79
+    ]
+  }
+}

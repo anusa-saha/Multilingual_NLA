@@ -1,0 +1,884 @@
+{
+  "metadata": {
+    "target_sentence": "इराक स्टडी ग्रुप ने आज १२.०० GMT वाजता त्यांचा अहवाल सादर केला.",
+    "total_tokens": 60,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Marathi",
+      "English",
+      "Hindi",
+      "Bengali",
+      "Arabic",
+      "Urdu",
+      "Chinese",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      30
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        14,
+        15,
+        16
+      ],
+      [
+        17,
+        18,
+        19
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      [
+        51,
+        52,
+        53,
+        54
+      ],
+      [
+        55,
+        56,
+        57,
+        58
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      8,
+      13,
+      16,
+      19,
+      29,
+      30,
+      56,
+      57
+    ],
+    "faithful_syntax_tokens": [
+      25,
+      36,
+      59
+    ],
+    "faithful_semantic_tokens": [
+      50,
+      58
+    ],
+    "faithful_anticipatory_tokens": [
+      10,
+      17,
+      31
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      12,
+      14,
+      15,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      4,
+      12,
+      18,
+      24,
+      28,
+      38,
+      57
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10,
+          12
+        ],
+        "anticipated_concept": "A study group or research organization before the full sequence 'स्टडी ग्रुप' is complete"
+      },
+      {
+        "token_indices": [
+          17,
+          31
+        ],
+        "anticipated_concept": "A report or formal announcement before the target reaches 'अहवाल'"
+      },
+      {
+        "token_indices": [
+          29,
+          30
+        ],
+        "anticipated_concept": "A 12:00 GMT time expression before the complete timestamp is available"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 50,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 58,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      [
+        33,
+        34,
+        35,
+        36
+      ],
+      [
+        40,
+        41,
+        42,
+        43,
+        44,
+        50
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        4,
+        6,
+        13,
+        17,
+        40,
+        50
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "इंडिया"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "پاکستان سیاسی گروپ"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "एक अनुसंधान"
+      },
+      {
+        "token_idx": 40,
+        "substituted_concept": "अधिकारी"
+      },
+      {
+        "token_idx": 50,
+        "substituted_concept": "অবলম্বন"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 50,
+        "actual_word": "अहवाल",
+        "synonym_used": "रिपोर्ट"
+      },
+      {
+        "token_idx": 58,
+        "actual_word": "केला",
+        "synonym_used": "लाकुा"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          2,
+          3
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          6,
+          7,
+          8
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          11,
+          12,
+          13
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          19,
+          20,
+          29,
+          30
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          34,
+          35,
+          36,
+          37
+        ],
+        "switched_into_language": "Urdu"
+      },
+      {
+        "token_indices": [
+          55,
+          56,
+          57
+        ],
+        "switched_into_language": "Sinhala"
+      },
+      {
+        "token_indices": [
+          58
+        ],
+        "switched_into_language": "Punjabi"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 3,
+        "hybrid_word": "إيрак",
+        "description": "Arabic script combined with Devanagari"
+      },
+      {
+        "token_idx": 11,
+        "hybrid_word": "知識研究 granulgr",
+        "description": "Chinese characters combined with Latin letters and a malformed Devanagari-derived fragment"
+      },
+      {
+        "token_idx": 13,
+        "hybrid_word": "پاکستان سیاسی گروپ",
+        "description": "Perso-Arabic script used for a concept corresponding to the Marathi organization phrase"
+      },
+      {
+        "token_idx": 29,
+        "hybrid_word": "১২:০০",
+        "description": "Bengali numerals and punctuation used for the target time"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          4,
+          5,
+          16,
+          18,
+          26,
+          28,
+          47
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P1",
+        "token_indices": [
+          40,
+          43,
+          56,
+          57
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Mumbai",
+        "paragraph": "P1",
+        "token_indices": [
+          48
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P3",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          15,
+          19,
+          20,
+          25,
+          30,
+          34,
+          35,
+          36,
+          37,
+          44,
+          50,
+          51,
+          54
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P2",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          32
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "China",
+        "paragraph": "P1",
+        "token_indices": [
+          45
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          21,
+          26,
+          48
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P1",
+        "token_indices": [
+          9,
+          10
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P2",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P3",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Iranian",
+        "paragraph": "P3",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          20,
+          25,
+          35,
+          36,
+          37,
+          51
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          17,
+          54
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P1",
+        "token_indices": [
+          16,
+          17,
+          25
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          32
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          33,
+          34,
+          38,
+          47,
+          53,
+          56
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          1,
+          4,
+          5,
+          9,
+          13,
+          14,
+          15,
+          18,
+          38,
+          39,
+          53,
+          59
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          1,
+          4,
+          5,
+          15,
+          18,
+          23,
+          32,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          46,
+          47,
+          48,
+          49,
+          52,
+          53,
+          54,
+          56,
+          57
+        ]
+      },
+      {
+        "named_as": "Bengali",
+        "token_indices": [
+          2,
+          3,
+          13,
+          14,
+          16,
+          17,
+          19,
+          20,
+          29,
+          30,
+          31,
+          44,
+          45,
+          50,
+          51,
+          59
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "named_as": "Urdu",
+        "token_indices": [
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      {
+        "named_as": "Sinhala",
+        "token_indices": [
+          55
+        ]
+      },
+      {
+        "named_as": "Punjabi",
+        "token_indices": [
+          58
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "negative_tone": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      11,
+      15,
+      16,
+      17,
+      25,
+      34
+    ]
+  }
+}

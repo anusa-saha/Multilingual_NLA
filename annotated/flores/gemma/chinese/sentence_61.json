@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "target_sentence": "罗马各地安装了数个大型电视屏幕，供人们观看仪式。",
+    "total_tokens": 16,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Indonesian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "subword_split_groups": []
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      8,
+      9,
+      12,
+      14
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      10
+    ],
+    "faithful_semantic_tokens": [
+      1,
+      2,
+      3,
+      7,
+      11,
+      13
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      5,
+      6,
+      15
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      3,
+      9,
+      12
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8
+        ],
+        "anticipated_concept": "The model anticipates `屏幕` (English: screens) immediately after `电视`."
+      },
+      {
+        "token_indices": [
+          12
+        ],
+        "anticipated_concept": "The model anticipates a viewing verb after `供人们`, matching the later `观看`."
+      }
+    ],
+    "subword_completion_evaluations": [],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "垃圾桶"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "世界杯赛事"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "教皇仪式"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 9,
+        "actual_word": "屏幕",
+        "synonym_used": "大型户外屏幕"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0
+        ],
+        "switched_into_language": "Indonesian"
+      },
+      {
+        "token_indices": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      11
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P2",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Pope",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P1",
+        "token_indices": [
+          13
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Italian",
+        "token_indices": [
+          13
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "negative_tone": [
+      1
+    ]
+  }
+}

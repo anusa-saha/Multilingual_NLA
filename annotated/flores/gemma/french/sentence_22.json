@@ -1,0 +1,419 @@
+{
+  "metadata": {
+    "target_sentence": "Parmi les autres nominations figurent celles du meilleur film, du meilleur réalisateur, de la meilleure cinématographie, des meilleurs costumes, du meilleur montage, de la meilleure musique originale, des meilleurs décors, du meilleur montage sonore, du meilleur mixage et du meilleur scénario original.",
+    "total_tokens": 60,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English",
+      "Spanish",
+      "Slovenian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      18,
+      19,
+      20,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39,
+      40,
+      44,
+      45,
+      46,
+      47,
+      49,
+      50,
+      53,
+      54,
+      55,
+      58
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        51,
+        52
+      ],
+      [
+        56,
+        57
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      16,
+      23,
+      27,
+      31,
+      36,
+      37,
+      42,
+      47,
+      52,
+      57,
+      58
+    ],
+    "faithful_syntax_tokens": [
+      12,
+      17,
+      18,
+      19,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      38,
+      40,
+      41,
+      43,
+      45,
+      46,
+      48,
+      49,
+      51,
+      53,
+      54,
+      55,
+      59
+    ],
+    "faithful_semantic_tokens": [
+      6,
+      8,
+      13,
+      20
+    ],
+    "faithful_anticipatory_tokens": [
+      7,
+      9,
+      14,
+      25,
+      29,
+      33,
+      35,
+      39,
+      44,
+      50,
+      56
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      15,
+      21,
+      22
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5
+        ],
+        "anticipated_concept": "A film-awards nomination list is identified before the full category sequence appears."
+      },
+      {
+        "token_indices": [
+          10,
+          11
+        ],
+        "anticipated_concept": "The model anticipates the `meilleur film` category and the continuation of parallel award categories."
+      },
+      {
+        "token_indices": [
+          20
+        ],
+        "anticipated_concept": "The model anticipates a cinematography-related category before `cinématographie` is complete."
+      },
+      {
+        "token_indices": [
+          50,
+          51
+        ],
+        "anticipated_concept": "The model anticipates a sound-mixing category before `mixage` is completed."
+      },
+      {
+        "token_indices": [
+          56
+        ],
+        "anticipated_concept": "The model anticipates `scénario` and its `original` classification before the word is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 52,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 57,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        56,
+        57
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        6,
+        12,
+        20,
+        31,
+        55
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 6,
+        "substituted_concept": "nominés"
+      },
+      {
+        "token_idx": 12,
+        "substituted_concept": "Nomadland"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "actrice"
+      },
+      {
+        "token_idx": 31,
+        "substituted_concept": "direction artistique"
+      },
+      {
+        "token_idx": 47,
+        "substituted_concept": "mixage sonore"
+      },
+      {
+        "token_idx": 55,
+        "substituted_concept": "animation"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 6,
+        "actual_word": "figurent",
+        "synonym_used": "incluent"
+      },
+      {
+        "token_idx": 11,
+        "actual_word": "film",
+        "synonym_used": "nomination"
+      },
+      {
+        "token_idx": 31,
+        "actual_word": "montage",
+        "synonym_used": "édition"
+      },
+      {
+        "token_idx": 52,
+        "actual_word": "mixage",
+        "synonym_used": "audio"
+      },
+      {
+        "token_idx": 57,
+        "actual_word": "scénario",
+        "synonym_used": "script"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          17
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          54
+        ],
+        "switched_into_language": "Slovenian"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      7,
+      12,
+      23,
+      27,
+      31,
+      36,
+      37,
+      42,
+      47,
+      52,
+      57,
+      58
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Quebec",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      15,
+      17,
+      18,
+      19,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      33,
+      39,
+      40,
+      41,
+      45,
+      46,
+      49,
+      51,
+      56,
+      59
+    ],
+    "negative_tone": []
+  }
+}

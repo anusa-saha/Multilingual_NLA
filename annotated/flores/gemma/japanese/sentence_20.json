@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "target_sentence": "ライアン・ゴズリングとエマ・ストーンが出演したこの映画は、すべての主要部門でノミネートされました。",
+    "total_tokens": 29,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Korean",
+      "Mandarin",
+      "Polish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      28
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        13,
+        14,
+        15
+      ],
+      [
+        24,
+        25,
+        26
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      12,
+      15,
+      17,
+      26,
+      27
+    ],
+    "faithful_syntax_tokens": [
+      13,
+      16,
+      18
+    ],
+    "faithful_semantic_tokens": [
+      3,
+      8,
+      14,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      28
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      9,
+      10,
+      11,
+      19
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      6,
+      10,
+      28
+    ],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          3
+        ],
+        "anticipated_concept": "The surname ゴズリング is predicted before the surname tokens are complete."
+      },
+      {
+        "token_indices": [
+          8
+        ],
+        "anticipated_concept": "The actress name エマ・ストーン is anticipated from the initial エ."
+      },
+      {
+        "token_indices": [
+          21
+        ],
+        "anticipated_concept": "The model anticipates award-category or nomination language before ノミネート appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        7,
+        13,
+        14
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 7,
+        "substituted_concept": "ブラッド・ピット and Leonardo DiCaprio"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "レオナルド・ディカプリオ"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "クロエ・グレース・モレッツ and ジェイミー・ドーン"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          2,
+          4,
+          7
+        ],
+        "switched_into_language": "Korean and Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 4,
+        "hybrid_word": "라이언・ゴ",
+        "description": "Korean and Japanese script in a corrupted rendering of the actor name"
+      },
+      {
+        "token_idx": 7,
+        "hybrid_word": "娜塔丽・波曼",
+        "description": "Mandarin characters and Japanese punctuation in a celebrity-name rendering"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      26
+    ],
+    "negative_tone": [
+      1,
+      19
+    ]
+  }
+}

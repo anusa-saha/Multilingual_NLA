@@ -1,0 +1,412 @@
+{
+  "metadata": {
+    "target_sentence": "यह न केवल इसकी पुष्टि करता है कि कम से कम कुछ डायनासोर के पंख थे, एक सिद्धांत पहले से ही प्रचलित है, लेकिन यह ऐसी जानकारी प्रदान करता जो जीवाश्म आमतौर पर नहीं कर सकते, जैसे रंग और तीन आयामी अरेंजमेंट.",
+    "total_tokens": 55,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Chinese",
+      "Bengali",
+      "Thai",
+      "Arabic"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      39,
+      40,
+      41,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48
+    ],
+    "subword_split_groups": [
+      [
+        13,
+        14,
+        15
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        36,
+        37,
+        38
+      ],
+      [
+        49,
+        50
+      ],
+      [
+        51,
+        52,
+        53
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      15,
+      19,
+      27,
+      38,
+      46,
+      53
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      20,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      47
+    ],
+    "faithful_semantic_tokens": [
+      13,
+      14,
+      16,
+      17,
+      18,
+      21,
+      22,
+      34,
+      36,
+      37,
+      48,
+      50,
+      51,
+      52,
+      54
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      9,
+      49
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      4
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      11,
+      12,
+      34
+    ],
+    "off_topic_jumps": [
+      26,
+      28,
+      33,
+      42
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          13
+        ],
+        "anticipated_concept": "Dinosaurs before the word `डायनासोर` was complete"
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "Feathers or wings before `पंख` was complete"
+      },
+      {
+        "token_indices": [
+          36
+        ],
+        "anticipated_concept": "Fossil evidence before `जीवाश्म` was complete"
+      },
+      {
+        "token_indices": [
+          48
+        ],
+        "anticipated_concept": "Three-dimensional reconstruction before the phrase was complete"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 50,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        17,
+        18
+      ],
+      [
+        49,
+        50
+      ],
+      [
+        51,
+        52,
+        53
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        4,
+        9,
+        23,
+        34,
+        39,
+        42,
+        43
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 17,
+        "substituted_concept": "wings"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "feathers"
+      },
+      {
+        "token_idx": 39,
+        "substituted_concept": "jewelry"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 38,
+        "actual_word": "जीवाश्म",
+        "synonym_used": "fossil"
+      },
+      {
+        "token_idx": 53,
+        "actual_word": "अरेंजमेंट",
+        "synonym_used": "arrangement"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          15,
+          45,
+          47,
+          50
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          15,
+          17,
+          18
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          15
+        ],
+        "switched_into_language": "Thai"
+      },
+      {
+        "token_indices": [
+          51,
+          52
+        ],
+        "switched_into_language": "Arabic"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 15,
+        "hybrid_word": "ሳይ काही डायनासोर",
+        "description": "Amharic, Hindi, and additional mixed-script material around the dinosaur term"
+      },
+      {
+        "token_idx": 17,
+        "hybrid_word": "它们的鸟类 के पं",
+        "description": "Chinese and Hindi"
+      },
+      {
+        "token_idx": 51,
+        "hybrid_word": "feathered structures की जांच करने के लिए जैविक प्रणाली की संरचना पर सूक्ष्म अर",
+        "description": "English and Hindi with a partial Hindi transliteration"
+      },
+      {
+        "token_idx": 52,
+        "hybrid_word": "آرेंज",
+        "description": "Arabic script combined with a Hindi transliteration of an English loanword"
+      }
+    ],
+    "token_reduplication_indices": [
+      26,
+      32,
+      33,
+      53
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          6,
+          26,
+          34,
+          49
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          3
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      12,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      37,
+      40,
+      41,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "negative_tone": []
+  }
+}

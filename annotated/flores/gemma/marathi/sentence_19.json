@@ -1,0 +1,984 @@
+{
+  "metadata": {
+    "target_sentence": "NSA म्हणून त्यांनी जागतिक बाबींना मुत्सद्दीपणाने हाताळण्यास कार्टर यांना मदत केली जसे की कॅम्प डेव्हिड अ‍ॅकार्ड्स,1978; 1970 दशकाच्या उत्तरार्धात अमेरिका-चीन संबंधांना सामान्य करण्याच्या विचारात; इराण क्रांती, ज्यामुळे इराण बंधक संकट ओढावले1979; आणि 1979 मध्ये अफगाणिस्तानात सोव्हिएत आक्रमण.",
+    "total_tokens": 100,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Marathi",
+      "English",
+      "Hindi",
+      "Chinese",
+      "Korean",
+      "Persian",
+      "Arabic",
+      "Polish",
+      "Turkish",
+      "Indonesian",
+      "Russian",
+      "Bengali",
+      "Thai",
+      "Hebrew",
+      "Tamil"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      20,
+      21,
+      22,
+      25,
+      26,
+      57,
+      68,
+      73,
+      82,
+      88,
+      98
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        27,
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      [
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        42,
+        43,
+        44,
+        45
+      ],
+      [
+        46,
+        47
+      ],
+      [
+        48,
+        49,
+        50
+      ],
+      [
+        51,
+        52,
+        53
+      ],
+      [
+        54,
+        55,
+        56
+      ],
+      [
+        58,
+        59
+      ],
+      [
+        60,
+        61
+      ],
+      [
+        63,
+        64
+      ],
+      [
+        65,
+        66
+      ],
+      [
+        69,
+        70
+      ],
+      [
+        71,
+        72
+      ],
+      [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      [
+        84,
+        85,
+        86,
+        87
+      ],
+      [
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      [
+        94,
+        95,
+        96,
+        97
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      34,
+      36,
+      37,
+      38,
+      39,
+      45,
+      47,
+      49,
+      51,
+      54,
+      57,
+      58,
+      60,
+      62,
+      65,
+      66,
+      68,
+      71,
+      72,
+      73,
+      75,
+      80,
+      82,
+      87,
+      92,
+      98
+    ],
+    "faithful_syntax_tokens": [
+      14,
+      35,
+      40,
+      56,
+      76,
+      93
+    ],
+    "faithful_semantic_tokens": [
+      27,
+      28,
+      31,
+      32,
+      33,
+      42,
+      43,
+      44,
+      64,
+      67,
+      70,
+      77,
+      78,
+      79,
+      84,
+      85,
+      86,
+      88,
+      89,
+      90,
+      91,
+      94,
+      95,
+      96,
+      97
+    ],
+    "faithful_anticipatory_tokens": [
+      17,
+      63,
+      81
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      6,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      18,
+      41,
+      46,
+      48,
+      50,
+      52,
+      53,
+      55,
+      59,
+      61,
+      69,
+      74,
+      83
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      99
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      6,
+      43,
+      96
+    ],
+    "off_topic_jumps": [
+      9,
+      13,
+      15,
+      20,
+      41,
+      47,
+      60,
+      75,
+      85,
+      93
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The completion `मदत केली` (helped) before the subject-object relation is complete."
+      },
+      {
+        "token_indices": [
+          25
+        ],
+        "anticipated_concept": "Camp David Accords and the Iranian hostage crisis as examples following `जसे की`."
+      },
+      {
+        "token_indices": [
+          63
+        ],
+        "anticipated_concept": "The Iranian Revolution before the complete `इराण क्रांती` span appears."
+      },
+      {
+        "token_indices": [
+          81
+        ],
+        "anticipated_concept": "The Soviet invasion of Afghanistan as the next item in the historical list."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 50,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 56,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 59,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 61,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 64,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 66,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 70,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 72,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 80,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 87,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 93,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 97,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        2,
+        3,
+        8,
+        15,
+        21,
+        51,
+        83,
+        99
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 2,
+        "substituted_concept": "Major General Ashwini Kumar"
+      },
+      {
+        "token_idx": 15,
+        "substituted_concept": "Maharashtra Congress leader"
+      },
+      {
+        "token_idx": 21,
+        "substituted_concept": "Jawaharlal Nehru"
+      },
+      {
+        "token_idx": 34,
+        "substituted_concept": "Dayton Agreement"
+      },
+      {
+        "token_idx": 41,
+        "substituted_concept": "Henry Kissinger"
+      },
+      {
+        "token_idx": 74,
+        "substituted_concept": "Jallianwala Bagh incident"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 8,
+        "actual_word": "जागतिक बाबींना",
+        "synonym_used": "international affairs"
+      },
+      {
+        "token_idx": 53,
+        "actual_word": "अमेरिका-चीन",
+        "synonym_used": "US–China"
+      },
+      {
+        "token_idx": 73,
+        "actual_word": "बंधक संकट",
+        "synonym_used": "hostage crisis"
+      },
+      {
+        "token_idx": 98,
+        "actual_word": "आक्रमण",
+        "synonym_used": "invasion"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          4,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          26,
+          28,
+          30,
+          31,
+          32,
+          33,
+          41,
+          53,
+          64,
+          69,
+          94,
+          95,
+          96,
+          97
+        ],
+        "switched_into_language": "English and Chinese"
+      },
+      {
+        "token_indices": [
+          63,
+          64,
+          70,
+          71,
+          78,
+          79
+        ],
+        "switched_into_language": "Persian and Arabic"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 28,
+        "hybrid_word": "Camp Дэव्ह",
+        "description": "English, Cyrillic, and Devanagari"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "हेराल्ड‍",
+        "description": "Devanagari with an English-like lexical continuation"
+      },
+      {
+        "token_idx": 41,
+        "hybrid_word": "Henry Kissinger作为国家安全顾问",
+        "description": "English and Chinese"
+      },
+      {
+        "token_idx": 65,
+        "hybrid_word": "ईरानian क्रा",
+        "description": "Devanagari with an English suffix and Marathi/Hindi morphology"
+      },
+      {
+        "token_idx": 95,
+        "hybrid_word": "सोव्ह",
+        "description": "Marathi transliteration with an unstable foreign continuation"
+      }
+    ],
+    "token_reduplication_indices": [
+      19,
+      29,
+      39,
+      80,
+      87
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          16,
+          17,
+          18,
+          21,
+          22,
+          31,
+          46,
+          48,
+          55,
+          57,
+          60,
+          71,
+          73,
+          74,
+          75,
+          98
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          5,
+          7,
+          8,
+          14,
+          20,
+          31,
+          46,
+          57
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          8,
+          10,
+          14,
+          17,
+          24,
+          49,
+          57
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P1",
+        "token_indices": [
+          13,
+          15
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P2",
+        "token_indices": [
+          15,
+          75,
+          76
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P2",
+        "token_indices": [
+          27,
+          43
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P1",
+        "token_indices": [
+          29,
+          32,
+          33,
+          37,
+          38
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "United States",
+        "paragraph": "P1",
+        "token_indices": [
+          36
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Egypt",
+        "paragraph": "P1",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P1",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P2",
+        "token_indices": [
+          44
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iraq",
+        "paragraph": "P2",
+        "token_indices": [
+          69
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P2",
+        "token_indices": [
+          73
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Gulf",
+        "paragraph": "P1",
+        "token_indices": [
+          78,
+          79
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          80
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Church",
+        "paragraph": "P2",
+        "token_indices": [
+          23
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          56
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P2",
+        "token_indices": [
+          73
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Persian",
+        "paragraph": "P1",
+        "token_indices": [
+          77,
+          78,
+          79
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          80
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P2",
+        "token_indices": [
+          96
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          14,
+          71,
+          74,
+          75
+        ]
+      },
+      {
+        "named_as": "Persian",
+        "token_indices": [
+          77,
+          78,
+          79
+        ]
+      },
+      {
+        "named_as": "Russian",
+        "token_indices": [
+          96
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      30,
+      31,
+      34,
+      38,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      99
+    ],
+    "negative_tone": [
+      25,
+      31,
+      50,
+      67,
+      68,
+      69,
+      70,
+      71,
+      73,
+      74,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      85,
+      87,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ]
+  }
+}

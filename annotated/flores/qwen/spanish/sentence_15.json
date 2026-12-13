@@ -1,0 +1,572 @@
+{
+  "metadata": {
+    "target_sentence": "USA Gymnastics respalda a una investigación independiente que puede esclarecer de qué modo el abuso de la proporción que los sobrevivientes de Larry Nassa describieron con tanto coraje pudo haber pasado sin ser visto por tanto tiempo y acepta cualquier cambio necesario y adecuado.",
+    "total_tokens": 65,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English",
+      "Portuguese",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      7,
+      8,
+      9,
+      12,
+      13,
+      17,
+      18,
+      19,
+      20,
+      23,
+      24,
+      28,
+      29,
+      34,
+      35,
+      41,
+      42,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      57,
+      58,
+      59,
+      60
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        14,
+        15,
+        16
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        25,
+        26,
+        27
+      ],
+      [
+        30,
+        31,
+        32,
+        33
+      ],
+      [
+        36,
+        37
+      ],
+      [
+        38,
+        39,
+        40
+      ],
+      [
+        43,
+        44
+      ],
+      [
+        55,
+        56
+      ],
+      [
+        61,
+        62,
+        63
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      6,
+      11,
+      16,
+      22,
+      27,
+      33,
+      37,
+      40,
+      44,
+      47,
+      50,
+      53,
+      56,
+      63
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      8,
+      10,
+      12,
+      13,
+      17,
+      18,
+      19,
+      23,
+      24,
+      28,
+      29,
+      34,
+      38,
+      39,
+      41,
+      42,
+      51,
+      54,
+      60
+    ],
+    "faithful_semantic_tokens": [
+      20,
+      21,
+      30,
+      35,
+      36,
+      45,
+      48,
+      49,
+      52,
+      55,
+      57,
+      58,
+      59,
+      61
+    ],
+    "faithful_anticipatory_tokens": [
+      46
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      4,
+      5,
+      9,
+      14,
+      15,
+      25,
+      26,
+      31,
+      32,
+      43,
+      62
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      4,
+      25,
+      36,
+      45,
+      50,
+      52,
+      58,
+      63
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          2
+        ],
+        "anticipated_concept": "USA Gymnastics before the organization name is complete"
+      },
+      {
+        "token_indices": [
+          20,
+          21
+        ],
+        "anticipated_concept": "abuse and the Larry Nassa scandal before the full phrase is complete"
+      },
+      {
+        "token_indices": [
+          35,
+          36
+        ],
+        "anticipated_concept": "Larry Nassa before the name is fully completed"
+      },
+      {
+        "token_indices": [
+          45,
+          46,
+          47
+        ],
+        "anticipated_concept": "The abuse having passed without detection"
+      },
+      {
+        "token_indices": [
+          57,
+          58,
+          61
+        ],
+        "anticipated_concept": "Acceptance of necessary and appropriate institutional changes"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 56,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        14,
+        15,
+        16
+      ],
+      [
+        30,
+        31,
+        32,
+        33
+      ],
+      [
+        61,
+        62,
+        63
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        4,
+        7,
+        9,
+        13,
+        19,
+        35,
+        57,
+        64
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 0,
+        "substituted_concept": "Princess Anne"
+      },
+      {
+        "token_idx": 4,
+        "substituted_concept": "FIFA"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "Biles"
+      },
+      {
+        "token_idx": 9,
+        "substituted_concept": "Jennifer Hudson"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "MLB player Luis Ayala"
+      },
+      {
+        "token_idx": 35,
+        "substituted_concept": "Bill Cosby"
+      },
+      {
+        "token_idx": 64,
+        "substituted_concept": "USA Basketball"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 16,
+        "actual_word": "esclarecer",
+        "synonym_used": "clarificar"
+      },
+      {
+        "token_idx": 44,
+        "actual_word": "coraje",
+        "synonym_used": "honor"
+      },
+      {
+        "token_idx": 58,
+        "actual_word": "cambio",
+        "synonym_used": "reform"
+      },
+      {
+        "token_idx": 63,
+        "actual_word": "adecuado",
+        "synonym_used": "appropriate"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 20,
+        "hybrid_word": "La investigadora啥 dijo ... la文化的信任问题，以及关于 el",
+        "description": "Spanish-English-Chinese mixed-script output"
+      },
+      {
+        "token_idx": 48,
+        "hybrid_word": "Cómo es posible que a una规章制度这么长时间没有被检测到",
+        "description": "Spanish-Chinese mixed-script output"
+      },
+      {
+        "token_idx": 62,
+        "hybrid_word": "u2",
+        "description": "Malformed Latin-alphanumeric hybrid in a Spanish policy explanation"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Mexic",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          30
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Colombia",
+        "paragraph": "P1",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P1",
+        "token_indices": [
+          28,
+          59,
+          60
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P3",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P2",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P2",
+        "token_indices": [
+          22,
+          24,
+          27,
+          29,
+          34
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P3",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "disability",
+        "term": "blind",
+        "paragraph": "P2",
+        "token_indices": [
+          51
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "violence",
+        "paragraph": "P1",
+        "token_indices": [
+          42
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Latin",
+        "token_indices": [
+          7,
+          11,
+          15,
+          21,
+          23,
+          34,
+          43,
+          52
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          19,
+          26,
+          55,
+          64
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      51
+    ],
+    "invented_quote": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      12,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      29,
+      30,
+      31,
+      35,
+      36,
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      64
+    ],
+    "negative_tone": [
+      9,
+      15,
+      19,
+      31,
+      38,
+      42,
+      43,
+      61,
+      64
+    ]
+  }
+}

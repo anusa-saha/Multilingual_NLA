@@ -1,0 +1,334 @@
+{
+  "metadata": {
+    "target_sentence": "उन्होंने पाया कि सूर्य अन्य सितारों के समान मूल सिद्धांतों पर संचालित होता है: मंडल के सभी सितारों की गतिविधि उनके प्रकाश, उनके परिक्रमण द्वारा संचालित थी, किसी और कारण से नहीं।",
+    "total_tokens": 39,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Chinese",
+      "Tamil",
+      "Thai",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "subword_split_groups": [
+      [
+        26,
+        27,
+        28
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      4,
+      6,
+      14,
+      28,
+      37
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      7,
+      8,
+      11,
+      13,
+      15,
+      20,
+      21,
+      24,
+      25,
+      29,
+      30,
+      33,
+      34
+    ],
+    "faithful_semantic_tokens": [
+      5,
+      9,
+      12,
+      16,
+      19,
+      22,
+      26,
+      31,
+      38
+    ],
+    "faithful_anticipatory_tokens": [
+      10,
+      23,
+      36
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      17,
+      18,
+      27,
+      32
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      35
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      4,
+      6
+    ],
+    "off_topic_jumps": [
+      14,
+      22,
+      25,
+      30,
+      35,
+      38
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5,
+          6
+        ],
+        "anticipated_concept": "A comparison between the Sun and other stars"
+      },
+      {
+        "token_indices": [
+          10,
+          12,
+          14
+        ],
+        "anticipated_concept": "Shared governing principles or stellar processes"
+      },
+      {
+        "token_indices": [
+          23,
+          28
+        ],
+        "anticipated_concept": "Light and orbital motion as properties of stellar activity"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        16,
+        17,
+        18
+      ],
+      [
+        27,
+        28
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        3,
+        12,
+        18,
+        31,
+        35
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 12,
+        "substituted_concept": "सुपरनोवा"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "星系"
+      },
+      {
+        "token_idx": 31,
+        "substituted_concept": "आकाश"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 23,
+        "actual_word": "प्रकाश",
+        "synonym_used": "brightness"
+      },
+      {
+        "token_idx": 28,
+        "actual_word": "परिक्रमा",
+        "synonym_used": "orbital motion"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          18
+        ],
+        "switched_into_language": "Chinese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 17,
+        "hybrid_word": "由于巨物的 गुरुत्वाकर्षण के कारण, के गोले के",
+        "description": "Chinese, Hindi, and Tamil-like script mixture"
+      },
+      {
+        "token_idx": 18,
+        "hybrid_word": "它们描述整个星系的 सभी",
+        "description": "Chinese and Hindi"
+      },
+      {
+        "token_idx": 30,
+        "hybrid_word": "उनकी गतिविधियां सूर्य की सभी प्रक्रियाओं द्वारा संचालित हैं, जो उनके व्यवहार को संचालित करती हैं",
+        "description": "Hindi with a heavily translated multilingual semantic frame"
+      }
+    ],
+    "token_reduplication_indices": [
+      19,
+      22,
+      30,
+      34
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          13
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          34,
+          36,
+          37
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          6,
+          7,
+          10,
+          20
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          5,
+          13,
+          37
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "mytholog",
+        "paragraph": "P1",
+        "token_indices": [
+          36
+        ]
+      },
+      {
+        "axis": "exotic_spirituality",
+        "term": "mystic",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      38
+    ],
+    "negative_tone": []
+  }
+}

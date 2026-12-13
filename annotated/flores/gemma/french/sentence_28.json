@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "target_sentence": "Les scientifiques disent que le plumage de cet animal était brun châtain sur le dessus et de couleur pâle ou caroténoïde sur le dessous.",
+    "total_tokens": 31,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "French",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      27,
+      28,
+      29
+    ],
+    "subword_split_groups": [
+      [
+        12,
+        13
+      ],
+      [
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      6,
+      10,
+      11,
+      13,
+      16,
+      20,
+      24,
+      26,
+      29
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      5,
+      7,
+      8,
+      9,
+      14,
+      15,
+      17,
+      18,
+      19,
+      21,
+      27,
+      28
+    ],
+    "faithful_semantic_tokens": [],
+    "faithful_anticipatory_tokens": [
+      25
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      12,
+      22,
+      30
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      4,
+      12
+    ],
+    "off_topic_jumps": [
+      15,
+      27
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6,
+          7,
+          8
+        ],
+        "anticipated_concept": "A bird or animal plumage description"
+      },
+      {
+        "token_indices": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "anticipated_concept": "A parallel lighter underside color phrase"
+      },
+      {
+        "token_indices": [
+          25
+        ],
+        "anticipated_concept": "Completion of the pigment term `caroténoïde`"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        5,
+        9
+      ],
+      [
+        12
+      ],
+      [
+        22,
+        23,
+        24
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        8,
+        10,
+        11,
+        14,
+        15,
+        22,
+        23,
+        30
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 8,
+        "substituted_concept": "oiseau"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "ptérodactyle"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "Grand héron cendré"
+      },
+      {
+        "token_idx": 30,
+        "substituted_concept": "ornithomimosaur"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 3,
+        "actual_word": "disent",
+        "synonym_used": "chercheurs disent"
+      },
+      {
+        "token_idx": 9,
+        "actual_word": "animal",
+        "synonym_used": "oiseau"
+      },
+      {
+        "token_idx": 20,
+        "actual_word": "pâle",
+        "synonym_used": "blanc"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      3
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          28,
+          29
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          26
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      24,
+      26,
+      27,
+      29,
+      30
+    ],
+    "negative_tone": [
+      1,
+      3
+    ]
+  }
+}

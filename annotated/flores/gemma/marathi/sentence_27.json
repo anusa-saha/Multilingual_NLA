@@ -1,0 +1,600 @@
+{
+  "metadata": {
+    "target_sentence": "हे केवळ पुष्टीकरणच करत नाही की किमान काही डायनासोरना पंख होतेच, एक सिद्धांत आधीपासून व्यापक आहे, परंतु सामान्यत: रंग आणि 3-मितीय व्यवस्था यासारख्या जीवाश्मांद्वारे आपल्याला शक्य नाही अशा तपशीलांची माहिती दिली जाते.",
+    "total_tokens": 59,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Marathi",
+      "English",
+      "Hindi",
+      "Chinese",
+      "Spanish",
+      "German",
+      "Telugu",
+      "Bengali",
+      "Russian",
+      "Greek",
+      "Tamil"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      6,
+      7,
+      8,
+      9,
+      10,
+      20,
+      21,
+      24,
+      25,
+      27,
+      31,
+      32,
+      38,
+      46,
+      49,
+      50,
+      55,
+      56,
+      57
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        39,
+        40,
+        41
+      ],
+      [
+        42,
+        43,
+        44,
+        45
+      ],
+      [
+        47,
+        48
+      ],
+      [
+        51,
+        52,
+        53,
+        54
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      43,
+      45,
+      47,
+      48,
+      49,
+      51,
+      56,
+      57
+    ],
+    "faithful_syntax_tokens": [
+      10,
+      18,
+      19,
+      26,
+      30,
+      39,
+      40,
+      42,
+      46,
+      52,
+      58
+    ],
+    "faithful_semantic_tokens": [
+      14,
+      41,
+      50,
+      53,
+      54,
+      55
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      5,
+      17,
+      33,
+      44
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      4,
+      15
+    ],
+    "off_topic_jumps": [
+      9,
+      17,
+      25,
+      29,
+      36,
+      44,
+      47,
+      55
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          11,
+          12
+        ],
+        "anticipated_concept": "The completion of the partial form `डाय` as dinosaurs"
+      },
+      {
+        "token_indices": [
+          15,
+          16
+        ],
+        "anticipated_concept": "The completion of `पं` as `पंख` and the following possession predicate"
+      },
+      {
+        "token_indices": [
+          31,
+          32
+        ],
+        "anticipated_concept": "A list involving color and another visual property"
+      },
+      {
+        "token_indices": [
+          34,
+          35,
+          36
+        ],
+        "anticipated_concept": "The three-dimensional expression `3-मितीय`"
+      },
+      {
+        "token_indices": [
+          43,
+          45
+        ],
+        "anticipated_concept": "Fossil-mediated evidence and limits on reconstructing appearance"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 48,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        42,
+        43,
+        44,
+        45
+      ],
+      [
+        51,
+        52,
+        53,
+        54
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10,
+        17,
+        18,
+        20,
+        21,
+        26,
+        29,
+        30,
+        44,
+        46,
+        48
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 0,
+        "substituted_concept": "Technical article, code, or academic citation"
+      },
+      {
+        "token_idx": 2,
+        "substituted_concept": "Book, diet, or disclaimer"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "Alien life, climate change, or generic species"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "Livestock, cultural publication, or traditional performance"
+      },
+      {
+        "token_idx": 29,
+        "substituted_concept": "Mushrooms, plants, and taxonomy"
+      },
+      {
+        "token_idx": 44,
+        "substituted_concept": "Indian culture, music, and historical artifacts"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          6,
+          7,
+          9,
+          10
+        ],
+        "switched_into_language": "English and Hindi"
+      },
+      {
+        "token_indices": [
+          30,
+          32,
+          41
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          37
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          44
+        ],
+        "switched_into_language": "Telugu"
+      },
+      {
+        "token_indices": [
+          46
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          45
+        ],
+        "switched_into_language": "Russian and Chinese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 14,
+        "hybrid_word": "拥有动物ंना",
+        "description": "Chinese characters combined with Devanagari Marathi morphology"
+      },
+      {
+        "token_idx": 37,
+        "hybrid_word": "3 dimensiónes y 3-dimensional",
+        "description": "Arabic numeral, Spanish, and English"
+      },
+      {
+        "token_idx": 44,
+        "hybrid_word": "ద్వంద్వंद्व",
+        "description": "Telugu characters combined with Devanagari"
+      },
+      {
+        "token_idx": 45,
+        "hybrid_word": "fosils द्वारा भौतिक细节 দ্বারা",
+        "description": "English, Devanagari, and Chinese characters"
+      },
+      {
+        "token_idx": 46,
+        "hybrid_word": "আমাদের",
+        "description": "Bengali script embedded in an otherwise multilingual explanation"
+      }
+    ],
+    "token_reduplication_indices": [
+      40,
+      44,
+      52
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          17,
+          18,
+          22,
+          23,
+          25,
+          44,
+          47,
+          49,
+          56
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          2
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          3,
+          17
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "village",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "mytholog",
+        "paragraph": "P3",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P2",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P1",
+        "token_indices": [
+          56
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          3,
+          4,
+          8,
+          24,
+          47
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "negative_tone": [
+      36,
+      47
+    ]
+  }
+}

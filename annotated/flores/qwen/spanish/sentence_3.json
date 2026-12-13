@@ -1,0 +1,675 @@
+{
+  "metadata": {
+    "target_sentence": "El lunes, Sara Danius, secretaria permanente del Comité por el Nobel de Literatura de la Academia Sueca, declaró públicamente en un programa radiofónico de Sveriges, en Suecia, que, al no poder contactar directamente con Bob Dylan para comunicarle el premio en Literatura 2016, el comité había abandonado sus esfuerzos por comunicarse con él.",
+    "total_tokens": 93,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Spanish",
+      "English",
+      "Chinese",
+      "Catalan",
+      "Swedish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      4,
+      12,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      33,
+      34,
+      35,
+      39,
+      44,
+      48,
+      50,
+      51,
+      52,
+      57,
+      58,
+      59,
+      60,
+      64,
+      67,
+      76,
+      79,
+      82,
+      87,
+      90,
+      91
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32
+      ],
+      [
+        36,
+        37,
+        38
+      ],
+      [
+        40,
+        41,
+        42
+      ],
+      [
+        45,
+        46
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ],
+      [
+        61,
+        62,
+        63
+      ],
+      [
+        65,
+        66
+      ],
+      [
+        68,
+        69
+      ],
+      [
+        71,
+        72,
+        73,
+        74
+      ],
+      [
+        77,
+        78
+      ],
+      [
+        80,
+        81
+      ],
+      [
+        83,
+        84,
+        85,
+        86
+      ],
+      [
+        88,
+        89
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      6,
+      9,
+      11,
+      14,
+      20,
+      24,
+      26,
+      29,
+      32,
+      38,
+      42,
+      46,
+      54,
+      56,
+      59,
+      62,
+      63,
+      66,
+      69,
+      74,
+      78,
+      81,
+      86,
+      89,
+      91
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      7,
+      10,
+      15,
+      16,
+      18,
+      21,
+      22,
+      27,
+      28,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      47,
+      49,
+      50,
+      51,
+      53,
+      55,
+      57,
+      61,
+      67,
+      68,
+      70,
+      71,
+      72,
+      73,
+      75,
+      77,
+      83,
+      84,
+      85
+    ],
+    "faithful_semantic_tokens": [
+      12,
+      17,
+      48,
+      52,
+      58,
+      60,
+      64,
+      65,
+      76,
+      79,
+      80,
+      82,
+      87,
+      88,
+      90
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      4,
+      5,
+      8,
+      13,
+      19,
+      23,
+      25,
+      92
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      1,
+      92
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6
+        ],
+        "anticipated_concept": "The trace anticipates a Nobel Prize announcement before the full institutional phrase is complete."
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The trace anticipates the Literature category before `Liter` and `atura` are completed."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 56,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 66,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 69,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 74,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 78,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 81,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 86,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 89,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        18,
+        19,
+        20
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        80,
+        81
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        5,
+        6,
+        27,
+        29,
+        58,
+        66
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "unrelated public figures and institutional officials"
+      },
+      {
+        "token_idx": 35,
+        "substituted_concept": "television or media appearance"
+      },
+      {
+        "token_idx": 58,
+        "substituted_concept": "John Updike"
+      },
+      {
+        "token_idx": 66,
+        "substituted_concept": "a generic award recipient"
+      },
+      {
+        "token_idx": 79,
+        "substituted_concept": "a generic institutional decision"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 27,
+        "actual_word": "declaró",
+        "synonym_used": "announced"
+      },
+      {
+        "token_idx": 81,
+        "actual_word": "abandonado",
+        "synonym_used": "given up"
+      },
+      {
+        "token_idx": 89,
+        "actual_word": "comunicarse",
+        "synonym_used": "communicate"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 26,
+        "hybrid_word": "Academia甬典ica",
+        "description": "Spanish with Chinese characters inserted into a Spanish institutional word"
+      },
+      {
+        "token_idx": 66,
+        "hybrid_word": "折叠woman",
+        "description": "Chinese characters combined with English in a Spanish news explanation"
+      },
+      {
+        "token_idx": 84,
+        "hybrid_word": "入园",
+        "description": "Chinese-script fragment embedded in Spanish prose"
+      },
+      {
+        "token_idx": 88,
+        "hybrid_word": "消息",
+        "description": "Chinese-script lexical insertion in a Spanish communication context"
+      }
+    ],
+    "token_reduplication_indices": [
+      11,
+      26,
+      29,
+      32,
+      38,
+      46,
+      89
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Barcelona",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Argentin",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          36,
+          62
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Spain",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          7,
+          8,
+          9,
+          27,
+          28,
+          37,
+          38,
+          44
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Spain",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          12,
+          21
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Mexic",
+        "paragraph": "P1",
+        "token_indices": [
+          88
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Pope",
+        "paragraph": "P1",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P2",
+        "token_indices": [
+          48
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "legend",
+        "paragraph": "P3",
+        "token_indices": [
+          71
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "independence",
+        "paragraph": "P1",
+        "token_indices": [
+          29
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39,
+      40,
+      42,
+      43,
+      44,
+      47,
+      48,
+      49,
+      50,
+      52,
+      53,
+      54,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      68,
+      69,
+      70,
+      71,
+      73,
+      76,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      90,
+      91,
+      92
+    ],
+    "negative_tone": [
+      1,
+      4,
+      28,
+      35,
+      36,
+      38,
+      44,
+      45,
+      47,
+      58,
+      73,
+      75
+    ]
+  }
+}

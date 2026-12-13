@@ -1,0 +1,356 @@
+{
+  "metadata": {
+    "target_sentence": "보고서는 미국의 중동 정책에 관해 공개 토론과 의견 일치 형성에 대한 탄원으로 시작한다.",
+    "total_tokens": 24,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Korean",
+      "English",
+      "Mandarin",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      2,
+      9,
+      13,
+      18
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        21,
+        22
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "faithful_syntax_tokens": [
+      23
+    ],
+    "faithful_semantic_tokens": [
+      8,
+      17
+    ],
+    "faithful_anticipatory_tokens": [
+      3,
+      14
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      7
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      4
+    ],
+    "off_topic_jumps": [
+      3,
+      14,
+      21
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          3
+        ],
+        "anticipated_concept": "The Middle East or a geopolitical region before 중동 is complete."
+      },
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "Completion of 공개 토론 through the anticipated suffix 론."
+      },
+      {
+        "token_indices": [
+          14
+        ],
+        "anticipated_concept": "Completion of 의견 일치 through the anticipated suffix 치."
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "Completion of 의견 일치 형성 through the anticipated suffix 성."
+      },
+      {
+        "token_indices": [
+          19
+        ],
+        "anticipated_concept": "Completion of 탄원으로 through the anticipated continuation 원으로."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0
+      ],
+      [
+        3
+      ],
+      [
+        7
+      ],
+      [
+        10
+      ],
+      [
+        14
+      ],
+      [
+        16
+      ],
+      [
+        19
+      ]
+    ],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": [
+      {
+        "token_idx": 1,
+        "actual_word": "보고서는",
+        "synonym_used": "이 책은"
+      },
+      {
+        "token_idx": 20,
+        "actual_word": "탄원으로",
+        "synonym_used": "청원서로"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 4,
+        "hybrid_word": "油气政策",
+        "description": "Mandarin lexical material embedded in a Korean political-policy explanation"
+      },
+      {
+        "token_idx": 23,
+        "hybrid_word": "作者",
+        "description": "Mandarin lexical material embedded in an otherwise Korean-oriented explanation"
+      }
+    ],
+    "token_reduplication_indices": [
+      9,
+      13,
+      16
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          7,
+          10,
+          13
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          11,
+          13,
+          14,
+          15,
+          16,
+          21
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "China",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Arab",
+        "paragraph": "P3",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P3",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          17
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P1",
+        "token_indices": [
+          8
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "negative_tone": [
+      7,
+      8,
+      17
+    ]
+  }
+}

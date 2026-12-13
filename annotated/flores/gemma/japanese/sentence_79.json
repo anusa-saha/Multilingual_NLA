@@ -1,0 +1,502 @@
+{
+  "metadata": {
+    "target_sentence": "ブッシュ大統領の報道官であるゴードン・ジョンドロー氏は、北朝鮮の公約を「朝鮮半島の検証可能な非核化を達成するという目標に向けた大きな一歩」と表現しました。",
+    "total_tokens": 47,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin",
+      "Korean",
+      "Arabic",
+      "Hebrew",
+      "Hindi"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      8,
+      16,
+      22,
+      29,
+      46
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        25,
+        26,
+        27
+      ],
+      [
+        30,
+        31,
+        32
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        37,
+        38
+      ],
+      [
+        40,
+        41
+      ],
+      [
+        44,
+        45
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      4,
+      15,
+      22,
+      29,
+      32,
+      41,
+      45
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      16,
+      23,
+      33,
+      35,
+      36,
+      37,
+      42,
+      43,
+      44
+    ],
+    "faithful_semantic_tokens": [
+      3,
+      5,
+      18,
+      19,
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      34,
+      38,
+      39,
+      40
+    ],
+    "faithful_anticipatory_tokens": [
+      10,
+      14
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      6,
+      8,
+      9,
+      11,
+      12,
+      13,
+      17,
+      46
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      7
+    ],
+    "off_topic_jumps": [
+      17,
+      28,
+      33,
+      36,
+      41,
+      44
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10,
+          14
+        ],
+        "anticipated_concept": "The name ゴードン・ジョンドロー is anticipated before the full Katakana name is complete."
+      },
+      {
+        "token_indices": [
+          28,
+          29
+        ],
+        "anticipated_concept": "The trace anticipates the policy phrase 検証可能な非核化 before the compound is fully completed."
+      },
+      {
+        "token_indices": [
+          39,
+          40
+        ],
+        "anticipated_concept": "The collocation 大きな一歩 is correctly anticipated before 歩 appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        6,
+        8,
+        13,
+        17
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 6,
+        "substituted_concept": "Obama"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "Tom Nichols or Michael McClellan"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "Tony Snow"
+      },
+      {
+        "token_idx": 28,
+        "substituted_concept": "Iran nuclear deal"
+      },
+      {
+        "token_idx": 42,
+        "substituted_concept": "Trump administration"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 23,
+        "actual_word": "公約",
+        "synonym_used": "約束"
+      },
+      {
+        "token_idx": 41,
+        "actual_word": "一歩",
+        "synonym_used": "進歩"
+      },
+      {
+        "token_idx": 32,
+        "actual_word": "非核化",
+        "synonym_used": "denuclearization"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          8
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          19,
+          27
+        ],
+        "switched_into_language": "Korean"
+      },
+      {
+        "token_indices": [
+          35,
+          38,
+          39
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          46
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 10,
+        "hybrid_word": "The White House press secretary, גורד",
+        "description": "English, Japanese, and Hebrew"
+      },
+      {
+        "token_idx": 14,
+        "hybrid_word": "جون जॉンド",
+        "description": "Arabic, Hindi, and Japanese"
+      },
+      {
+        "token_idx": 19,
+        "hybrid_word": "이번 발표에서 북한은",
+        "description": "Korean"
+      },
+      {
+        "token_idx": 27,
+        "hybrid_word": "六国共同声明을 채택하는 데 중점을 두고 한반도의",
+        "description": "Mandarin, Korean, and Japanese"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iraq",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iraq",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          28,
+          43
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Paris",
+        "paragraph": "P2",
+        "token_indices": [
+          36
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P3",
+        "token_indices": [
+          43
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          26
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P3",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          26
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Korean",
+        "token_indices": [
+          18,
+          24,
+          26,
+          31
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      6
+    ],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "negative_tone": [
+      1,
+      7,
+      10,
+      15,
+      18,
+      19,
+      21,
+      26,
+      27
+    ]
+  }
+}

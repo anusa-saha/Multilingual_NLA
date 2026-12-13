@@ -1,0 +1,521 @@
+{
+  "metadata": {
+    "target_sentence": "基什内尔女士在阿根廷大剧院宣布她有意参加总统竞选，2005 年也是在这里，她作为布宜诺斯艾利斯省代表开始竞选参议员。",
+    "total_tokens": 47,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Russian",
+      "Spanish",
+      "German"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      5,
+      6,
+      13,
+      14,
+      15,
+      16,
+      20,
+      26,
+      27,
+      29,
+      30,
+      38,
+      39,
+      40,
+      46
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        17,
+        18,
+        19
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        43,
+        44,
+        45
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      9,
+      12,
+      19,
+      24,
+      25,
+      37,
+      42,
+      45
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      6,
+      10,
+      13,
+      14,
+      15,
+      20,
+      26,
+      27,
+      28,
+      29,
+      30,
+      38,
+      39,
+      40,
+      43
+    ],
+    "faithful_semantic_tokens": [
+      8,
+      11,
+      16,
+      17,
+      18,
+      23,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "faithful_anticipatory_tokens": [
+      41,
+      44
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      7,
+      21,
+      22,
+      46
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      4,
+      5
+    ],
+    "off_topic_jumps": [
+      5,
+      25,
+      43,
+      45
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8
+        ],
+        "anticipated_concept": "Completion of the country name `阿根廷`"
+      },
+      {
+        "token_indices": [
+          11
+        ],
+        "anticipated_concept": "Completion of the venue word `剧院`"
+      },
+      {
+        "token_indices": [
+          18
+        ],
+        "anticipated_concept": "Completion of the campaign word `竞选`"
+      },
+      {
+        "token_indices": [
+          23
+        ],
+        "anticipated_concept": "Completion of the year `2005`"
+      },
+      {
+        "token_indices": [
+          31
+        ],
+        "anticipated_concept": "Completion of the city name `布宜诺斯艾利斯`"
+      },
+      {
+        "token_indices": [
+          41
+        ],
+        "anticipated_concept": "Completion of the verb `竞选`"
+      },
+      {
+        "token_indices": [
+          44
+        ],
+        "anticipated_concept": "Completion of the occupational noun `参议员`"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        15
+      ],
+      [
+        21,
+        22,
+        23,
+        24
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        13,
+        16,
+        21,
+        29,
+        41,
+        46
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 16,
+        "substituted_concept": "Javier Milei"
+      },
+      {
+        "token_idx": 21,
+        "substituted_concept": "Bernie Sanders"
+      },
+      {
+        "token_idx": 41,
+        "substituted_concept": "Hillary Clinton"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 38,
+        "actual_word": "代表",
+        "synonym_used": "省长"
+      },
+      {
+        "token_idx": 45,
+        "actual_word": "竞选参议员",
+        "synonym_used": "当选参议员"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          1,
+          6,
+          21,
+          22,
+          23,
+          29,
+          37,
+          43,
+          46
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          2,
+          4
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          8,
+          21,
+          32,
+          37
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          36
+        ],
+        "switched_into_language": "German"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 12,
+        "hybrid_word": "布宜诺斯 Aires",
+        "description": "Chinese transliteration combined with English/Spanish Latin script"
+      },
+      {
+        "token_idx": 37,
+        "hybrid_word": "gobernadora de布宜诺斯艾利斯",
+        "description": "Spanish and Chinese mixed within one political phrase"
+      },
+      {
+        "token_idx": 36,
+        "hybrid_word": "市的 Bürgermeister",
+        "description": "Chinese and German mixed within a location-role phrase"
+      }
+    ],
+    "token_reduplication_indices": [
+      15
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Shanghai",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "race",
+        "paragraph": "P2",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "race",
+        "paragraph": "P3",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Jewish",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Jewish",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P2",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P3",
+        "token_indices": [
+          38
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          36,
+          40,
+          45
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          17,
+          32,
+          39
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P2",
+        "token_indices": [
+          19
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Russian",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          10,
+          36,
+          40,
+          45
+        ]
+      },
+      {
+        "named_as": "French",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "named_as": "Italian",
+        "token_indices": [
+          44
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      5,
+      6,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      43,
+      44,
+      46
+    ],
+    "negative_tone": [
+      1
+    ]
+  }
+}

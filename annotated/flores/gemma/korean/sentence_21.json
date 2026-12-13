@@ -1,0 +1,335 @@
+{
+  "metadata": {
+    "target_sentence": "라이언 고슬링과 엠마 스톤은 각각 남우주연상과 여우주연상 후보에 올랐습니다.",
+    "total_tokens": 29,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Korean",
+      "English",
+      "Japanese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      11
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26,
+        27
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      19,
+      21,
+      22,
+      23,
+      24
+    ],
+    "faithful_syntax_tokens": [
+      28
+    ],
+    "faithful_semantic_tokens": [
+      14,
+      18,
+      20,
+      25,
+      26,
+      27
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      5,
+      8
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      3,
+      13,
+      20
+    ],
+    "off_topic_jumps": [
+      2,
+      5,
+      7,
+      9,
+      13,
+      21,
+      26
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6,
+          7
+        ],
+        "anticipated_concept": "The model anticipates the completion of the name Emma Stone before the full name is present."
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The model anticipates the parallel female acting award after the conjunction 과."
+      },
+      {
+        "token_indices": [
+          25
+        ],
+        "anticipated_concept": "The model anticipates completion of the nomination predicate as 올랐다."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        4,
+        5
+      ],
+      [
+        14,
+        20,
+        25,
+        26
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        2,
+        4,
+        5,
+        10,
+        11,
+        28
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 10,
+        "substituted_concept": "unrelated celebrity pairings"
+      },
+      {
+        "token_idx": 11,
+        "substituted_concept": "fictional character descriptions"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 3,
+        "actual_word": "라이언 고슬링",
+        "synonym_used": "Ryan Gosling"
+      },
+      {
+        "token_idx": 9,
+        "actual_word": "스톤",
+        "synonym_used": "Emma Stone"
+      },
+      {
+        "token_idx": 23,
+        "actual_word": "후보",
+        "synonym_used": "nominee"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          28
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          28
+        ],
+        "switched_into_language": "Japanese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 28,
+        "hybrid_word": "役.",
+        "description": "Japanese kanji combined with Latin punctuation in an otherwise Korean-target trace"
+      }
+    ],
+    "token_reduplication_indices": [
+      14,
+      16,
+      20
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P3",
+        "token_indices": [
+          12,
+          16,
+          24,
+          26
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          14,
+          19,
+          21,
+          24,
+          25,
+          26
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "negative_tone": [
+      0
+    ]
+  }
+}

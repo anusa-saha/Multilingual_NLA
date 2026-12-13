@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "target_sentence": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है।",
+    "total_tokens": 19,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      15,
+      16,
+      17
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        12,
+        13,
+        14
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      5,
+      8,
+      14,
+      16,
+      17
+    ],
+    "faithful_syntax_tokens": [
+      6,
+      15
+    ],
+    "faithful_semantic_tokens": [
+      7,
+      9,
+      10,
+      11,
+      12
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      4,
+      13,
+      18
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      4,
+      16,
+      18
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10,
+          11
+        ],
+        "anticipated_concept": "The emitted smoke noun is predicted before `धुआँ` is complete."
+      },
+      {
+        "token_indices": [
+          12
+        ],
+        "anticipated_concept": "The model anticipates the smoke concept while processing the initial subword `ध`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 12,
+        "hybrid_word": "धु...煙",
+        "description": "Hindi Devanagari with a Chinese character during smoke-word completion"
+      },
+      {
+        "token_idx": 15,
+        "hybrid_word": "camera引发 चिंता",
+        "description": "English, Chinese, and Hindi in one generated continuation"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          5,
+          6,
+          10,
+          12,
+          16
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P3",
+        "token_indices": [
+          15
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          13
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "negative_tone": [
+      5,
+      12,
+      18
+    ]
+  }
+}

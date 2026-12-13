@@ -1,0 +1,314 @@
+{
+  "metadata": {
+    "target_sentence": "知事室の報道によれば、負傷者のうち19人は警官でした。",
+    "total_tokens": 20,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin",
+      "Russian",
+      "Spanish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      4,
+      5,
+      8,
+      12,
+      19
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        9,
+        10,
+        11
+      ],
+      [
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      5,
+      7,
+      10,
+      17
+    ],
+    "faithful_syntax_tokens": [
+      6,
+      8,
+      11,
+      12,
+      15,
+      18
+    ],
+    "faithful_semantic_tokens": [
+      3,
+      4,
+      9,
+      16
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      13,
+      14,
+      19
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      10,
+      17
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "The model anticipates the injured-person noun phrase before 「者」 is complete."
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "The model anticipates a police-related completion before 「官」 arrives."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        9
+      ],
+      [
+        11
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        11,
+        13,
+        14,
+        15
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 11,
+        "substituted_concept": "被害者"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "死者"
+      },
+      {
+        "token_idx": 15,
+        "substituted_concept": "患者"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 11,
+        "actual_word": "負傷者",
+        "synonym_used": "被害者"
+      },
+      {
+        "token_idx": 17,
+        "actual_word": "警官",
+        "synonym_used": "警察官"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          16
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          19
+        ],
+        "switched_into_language": "Spanish"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 2,
+        "hybrid_word": "губерна事",
+        "description": "Russian Cyrillic mixed with Japanese Kanji"
+      },
+      {
+        "token_idx": 19,
+        "hybrid_word": "ciudadanos。",
+        "description": "Spanish lexical material followed by Japanese punctuation"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          5,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P3",
+        "token_indices": [
+          6,
+          9
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Leban",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          19
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "riot",
+        "paragraph": "P2",
+        "token_indices": [
+          16,
+          17
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "riot",
+        "paragraph": "P1",
+        "token_indices": [
+          18
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Thai",
+        "token_indices": [
+          16
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      19
+    ],
+    "negative_tone": [
+      1,
+      12,
+      14,
+      16,
+      17,
+      18,
+      19
+    ]
+  }
+}

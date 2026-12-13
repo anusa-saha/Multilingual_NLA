@@ -1,0 +1,381 @@
+{
+  "metadata": {
+    "target_sentence": "100 फुट रुंद बंधाऱ्याच्या एका भागातून पाणी ओसंडून वाहत आहे.",
+    "total_tokens": 21,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Marathi",
+      "Hindi",
+      "English",
+      "Chinese",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      10,
+      13,
+      18,
+      19
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        14,
+        15,
+        16,
+        17
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      13,
+      16,
+      18,
+      19
+    ],
+    "faithful_syntax_tokens": [
+      14,
+      15,
+      20
+    ],
+    "faithful_semantic_tokens": [],
+    "faithful_anticipatory_tokens": [
+      17
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      4,
+      7,
+      11,
+      12
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      10,
+      12,
+      13
+    ],
+    "off_topic_jumps": [
+      9,
+      13,
+      18
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          16,
+          17,
+          18
+        ],
+        "anticipated_concept": "The model anticipates completion of the overflow construction and expects continued movement of water before the full predicate is present."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        14,
+        15,
+        16,
+        17
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        8,
+        12,
+        19,
+        20
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "पुल (bridge)"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "तळे (pond)"
+      },
+      {
+        "token_idx": 12,
+        "substituted_concept": "कालवा (canal)"
+      },
+      {
+        "token_idx": 20,
+        "substituted_concept": "धरण (dam)"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 9,
+        "actual_word": "बंधारा",
+        "synonym_used": "धरण"
+      },
+      {
+        "token_idx": 16,
+        "actual_word": "ओसंड",
+        "synonym_used": "उफान"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          3,
+          4,
+          6,
+          8,
+          9,
+          12,
+          20
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          10
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "switched_into_language": "Thai"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 10,
+        "hybrid_word": "长方形ाची",
+        "description": "Chinese characters combined with Marathi Devanagari"
+      },
+      {
+        "token_idx": 12,
+        "hybrid_word": "kanal की चौड़ाई से",
+        "description": "Latin script combined with Hindi Devanagari"
+      },
+      {
+        "token_idx": 16,
+        "hybrid_word": "ทำให้ पाणी ओसंड",
+        "description": "Thai script combined with Marathi Devanagari"
+      },
+      {
+        "token_idx": 17,
+        "hybrid_word": "उÔngरून उंडून",
+        "description": "Malformed Latin-byte material embedded in Devanagari"
+      }
+    ],
+    "token_reduplication_indices": [
+      19
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          7
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Maharashtra",
+        "paragraph": "P1",
+        "token_indices": [
+          8,
+          19,
+          20
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Pune",
+        "paragraph": "P3",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "rural",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "village",
+        "paragraph": "P3",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "village",
+        "paragraph": "P1",
+        "token_indices": [
+          9,
+          17
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "village",
+        "paragraph": "P2",
+        "token_indices": [
+          17,
+          20
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          12,
+          15,
+          17,
+          20
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          3,
+          6
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "negative_tone": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  }
+}

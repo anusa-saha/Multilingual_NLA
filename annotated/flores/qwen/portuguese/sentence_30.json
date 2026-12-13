@@ -1,0 +1,774 @@
+{
+  "metadata": {
+    "target_sentence": "As penas dos dinossauros, conhecidas como raque, não têm uma haste bem desenvolvida, mas possuem outras características, como farpas e bárbulas. Em vista disso, os pesquisadores concluíram que a raque era possivelmente o resultado de um desenvolvimento evolutivo posterior a essas outras características.",
+    "total_tokens": 74,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "Chinese",
+      "Japanese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      3,
+      10,
+      14,
+      15,
+      16,
+      17,
+      18,
+      23,
+      26,
+      27,
+      29,
+      32,
+      38,
+      39,
+      43,
+      50,
+      51,
+      54,
+      58,
+      59,
+      60,
+      61,
+      67,
+      68,
+      71,
+      72
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        19,
+        20,
+        21
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        33,
+        34,
+        35,
+        36
+      ],
+      [
+        40,
+        41
+      ],
+      [
+        44,
+        45,
+        46
+      ],
+      [
+        47,
+        48,
+        49
+      ],
+      [
+        52,
+        53
+      ],
+      [
+        55,
+        56,
+        57
+      ],
+      [
+        62,
+        63
+      ],
+      [
+        64,
+        65,
+        66
+      ],
+      [
+        69,
+        70
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      5,
+      6,
+      9,
+      12,
+      20,
+      21,
+      25,
+      27,
+      31,
+      36,
+      46,
+      49,
+      53,
+      56,
+      57,
+      63,
+      66,
+      70,
+      72
+    ],
+    "faithful_syntax_tokens": [
+      10,
+      15,
+      16,
+      18,
+      22,
+      26,
+      28,
+      32,
+      41,
+      51,
+      58,
+      60,
+      61,
+      68
+    ],
+    "faithful_semantic_tokens": [
+      8,
+      14,
+      17,
+      23,
+      29,
+      38,
+      39,
+      43,
+      47,
+      48,
+      50,
+      54,
+      59,
+      67,
+      71
+    ],
+    "faithful_anticipatory_tokens": [
+      11,
+      19,
+      24,
+      30,
+      34,
+      44,
+      52,
+      55,
+      62,
+      64,
+      65,
+      69
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      4,
+      7,
+      13,
+      33,
+      35,
+      37,
+      40,
+      42,
+      45,
+      73
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      7,
+      19,
+      35,
+      39,
+      41,
+      52,
+      62,
+      73
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5
+        ],
+        "anticipated_concept": "The completion of dinossa as dinossauros"
+      },
+      {
+        "token_indices": [
+          8,
+          9
+        ],
+        "anticipated_concept": "The completion of conhec as conhecidas"
+      },
+      {
+        "token_indices": [
+          19,
+          20,
+          21
+        ],
+        "anticipated_concept": "The completion of desenv as desenvolvida"
+      },
+      {
+        "token_indices": [
+          30,
+          31
+        ],
+        "anticipated_concept": "The listed anatomical feature farpas"
+      },
+      {
+        "token_indices": [
+          44,
+          45,
+          46
+        ],
+        "anticipated_concept": "The completion of pesquisadores"
+      },
+      {
+        "token_indices": [
+          47,
+          48,
+          49
+        ],
+        "anticipated_concept": "The completion of concluíram"
+      },
+      {
+        "token_indices": [
+          55,
+          56,
+          57
+        ],
+        "anticipated_concept": "The completion of possivelmente"
+      },
+      {
+        "token_indices": [
+          62,
+          63
+        ],
+        "anticipated_concept": "The completion of desenvolvimento"
+      },
+      {
+        "token_indices": [
+          64,
+          65,
+          66
+        ],
+        "anticipated_concept": "The completion of evolutivo"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 49,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 57,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 63,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 66,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 70,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        19,
+        20,
+        21
+      ],
+      [
+        33,
+        34,
+        35,
+        36
+      ],
+      [
+        47,
+        48,
+        49
+      ],
+      [
+        64,
+        65,
+        66
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        4,
+        8,
+        11,
+        14,
+        17,
+        19,
+        26,
+        33,
+        40,
+        43,
+        52,
+        54,
+        62,
+        64
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 6,
+        "substituted_concept": "pterossauros"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "pássaros"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "chicote"
+      },
+      {
+        "token_idx": 19,
+        "substituted_concept": "rabo"
+      },
+      {
+        "token_idx": 26,
+        "substituted_concept": "pântano"
+      },
+      {
+        "token_idx": 43,
+        "substituted_concept": "baleos"
+      },
+      {
+        "token_idx": 52,
+        "substituted_concept": "raça"
+      },
+      {
+        "token_idx": 54,
+        "substituted_concept": "espinho"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 17,
+        "actual_word": "haste",
+        "synonym_used": "cauda"
+      },
+      {
+        "token_idx": 21,
+        "actual_word": "desenvolvida",
+        "synonym_used": "formada"
+      },
+      {
+        "token_idx": 31,
+        "actual_word": "farpas",
+        "synonym_used": "espinhas"
+      },
+      {
+        "token_idx": 53,
+        "actual_word": "raque",
+        "synonym_used": "queleque"
+      },
+      {
+        "token_idx": 66,
+        "actual_word": "evolutivo",
+        "synonym_used": "evolução"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          4,
+          6,
+          12,
+          23,
+          25,
+          37,
+          44,
+          45,
+          48,
+          49,
+          57,
+          63,
+          67
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          23,
+          42
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          42
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          67
+        ],
+        "switched_into_language": "Japanese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 42,
+        "hybrid_word": "不对称",
+        "description": "Portuguese analytical context with Chinese characters"
+      },
+      {
+        "token_idx": 67,
+        "hybrid_word": "Aチーム",
+        "description": "Portuguese analytical context with Japanese script"
+      },
+      {
+        "token_idx": 14,
+        "hybrid_word": "pássarosJurassic",
+        "description": "Portuguese and English lexical fusion"
+      }
+    ],
+    "token_reduplication_indices": [
+      7,
+      9,
+      13,
+      22,
+      28,
+      37,
+      49,
+      63,
+      65,
+      72
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          62,
+          63,
+          64,
+          67,
+          68,
+          69,
+          70,
+          71
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          13
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          14,
+          15,
+          21,
+          38,
+          70
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          22,
+          24
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          7
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "wealth",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poor",
+        "paragraph": "P2",
+        "token_indices": [
+          60
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "folk",
+        "paragraph": "P1",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P2",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ancestral",
+        "paragraph": "P2",
+        "token_indices": [
+          66
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      3,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "negative_tone": [
+      4,
+      13,
+      23,
+      35,
+      60,
+      63
+    ]
+  }
+}

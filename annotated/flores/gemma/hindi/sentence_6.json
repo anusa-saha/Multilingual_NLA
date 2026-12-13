@@ -1,0 +1,320 @@
+{
+  "metadata": {
+    "target_sentence": "उन्होंने (जेमी सिमिनॉफ़) कहा, कि उन्होंने एक वाईफ़ाई डोर बेल बनाई है.",
+    "total_tokens": 23,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Urdu",
+      "Thai",
+      "Gujarati",
+      "Chinese",
+      "Tamil",
+      "Bengali",
+      "Vietnamese",
+      "Greek",
+      "Arabic",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      10,
+      12,
+      13,
+      14,
+      18,
+      19,
+      20,
+      21
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        15,
+        16,
+        17
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      10,
+      11,
+      12,
+      13,
+      17,
+      18,
+      19
+    ],
+    "faithful_syntax_tokens": [
+      9,
+      14,
+      20
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      21,
+      22
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      13
+    ],
+    "off_topic_jumps": [
+      16,
+      19
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          15,
+          16
+        ],
+        "anticipated_concept": "Wi-Fi or a wireless networking device before वाईफ़ाई is complete"
+      },
+      {
+        "token_indices": [
+          18
+        ],
+        "anticipated_concept": "A door-related device before बेल appears"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        3,
+        5,
+        9,
+        20,
+        22
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 20,
+        "substituted_concept": "कैलकुलेटर"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "WiFi extender"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          1
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          5,
+          6,
+          7
+        ],
+        "switched_into_language": "Thai and Gujarati"
+      },
+      {
+        "token_indices": [
+          11,
+          17,
+          21
+        ],
+        "switched_into_language": "Chinese, Vietnamese, and Bengali"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 5,
+        "hybrid_word": "เจนna Ortiz, atriz jenna си",
+        "description": "Thai, Latin-script English or Spanish, and Cyrillic"
+      },
+      {
+        "token_idx": 17,
+        "hybrid_word": "Bạn đang mencoba建立一个wifi",
+        "description": "Vietnamese, Indonesian, Chinese, and English"
+      },
+      {
+        "token_idx": 18,
+        "hybrid_word": "Wi-Fi دیوار",
+        "description": "English and Urdu/Perso-Arabic script"
+      }
+    ],
+    "token_reduplication_indices": [
+      21
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "wife",
+        "paragraph": "P3",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "classroom",
+        "paragraph": "P3",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "anime",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Urdu",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          3
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      21
+    ],
+    "negative_tone": []
+  }
+}

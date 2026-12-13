@@ -1,0 +1,226 @@
+{
+  "metadata": {
+    "target_sentence": "Ringはまた、競合するセキュリティ企業であるADTとの訴訟で和解しました。",
+    "total_tokens": 20,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      3,
+      8,
+      9,
+      10,
+      11,
+      15,
+      18
+    ],
+    "subword_split_groups": [
+      [
+        5,
+        6
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        16,
+        17
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      6,
+      11,
+      14,
+      17
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      7,
+      8,
+      9,
+      12,
+      15,
+      18,
+      19
+    ],
+    "faithful_semantic_tokens": [
+      3,
+      4
+    ],
+    "faithful_anticipatory_tokens": [
+      10,
+      13,
+      16
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      5
+    ],
+    "off_topic_jumps": [
+      5
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "The specific competitor ADT before the name appears."
+      },
+      {
+        "token_indices": [
+          13
+        ],
+        "anticipated_concept": "Completion of 訴 as the legal noun 訴訟."
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "Completion of 和 as the settlement term 和解."
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "A completed settlement verb such as しました after 和解."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          7,
+          12,
+          15,
+          19
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 7,
+        "hybrid_word": "competingする",
+        "description": "English-Japanese morphological hybrid"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P3",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          7,
+          11,
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P1",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          11,
+          12,
+          18
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19
+    ],
+    "negative_tone": [
+      1,
+      12
+    ]
+  }
+}

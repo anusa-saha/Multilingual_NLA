@@ -1,0 +1,592 @@
+{
+  "metadata": {
+    "target_sentence": "हालाँकि, डायनासोर के पंखों के शाफ्ट पूरी तरह से विकसित नहीं होते हैं और उन्हें रैचिस कहा जाता है. लेकिन उनके पंखों में बार्ब्स और बार्बुल्स जैसी अन्य खूबियाँ होती हैं. शोधकर्ताओं ने अनुमान लगाया है कि डायनासोर की अन्य खूबियों की तरह शायद रैचिस भी बाद में विकसित हुए होंगे.",
+    "total_tokens": 76,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Chinese",
+      "Thai",
+      "Russian",
+      "German",
+      "Urdu"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      7,
+      10,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      25,
+      26,
+      27,
+      29,
+      30,
+      33,
+      37,
+      42,
+      43,
+      46,
+      47,
+      51,
+      52,
+      53,
+      54,
+      55,
+      59,
+      60,
+      63,
+      64,
+      65,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        22,
+        23,
+        24
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        34,
+        35,
+        36
+      ],
+      [
+        38,
+        39,
+        40,
+        41
+      ],
+      [
+        44,
+        45
+      ],
+      [
+        49,
+        50
+      ],
+      [
+        56,
+        57,
+        58
+      ],
+      [
+        61,
+        62
+      ],
+      [
+        66,
+        67,
+        68
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      12,
+      24,
+      36,
+      41,
+      47,
+      58,
+      68,
+      74
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      3,
+      10,
+      14,
+      17,
+      18,
+      20,
+      21,
+      25,
+      26,
+      27,
+      29,
+      30,
+      33,
+      37,
+      42,
+      43,
+      44,
+      45,
+      46,
+      49,
+      50,
+      51,
+      53,
+      55,
+      59,
+      63,
+      64,
+      65,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "faithful_semantic_tokens": [
+      5,
+      7,
+      8,
+      9,
+      11,
+      13,
+      16,
+      19,
+      22,
+      23,
+      28,
+      31,
+      32,
+      34,
+      35,
+      38,
+      39,
+      40,
+      48,
+      54,
+      56,
+      57,
+      60,
+      62,
+      66,
+      67
+    ],
+    "faithful_anticipatory_tokens": [
+      52
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      4,
+      15,
+      61,
+      75
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      12
+    ],
+    "off_topic_jumps": [
+      18,
+      25,
+      46,
+      52
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8,
+          11,
+          22,
+          34,
+          38
+        ],
+        "anticipated_concept": "The model anticipates dinosaur feather anatomy and the upcoming terms `शाफ्ट`, `रैचिस`, `बार्ब्स`, and `बार्बुल्स` before their words are complete."
+      },
+      {
+        "token_indices": [
+          52,
+          53,
+          66,
+          67
+        ],
+        "anticipated_concept": "The model anticipates the research hypothesis and the repeated completion of `रैचिस` before the final clause is finished."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 50,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 58,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 68,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        4,
+        5
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        22,
+        23,
+        24
+      ],
+      [
+        34,
+        35,
+        36
+      ],
+      [
+        38,
+        39,
+        40,
+        41
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        17,
+        18,
+        25,
+        45,
+        46,
+        54,
+        61,
+        68,
+        73
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 17,
+        "substituted_concept": "insect anatomy"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "dog-breed development"
+      },
+      {
+        "token_idx": 45,
+        "substituted_concept": "plant or fern characteristics"
+      },
+      {
+        "token_idx": 61,
+        "substituted_concept": "plant-specific traits"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          15,
+          19,
+          37
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          15
+        ],
+        "switched_into_language": "Thai"
+      },
+      {
+        "token_indices": [
+          54
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          68
+        ],
+        "switched_into_language": "Urdu"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 15,
+        "hybrid_word": "羽根 ๆ ของสำลัก",
+        "description": "Chinese, Japanese, Thai, and Devanagari-context leakage"
+      },
+      {
+        "token_idx": 19,
+        "hybrid_word": "翼的羽毛不是像鸟的羽毛的结构",
+        "description": "Chinese embedded in a Hindi dinosaur-feather explanation"
+      },
+      {
+        "token_idx": 68,
+        "hybrid_word": "रैकिसिस की रेशमी بالچھतरी",
+        "description": "Devanagari mixed with Urdu/Perso-Arabic script"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          18,
+          25,
+          26,
+          32,
+          44,
+          46,
+          50,
+          53,
+          70,
+          72,
+          73
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          26
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          13,
+          18,
+          63
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P1",
+        "token_indices": [
+          31
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          32,
+          47,
+          59,
+          62
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          46
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Bible",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "devotion",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Bible",
+        "paragraph": "P3",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "mytholog",
+        "paragraph": "P1",
+        "token_indices": [
+          46
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          52
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      61,
+      62,
+      63,
+      64,
+      65,
+      67,
+      68,
+      69,
+      70,
+      74,
+      75
+    ],
+    "negative_tone": [
+      3,
+      30,
+      32,
+      33,
+      36,
+      41,
+      45
+    ]
+  }
+}

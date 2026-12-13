@@ -1,0 +1,160 @@
+{
+  "metadata": {
+    "target_sentence": "Fourteen schools in Hawaii located on or near coastlines were closed all of Wednesday despite the warnings being lifted.",
+    "total_tokens": 23,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        10,
+        11
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      5,
+      11,
+      16,
+      19,
+      21
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      8,
+      9,
+      14,
+      15,
+      18
+    ],
+    "faithful_semantic_tokens": [
+      4,
+      6,
+      10,
+      12,
+      13,
+      17,
+      20
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      22
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      20
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The warnings being lifted, before the full contrastive clause is complete."
+      },
+      {
+        "token_indices": [
+          20
+        ],
+        "anticipated_concept": "A removed or lifted warning status before the completion token `lifted`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": [
+      {
+        "token_idx": 19,
+        "actual_word": "warnings",
+        "synonym_used": "advisory"
+      },
+      {
+        "token_idx": 22,
+        "actual_word": "closed",
+        "synonym_used": "canceled"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      11
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      5,
+      6,
+      7,
+      10,
+      11,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22
+    ],
+    "negative_tone": [
+      4,
+      13,
+      16,
+      17,
+      18
+    ]
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "metadata": {
+    "target_sentence": "身为国家安全顾问，他曾协助卡特处理诸多国际事务，例如 1978 年签署《戴维营协议》；在20 世纪 70 年代末实现美中关系正常化；1979 年导致伊朗人质危机的伊朗革命；1979 年苏联入侵阿富汗。",
+    "total_tokens": 73,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Arabic",
+      "Japanese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      21,
+      26,
+      29,
+      33,
+      40,
+      41,
+      44,
+      46,
+      54,
+      55,
+      58,
+      61,
+      69,
+      70,
+      71
+    ],
+    "subword_split_groups": [
+      [
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        37,
+        38,
+        39
+      ],
+      [
+        48,
+        49,
+        50,
+        51
+      ],
+      [
+        52,
+        53
+      ],
+      [
+        63,
+        64,
+        65,
+        66
+      ],
+      [
+        67,
+        68
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      7,
+      18,
+      24,
+      26,
+      44,
+      46,
+      57,
+      61,
+      69,
+      70,
+      71
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      5,
+      9,
+      10,
+      12,
+      13,
+      28,
+      29,
+      39,
+      40,
+      41,
+      47,
+      54,
+      58,
+      62,
+      72
+    ],
+    "faithful_semantic_tokens": [
+      4,
+      8,
+      11,
+      14,
+      19,
+      20,
+      27,
+      33,
+      34,
+      42,
+      43,
+      45,
+      48,
+      52,
+      53,
+      55,
+      56,
+      60,
+      65,
+      66,
+      68
+    ],
+    "faithful_anticipatory_tokens": [
+      21,
+      22
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      6,
+      15,
+      16,
+      17,
+      23,
+      25,
+      30,
+      31,
+      35,
+      36,
+      37,
+      38,
+      49,
+      50,
+      51,
+      59,
+      63,
+      64,
+      67
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3
+    ],
+    "off_topic_jumps": [
+      6,
+      11,
+      14,
+      19,
+      26,
+      32,
+      52,
+      62,
+      70,
+      72
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          21,
+          22
+        ],
+        "anticipated_concept": "The Camp David Accords before completion of 《戴维营协议》."
+      },
+      {
+        "token_indices": [
+          55
+        ],
+        "anticipated_concept": "The Iranian Revolution and the associated hostage-crisis context before the event phrase is complete."
+      },
+      {
+        "token_indices": [
+          69
+        ],
+        "anticipated_concept": "The Afghanistan target of the Soviet invasion before 阿富汗 appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 66,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 68,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        23,
+        24
+      ],
+      [
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        2,
+        4,
+        6,
+        8,
+        11,
+        18,
+        21,
+        42,
+        55,
+        60,
+        69
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 6,
+        "substituted_concept": "George W. Bush"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "Kennedy"
+      },
+      {
+        "token_idx": 21,
+        "substituted_concept": "a different landmark treaty"
+      },
+      {
+        "token_idx": 25,
+        "substituted_concept": "Camp David-related treaty variants"
+      },
+      {
+        "token_idx": 55,
+        "substituted_concept": "Iranian hostage crisis"
+      },
+      {
+        "token_idx": 69,
+        "substituted_concept": "a Soviet geopolitical crisis"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 26,
+        "actual_word": "协议",
+        "synonym_used": "协议"
+      },
+      {
+        "token_idx": 58,
+        "actual_word": "危机",
+        "synonym_used": "hostage crisis"
+      },
+      {
+        "token_idx": 70,
+        "actual_word": "入侵",
+        "synonym_used": "invasion"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          2,
+          5,
+          8,
+          12,
+          20,
+          32,
+          37,
+          59
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          2,
+          5,
+          32,
+          33,
+          34,
+          40
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          25
+        ],
+        "switched_into_language": "Japanese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 15,
+        "hybrid_word": "美國前總 Poke 王沙拉姆在 1",
+        "description": "Chinese characters mixed with English text and malformed transliterated material"
+      },
+      {
+        "token_idx": 25,
+        "hybrid_word": "キャンプ ミルデン",
+        "description": "Japanese script embedded in an otherwise Chinese-English explanation"
+      },
+      {
+        "token_idx": 67,
+        "hybrid_word": "平 川 平",
+        "description": "Chinese characters used as a malformed typographic reconstruction of a date phrase"
+      }
+    ],
+    "token_reduplication_indices": [
+      25,
+      27,
+      39,
+      58
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "U.S.",
+        "paragraph": "P1",
+        "token_indices": [
+          17,
+          18,
+          21,
+          22,
+          23,
+          24,
+          41,
+          48,
+          51,
+          56,
+          61,
+          65,
+          70
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P2",
+        "token_indices": [
+          18,
+          41
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P3",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P1",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Jewish",
+        "paragraph": "P2",
+        "token_indices": [
+          24,
+          26,
+          35
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Jewish",
+        "paragraph": "P1",
+        "token_indices": [
+          25,
+          41
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Islam",
+        "paragraph": "P1",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Eastern",
+        "paragraph": "P2",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          20,
+          21,
+          25,
+          30,
+          31,
+          36,
+          37,
+          38,
+          39,
+          41,
+          44,
+          45,
+          46,
+          47,
+          48,
+          50,
+          51,
+          54,
+          55,
+          56,
+          57,
+          60,
+          66,
+          69,
+          71
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P1",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Arab",
+        "paragraph": "P2",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Korean",
+        "paragraph": "P1",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          39,
+          60
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          2,
+          6,
+          31,
+          32,
+          33,
+          40
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          3,
+          8,
+          14,
+          19,
+          28,
+          29
+        ]
+      },
+      {
+        "named_as": "Hebrew",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "named_as": "Korean",
+        "token_indices": [
+          27
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      33,
+      35,
+      37,
+      38,
+      42,
+      43,
+      45,
+      47,
+      48,
+      49,
+      50,
+      52,
+      53,
+      54,
+      56,
+      57,
+      62,
+      64,
+      65,
+      67,
+      70,
+      72
+    ],
+    "negative_tone": [
+      2,
+      8,
+      16,
+      33,
+      36,
+      40,
+      55,
+      56,
+      58,
+      60,
+      61,
+      63,
+      64,
+      69,
+      70
+    ]
+  }
+}

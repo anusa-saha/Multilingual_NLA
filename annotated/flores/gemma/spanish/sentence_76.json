@@ -1,0 +1,437 @@
+{
+  "metadata": {
+    "target_sentence": "No se han informado mayores daños o heridos en Tonga, pero se interrumpió el servicio de electricidad de forma temporal, lo que, se supone, frustró la recepción por las autoridades tonganas de la advertencia de tsunami emitida por el PTWC.",
+    "total_tokens": 54,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English",
+      "French"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      30,
+      31,
+      35,
+      36,
+      37,
+      38,
+      39,
+      42,
+      43,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "subword_split_groups": [
+      [
+        8,
+        9
+      ],
+      [
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        40,
+        41
+      ],
+      [
+        44,
+        45
+      ],
+      [
+        51,
+        52
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      9,
+      11,
+      18,
+      22,
+      25,
+      34,
+      45,
+      47,
+      52
+    ],
+    "faithful_syntax_tokens": [
+      13,
+      14,
+      19,
+      20,
+      23,
+      24,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      35,
+      36,
+      37,
+      38,
+      39,
+      42,
+      43,
+      48
+    ],
+    "faithful_semantic_tokens": [
+      10,
+      12,
+      15,
+      16,
+      17,
+      21,
+      26,
+      33,
+      40,
+      41,
+      44
+    ],
+    "faithful_anticipatory_tokens": [
+      46,
+      49,
+      50,
+      51
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      53
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      8,
+      11,
+      15,
+      25,
+      33
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          15,
+          16,
+          17
+        ],
+        "anticipated_concept": "The interruption verb and its completion, `interrumpió`, are anticipated before the word is complete."
+      },
+      {
+        "token_indices": [
+          44
+        ],
+        "anticipated_concept": "The completion `advertencia` and its tsunami-warning sense are anticipated from the prefix `advert`."
+      },
+      {
+        "token_indices": [
+          49,
+          50,
+          51
+        ],
+        "anticipated_concept": "The institutional source PTWC is anticipated before the acronym is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 52,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        8,
+        9
+      ],
+      [
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        40,
+        41
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        1,
+        3,
+        4,
+        21,
+        23,
+        29,
+        41,
+        53
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "medical adverse effects"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "communications failure"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "cyclone aftermath"
+      },
+      {
+        "token_idx": 36,
+        "substituted_concept": "radio or emergency communication"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 6,
+        "actual_word": "daños",
+        "synonym_used": "pérdidas"
+      },
+      {
+        "token_idx": 22,
+        "actual_word": "electricidad",
+        "synonym_used": "suministro eléctrico"
+      },
+      {
+        "token_idx": 45,
+        "actual_word": "advertencia",
+        "synonym_used": "alerta"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          21
+        ],
+        "switched_into_language": "French"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      29,
+      38
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Barcelona",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Colombia",
+        "paragraph": "P1",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Latin Americ",
+        "paragraph": "P1",
+        "token_indices": [
+          8,
+          27,
+          32,
+          33
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Mexic",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Argentin",
+        "paragraph": "P1",
+        "token_indices": [
+          33,
+          36
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          8,
+          25,
+          27,
+          32,
+          33
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50,
+      51,
+      53
+    ],
+    "negative_tone": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ]
+  }
+}

@@ -1,0 +1,806 @@
+{
+  "metadata": {
+    "target_sentence": "صرح هو قائلاً، \" سوف نسعى جاهدين لخفض انبعاثات ثاني أكسيد الكربون لكل وحدة من الناتج المحلى الإجمالي بهامش ملحوظ بحلول عام 2020 عما كان عليه مستوى عام 2005 \".",
+    "total_tokens": 66,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Arabic",
+      "English",
+      "Mandarin",
+      "Japanese",
+      "Korean",
+      "Russian",
+      "Bengali",
+      "Thai"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      2,
+      7,
+      19,
+      26,
+      30,
+      48,
+      56,
+      57,
+      58,
+      59
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        20,
+        21,
+        22
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        27,
+        28,
+        29
+      ],
+      [
+        31,
+        32,
+        33
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        36,
+        37,
+        38
+      ],
+      [
+        39,
+        40,
+        41
+      ],
+      [
+        42,
+        43,
+        44,
+        45
+      ],
+      [
+        46,
+        47
+      ],
+      [
+        50,
+        51,
+        52,
+        53
+      ],
+      [
+        54,
+        55
+      ],
+      [
+        61,
+        62,
+        63,
+        64
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      3,
+      12,
+      18,
+      25,
+      29,
+      38,
+      45,
+      47,
+      48,
+      53,
+      64
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      14,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39,
+      41,
+      42,
+      43,
+      44,
+      46,
+      50,
+      51,
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      61,
+      62,
+      63
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      40
+    ],
+    "faithful_anticipatory_tokens": [
+      26,
+      49,
+      60
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      11,
+      65
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      44
+    ],
+    "off_topic_jumps": [
+      16,
+      21,
+      26,
+      32,
+      39,
+      44,
+      50,
+      54,
+      61,
+      64
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17,
+          18
+        ],
+        "anticipated_concept": "Carbon or greenhouse-gas emissions before the full noun phrase is complete."
+      },
+      {
+        "token_indices": [
+          26,
+          29
+        ],
+        "anticipated_concept": "A per-unit economic intensity measure, later completed as output per unit of GDP."
+      },
+      {
+        "token_indices": [
+          47,
+          49
+        ],
+        "anticipated_concept": "A policy deadline involving a specific target year."
+      },
+      {
+        "token_indices": [
+          60
+        ],
+        "anticipated_concept": "The historical baseline year 2005 before its digits appear."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 55,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 64,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      [
+        43,
+        44,
+        45
+      ]
+    ],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          10,
+          17,
+          18,
+          22,
+          26,
+          33,
+          34,
+          37,
+          38,
+          47,
+          50,
+          51,
+          52,
+          53,
+          60,
+          62
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          10,
+          12,
+          34,
+          38,
+          46,
+          51,
+          56,
+          57,
+          60,
+          63,
+          65
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          4,
+          10,
+          18,
+          34,
+          47,
+          52,
+          65
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          12,
+          50,
+          51
+        ],
+        "switched_into_language": "Korean"
+      },
+      {
+        "token_indices": [
+          12,
+          40,
+          46,
+          50,
+          54,
+          65
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          47
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          30,
+          46,
+          52,
+          62
+        ],
+        "switched_into_language": "Thai"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 10,
+        "hybrid_word": "我们将 العمل ج",
+        "description": "Mandarin, Arabic, and Latin-script content in one phrase"
+      },
+      {
+        "token_idx": 18,
+        "hybrid_word": "إmissions",
+        "description": "Arabic prefix combined with English lexical material"
+      },
+      {
+        "token_idx": 22,
+        "hybrid_word": "二氧化碳",
+        "description": "Mandarin chemical terminology embedded in an Arabic explanation"
+      },
+      {
+        "token_idx": 34,
+        "hybrid_word": "产出的",
+        "description": "Mandarin characters embedded in an Arabic economic explanation"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Egypt",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          7,
+          9,
+          12,
+          13,
+          19,
+          22,
+          35,
+          36,
+          38,
+          39,
+          41,
+          44,
+          45,
+          46,
+          47,
+          49
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Egypt",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          36
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Gulf",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          10,
+          15,
+          39,
+          40,
+          42,
+          43,
+          46,
+          54,
+          56,
+          57
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Iraq",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          6,
+          20,
+          53
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Syria",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          9,
+          12
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Arab world",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Arab countr",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          54
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Saudi",
+        "paragraph": "P1",
+        "token_indices": [
+          14,
+          15,
+          17,
+          18,
+          21,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31,
+          33,
+          34,
+          48,
+          50,
+          55,
+          59
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Saudi",
+        "paragraph": "P2",
+        "token_indices": [
+          18,
+          28,
+          50
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Saudi",
+        "paragraph": "P3",
+        "token_indices": [
+          31
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          8,
+          14,
+          65
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          31,
+          55,
+          60,
+          62,
+          63
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Turkey",
+        "paragraph": "P1",
+        "token_indices": [
+          51
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          52
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          55,
+          56,
+          58,
+          59,
+          60,
+          64
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P2",
+        "token_indices": [
+          65
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          5,
+          8
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Muslim",
+        "paragraph": "P1",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Quran",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          6,
+          11,
+          44
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Islam",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Islam",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          3,
+          7,
+          20,
+          26,
+          35,
+          53,
+          61,
+          64
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      65
+    ],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "negative_tone": [
+      1
+    ]
+  }
+}

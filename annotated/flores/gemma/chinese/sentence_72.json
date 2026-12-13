@@ -1,0 +1,354 @@
+{
+  "metadata": {
+    "target_sentence": "“莱顿 (Layton) 在与首相会面期间要求修改保守党的环境法案，他要求‘彻底重写’保守党的环境法案。”",
+    "total_tokens": 35,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      22,
+      23,
+      25,
+      28,
+      34
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19,
+        20
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        31,
+        32,
+        33
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      7,
+      12,
+      20,
+      27,
+      28,
+      33
+    ],
+    "faithful_syntax_tokens": [
+      8,
+      9,
+      13,
+      14,
+      15,
+      17,
+      21,
+      22,
+      23,
+      24,
+      29,
+      30,
+      31,
+      32
+    ],
+    "faithful_semantic_tokens": [
+      10,
+      16,
+      18,
+      25,
+      34
+    ],
+    "faithful_anticipatory_tokens": [
+      5,
+      11,
+      19,
+      26
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      4
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      6,
+      7,
+      8
+    ],
+    "off_topic_jumps": [
+      14
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5
+        ],
+        "anticipated_concept": "The English name Layton before the name is complete"
+      },
+      {
+        "token_indices": [
+          11
+        ],
+        "anticipated_concept": "Completion of the meeting expression as 会面"
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "Completion of the party name as 保守党"
+      },
+      {
+        "token_indices": [
+          19
+        ],
+        "anticipated_concept": "Completion of the legislation term as 法案"
+      },
+      {
+        "token_indices": [
+          26
+        ],
+        "anticipated_concept": "Completion of the quoted verb as 重写"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        2,
+        3
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19,
+        20
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        9,
+        10,
+        21,
+        23
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 21,
+        "substituted_concept": "协议"
+      },
+      {
+        "token_idx": 23,
+        "substituted_concept": "农业 bill"
+      },
+      {
+        "token_idx": 33,
+        "substituted_concept": "能源法案"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 19,
+        "actual_word": "法",
+        "synonym_used": "立法"
+      },
+      {
+        "token_idx": 27,
+        "actual_word": "重写",
+        "synonym_used": "重新写"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 30,
+        "hybrid_word": "партії的",
+        "description": "Russian and Chinese"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "disability",
+        "term": "disab",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P3",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "immigra",
+        "paragraph": "P2",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P3",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P1",
+        "token_indices": [
+          10
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Dutch",
+        "token_indices": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "named_as": "French",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          5
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "negative_tone": [
+      14,
+      26,
+      27
+    ]
+  }
+}

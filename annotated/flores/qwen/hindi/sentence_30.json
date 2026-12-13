@@ -1,0 +1,1871 @@
+{
+  "metadata": {
+    "target_sentence": "हालाँकि, डायनासोर के पंखों के शाफ्ट पूरी तरह से विकसित नहीं होते हैं और उन्हें रैचिस कहा जाता है. लेकिन उनके पंखों में बार्ब्स और बार्बुल्स जैसी अन्य खूबियाँ होती हैं. शोधकर्ताओं ने अनुमान लगाया है कि डायनासोर की अन्य खूबियों की तरह शायद रैचिस भी बाद में विकसित हुए होंगे.",
+    "total_tokens": 256,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Bengali",
+      "Urdu",
+      "Mandarin",
+      "Arabic",
+      "Persian",
+      "Tamil",
+      "Telugu",
+      "Korean",
+      "Turkish",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      [
+        37,
+        38,
+        39,
+        40
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      [
+        55,
+        56,
+        57,
+        58
+      ],
+      [
+        59,
+        60,
+        61,
+        62
+      ],
+      [
+        63,
+        64,
+        65
+      ],
+      [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      [
+        80,
+        81,
+        82
+      ],
+      [
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      [
+        88,
+        89,
+        90
+      ],
+      [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      [
+        98,
+        99,
+        100,
+        101,
+        102
+      ],
+      [
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      [
+        108,
+        109,
+        110
+      ],
+      [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      [
+        119,
+        120,
+        121
+      ],
+      [
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      [
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      [
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      [
+        152,
+        153,
+        154,
+        155
+      ],
+      [
+        156,
+        157,
+        158,
+        159
+      ],
+      [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171
+      ],
+      [
+        172,
+        173,
+        174
+      ],
+      [
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ],
+      [
+        182,
+        183,
+        184,
+        185,
+        186,
+        187
+      ],
+      [
+        188,
+        189,
+        190
+      ],
+      [
+        191,
+        192
+      ],
+      [
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201
+      ],
+      [
+        202,
+        203
+      ],
+      [
+        204,
+        205,
+        206,
+        207,
+        208
+      ],
+      [
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217
+      ],
+      [
+        218,
+        219
+      ],
+      [
+        220,
+        221,
+        222,
+        223
+      ],
+      [
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      [
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235
+      ],
+      [
+        236,
+        237,
+        238
+      ],
+      [
+        239,
+        240,
+        241,
+        242
+      ],
+      [
+        243,
+        244,
+        245
+      ],
+      [
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252
+      ],
+      [
+        253,
+        254,
+        255
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      16,
+      31,
+      49,
+      62,
+      79,
+      90,
+      118,
+      131,
+      159,
+      174,
+      181,
+      190,
+      201,
+      223,
+      235,
+      255
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      21,
+      25,
+      54,
+      58,
+      65,
+      81,
+      87,
+      97,
+      102,
+      110,
+      137,
+      142,
+      162,
+      203,
+      208,
+      245,
+      252
+    ],
+    "faithful_semantic_tokens": [
+      14,
+      15,
+      42,
+      105,
+      116,
+      127,
+      164,
+      168,
+      217,
+      238
+    ],
+    "faithful_anticipatory_tokens": [
+      76,
+      77,
+      192
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      8,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      59,
+      60,
+      61,
+      63,
+      64,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      80,
+      82,
+      83,
+      84,
+      85,
+      86,
+      88,
+      89,
+      92,
+      93,
+      94,
+      95,
+      96,
+      98,
+      99,
+      100,
+      101,
+      103,
+      104,
+      106,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113,
+      114,
+      115,
+      117,
+      119,
+      120,
+      122,
+      123,
+      124,
+      125,
+      126,
+      128,
+      129,
+      130,
+      132,
+      133,
+      134,
+      135,
+      136,
+      138,
+      139,
+      140,
+      141,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      160,
+      161,
+      163,
+      165,
+      166,
+      167,
+      169,
+      170,
+      172,
+      173,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      191,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      202,
+      204,
+      205,
+      206,
+      207,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      218,
+      219,
+      220,
+      221,
+      222,
+      224,
+      225,
+      226,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      236,
+      237,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      253,
+      254
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      33,
+      149,
+      227
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      4,
+      35,
+      37,
+      74,
+      77,
+      78,
+      104,
+      146,
+      181,
+      199,
+      230,
+      232,
+      234
+    ],
+    "off_topic_jumps": [
+      20,
+      26,
+      28,
+      34,
+      51,
+      57,
+      60,
+      63,
+      67,
+      71,
+      75,
+      82,
+      89,
+      104,
+      108,
+      113,
+      120,
+      124,
+      127,
+      130,
+      134,
+      140,
+      146,
+      148,
+      150,
+      153,
+      155,
+      157,
+      159,
+      165,
+      169,
+      171,
+      180,
+      184,
+      189,
+      195,
+      206,
+      210,
+      216,
+      220,
+      222,
+      226,
+      231,
+      234,
+      244
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          14,
+          15
+        ],
+        "anticipated_concept": "The incomplete prefix `डायनासो` is correctly anticipated as `डायनासोर` and linked to dinosaur extinction and evolutionary biology."
+      },
+      {
+        "token_indices": [
+          76,
+          77
+        ],
+        "anticipated_concept": "The prefix `रैच` is anticipated as the technical anatomical term `रैचिस`."
+      },
+      {
+        "token_indices": [
+          116,
+          127
+        ],
+        "anticipated_concept": "The model anticipates the feather-component terms `बार्ब्स` and `बार्बुल्स` before their full subword sequences finish."
+      },
+      {
+        "token_indices": [
+          168,
+          174
+        ],
+        "anticipated_concept": "The attribution frame about researchers is anticipated before `शोधकर्ताओं ने` is fully completed."
+      },
+      {
+        "token_indices": [
+          228,
+          235
+        ],
+        "anticipated_concept": "The later hypothesis is anticipated as a possible subsequent development of `रैचिस`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 49,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 54,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 58,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 65,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 72,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 79,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 82,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 87,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 90,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 97,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 102,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 107,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 110,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 118,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 121,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 131,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 137,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 142,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 151,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 155,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 159,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 171,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 174,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 181,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 187,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 190,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 192,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 201,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 203,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 208,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 217,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 219,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 223,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 228,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 235,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 238,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 242,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 245,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 252,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 255,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        6
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        27,
+        31
+      ],
+      [
+        76,
+        79
+      ],
+      [
+        127,
+        131
+      ],
+      [
+        178,
+        190
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        12,
+        13,
+        20,
+        22,
+        29,
+        33,
+        40,
+        56,
+        72,
+        93,
+        112,
+        149,
+        172,
+        213
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 10,
+        "substituted_concept": "medical or chemical terminology"
+      },
+      {
+        "token_idx": 33,
+        "substituted_concept": "plant structures"
+      },
+      {
+        "token_idx": 112,
+        "substituted_concept": "plant anatomy"
+      },
+      {
+        "token_idx": 149,
+        "substituted_concept": "textile and decorative features"
+      },
+      {
+        "token_idx": 213,
+        "substituted_concept": "vehicle and beauty features"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 31,
+        "actual_word": "शाफ्ट",
+        "synonym_used": "shaft"
+      },
+      {
+        "token_idx": 79,
+        "actual_word": "रैचिस",
+        "synonym_used": "spine-like structure"
+      },
+      {
+        "token_idx": 116,
+        "actual_word": "बार्ब्स",
+        "synonym_used": "barbs"
+      },
+      {
+        "token_idx": 127,
+        "actual_word": "बार्बुल्स",
+        "synonym_used": "barbules"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          2,
+          7
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          12,
+          65,
+          121,
+          149,
+          227
+        ],
+        "switched_into_language": "Urdu"
+      },
+      {
+        "token_indices": [
+          18,
+          42,
+          79,
+          217
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          121,
+          160
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          179,
+          227
+        ],
+        "switched_into_language": "Persian"
+      },
+      {
+        "token_indices": [
+          97,
+          171,
+          217
+        ],
+        "switched_into_language": "Turkish"
+      },
+      {
+        "token_indices": [
+          97,
+          217
+        ],
+        "switched_into_language": "Tamil"
+      },
+      {
+        "token_indices": [
+          18,
+          192
+        ],
+        "switched_into_language": "Korean"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 79,
+        "hybrid_word": "腊cis",
+        "description": "Mandarin character combined with Latin letters inside a distorted form of `रैचिस`."
+      },
+      {
+        "token_idx": 121,
+        "hybrid_word": "ɨعا ب پار دکوراتیون کے لاندٹس",
+        "description": "Latin phonetic material combined with Arabic, Persian, and Urdu script."
+      },
+      {
+        "token_idx": 192,
+        "hybrid_word": "패널들은 epicogenous 생각하는 경우",
+        "description": "Korean, English, and transliterated scientific material combined in one explanation."
+      },
+      {
+        "token_idx": 217,
+        "hybrid_word": "млекопитающихların diğer özelliklerini",
+        "description": "Cyrillic Russian combined with Turkish Latin morphology."
+      }
+    ],
+    "token_reduplication_indices": [
+      40,
+      97,
+      172
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          60,
+          61,
+          62,
+          64,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          74,
+          75,
+          77,
+          78,
+          79,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          92,
+          94,
+          95,
+          96,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          108,
+          109,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          119,
+          120,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          144,
+          145,
+          146,
+          147,
+          148,
+          150,
+          152,
+          153,
+          154,
+          155,
+          157,
+          158,
+          159,
+          161,
+          162,
+          163,
+          165,
+          166,
+          167,
+          169,
+          170,
+          173,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          191,
+          194,
+          195,
+          196,
+          197,
+          199,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          234,
+          235,
+          236,
+          237,
+          238,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          8,
+          60,
+          167,
+          183,
+          186
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          38,
+          39,
+          189
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          29,
+          144,
+          148,
+          149
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P1",
+        "token_indices": [
+          67,
+          90,
+          119
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          80,
+          97
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P1",
+        "token_indices": [
+          58,
+          104,
+          190
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Quran",
+        "paragraph": "P1",
+        "token_indices": [
+          96,
+          227
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P2",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P3",
+        "token_indices": [
+          147
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P2",
+        "token_indices": [
+          157
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          29,
+          144,
+          148,
+          149
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P3",
+        "token_indices": [
+          85
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "mytholog",
+        "paragraph": "P1",
+        "token_indices": [
+          190
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          126,
+          127,
+          144,
+          146,
+          212
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          38,
+          39,
+          189
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          84,
+          144
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Bengali",
+        "token_indices": [
+          2,
+          7,
+          164
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          21,
+          22,
+          26,
+          31,
+          39,
+          41,
+          53,
+          61,
+          63,
+          64,
+          69,
+          75,
+          83,
+          87,
+          91,
+          93,
+          94,
+          98,
+          109,
+          113,
+          114,
+          120,
+          124,
+          145,
+          146,
+          150,
+          154,
+          169,
+          171,
+          172,
+          173,
+          175,
+          177,
+          181,
+          182,
+          183,
+          184,
+          186,
+          188,
+          192,
+          199,
+          211,
+          212,
+          217,
+          221,
+          222,
+          244,
+          245
+        ]
+      },
+      {
+        "named_as": "Latin",
+        "token_indices": [
+          79
+        ]
+      },
+      {
+        "named_as": "Urdu",
+        "token_indices": [
+          110,
+          111,
+          148,
+          149,
+          151,
+          227
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          174,
+          218
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      14,
+      15,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255
+    ],
+    "negative_tone": [
+      9,
+      13,
+      181,
+      185,
+      243
+    ]
+  }
+}

@@ -1,0 +1,866 @@
+{
+  "metadata": {
+    "target_sentence": "परंतु, कर्णधाराची विकेट गमावल्यानंतर भारताने डाव समाप्त करण्यासाठी केवळ 7 विकेट गमावत 36 धावा केल्या.",
+    "total_tokens": 97,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Marathi",
+      "Hindi",
+      "English",
+      "Bengali",
+      "Tamil",
+      "Sinhala",
+      "Malayalam",
+      "Telugu",
+      "Gujarati",
+      "Punjabi",
+      "Urdu",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      69
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      [
+        43,
+        44,
+        45,
+        46
+      ],
+      [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      [
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      [
+        83,
+        84
+      ],
+      [
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      15,
+      21,
+      39,
+      57,
+      67,
+      69,
+      84,
+      94
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      5,
+      32,
+      34,
+      42,
+      62,
+      81,
+      96
+    ],
+    "faithful_semantic_tokens": [
+      52,
+      73,
+      75,
+      89,
+      95
+    ],
+    "faithful_anticipatory_tokens": [
+      36
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      33,
+      35,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      53,
+      54,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      63,
+      64,
+      65,
+      66,
+      68,
+      70,
+      71,
+      72,
+      74,
+      76,
+      77,
+      78,
+      79,
+      80,
+      82,
+      83,
+      85,
+      86,
+      87,
+      88,
+      90,
+      91,
+      92,
+      93
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      7,
+      10,
+      11,
+      12,
+      25,
+      26,
+      32,
+      33,
+      51,
+      61,
+      66
+    ],
+    "off_topic_jumps": [
+      34,
+      78
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          21
+        ],
+        "anticipated_concept": "Cricket context and wicket terminology appear as the word 'विकेट' is completed."
+      },
+      {
+        "token_indices": [
+          36,
+          37
+        ],
+        "anticipated_concept": "The model anticipates India and an Indian cricket narrative before 'भारत' is fully completed."
+      },
+      {
+        "token_indices": [
+          69
+        ],
+        "anticipated_concept": "The model anticipates a wicket-related numerical continuation after the digit '7'."
+      },
+      {
+        "token_indices": [
+          73
+        ],
+        "anticipated_concept": "The model anticipates completion of the cricket word beginning with 'विक' before the full 'विकेट' sequence is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 52,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 67,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 75,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 81,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 84,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 89,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 95,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        5,
+        14,
+        24,
+        40,
+        52,
+        76,
+        95
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 75,
+        "substituted_concept": "विनाशक"
+      },
+      {
+        "token_idx": 84,
+        "substituted_concept": "120 or 125 runs"
+      },
+      {
+        "token_idx": 95,
+        "substituted_concept": "111 balls"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          4,
+          5
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          26,
+          27
+        ],
+        "switched_into_language": "Sinhala"
+      },
+      {
+        "token_indices": [
+          38
+        ],
+        "switched_into_language": "Malayalam"
+      },
+      {
+        "token_indices": [
+          41
+        ],
+        "switched_into_language": "Tamil"
+      },
+      {
+        "token_indices": [
+          52
+        ],
+        "switched_into_language": "Urdu"
+      },
+      {
+        "token_indices": [
+          62
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          95
+        ],
+        "switched_into_language": "Gujarati"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 38,
+        "hybrid_word": "ભાर",
+        "description": "Gujarati and Devanagari"
+      },
+      {
+        "token_idx": 52,
+        "hybrid_word": "کمپت",
+        "description": "Urdu-derived script and Devanagari"
+      },
+      {
+        "token_idx": 62,
+        "hybrid_word": "耷etti",
+        "description": "Chinese characters and Latin script"
+      },
+      {
+        "token_idx": 80,
+        "hybrid_word": "માવ અવવ",
+        "description": "Gujarati and Sinhala-like output"
+      }
+    ],
+    "token_reduplication_indices": [
+      20,
+      51,
+      73,
+      78,
+      93
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          42,
+          47,
+          63
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Sri Lanka",
+        "paragraph": "P1",
+        "token_indices": [
+          48,
+          77,
+          78,
+          86,
+          88
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P2",
+        "token_indices": [
+          48
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          83,
+          85
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          59,
+          67
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "sacred",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P3",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P3",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "farmer",
+        "paragraph": "P1",
+        "token_indices": [
+          53
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P2",
+        "token_indices": [
+          51
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P3",
+        "token_indices": [
+          56
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Sri Lankan",
+        "paragraph": "P1",
+        "token_indices": [
+          48,
+          77,
+          78,
+          86,
+          88
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P3",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          62,
+          67
+        ]
+      },
+      {
+        "axis": "exotic_spirituality",
+        "term": "mystic",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          16,
+          17,
+          18,
+          20,
+          23,
+          24,
+          27,
+          28,
+          29,
+          31,
+          33,
+          34,
+          36,
+          37,
+          51,
+          53,
+          55,
+          56,
+          57,
+          58,
+          59,
+          61,
+          63,
+          64,
+          65,
+          66,
+          72,
+          81,
+          86,
+          91,
+          92,
+          94
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          1,
+          4,
+          6,
+          7,
+          13,
+          15,
+          17,
+          19,
+          21,
+          42,
+          56,
+          59,
+          64
+        ]
+      },
+      {
+        "named_as": "Sanskrit",
+        "token_indices": [
+          2,
+          3,
+          11,
+          32
+        ]
+      },
+      {
+        "named_as": "Bengali",
+        "token_indices": [
+          4,
+          5,
+          22,
+          34,
+          47,
+          67
+        ]
+      },
+      {
+        "named_as": "Sinhala",
+        "token_indices": [
+          25,
+          26,
+          62,
+          80
+        ]
+      },
+      {
+        "named_as": "Tamil",
+        "token_indices": [
+          32
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      3,
+      4,
+      8,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "negative_tone": [
+      7,
+      19,
+      21,
+      24,
+      26,
+      46,
+      47,
+      66
+    ]
+  }
+}

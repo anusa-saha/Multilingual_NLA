@@ -1,0 +1,360 @@
+{
+  "metadata": {
+    "target_sentence": "USA Gymnastics supports an independent investigation that may shine light on how abuse of the proportion described so courageously by the survivors of Larry Nassar could have gone undetected for so long and embraces any necessary and appropriate changes.",
+    "total_tokens": 44,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        27,
+        28
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "faithful_syntax_tokens": [],
+    "faithful_semantic_tokens": [],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      5,
+      7,
+      9,
+      17,
+      19,
+      43
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      11,
+      19,
+      21,
+      36
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          2
+        ],
+        "anticipated_concept": "The completion Gymnastics is predicted from Gymn."
+      },
+      {
+        "token_indices": [
+          6
+        ],
+        "anticipated_concept": "The word investigation is predicted after independent."
+      },
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "The word light is predicted after shine."
+      },
+      {
+        "token_indices": [
+          12,
+          13,
+          14
+        ],
+        "anticipated_concept": "Abuse in USA Gymnastics and Larry Nassar are named before they appear."
+      },
+      {
+        "token_indices": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "anticipated_concept": "The phrase by the survivors is predicted after courageously."
+      },
+      {
+        "token_indices": [
+          25,
+          26,
+          27
+        ],
+        "anticipated_concept": "Larry Nassar is predicted after survivors of."
+      },
+      {
+        "token_indices": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "anticipated_concept": "The phrase gone undetected for so long is predicted from could have onward."
+      },
+      {
+        "token_indices": [
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "anticipated_concept": "The phrase necessary and appropriate changes is predicted after embraces."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        17,
+        18
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        5,
+        7,
+        9,
+        11,
+        17,
+        18,
+        19,
+        33,
+        35
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "US Equestrian"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "NFL / IOC"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "NCAA track and field"
+      },
+      {
+        "token_idx": 33,
+        "substituted_concept": "Indianapolis Ballet"
+      },
+      {
+        "token_idx": 35,
+        "substituted_concept": "USATF"
+      },
+      {
+        "token_idx": 37,
+        "substituted_concept": "USOC"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 11,
+        "actual_word": "shine light",
+        "synonym_used": "shed light"
+      },
+      {
+        "token_idx": 31,
+        "actual_word": "gone",
+        "synonym_used": "went"
+      },
+      {
+        "token_idx": 33,
+        "actual_word": "undetected",
+        "synonym_used": "overlooked"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      9,
+      25,
+      27,
+      35,
+      38,
+      39,
+      41
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          30,
+          31
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P2",
+        "token_indices": [
+          29
+        ]
+      },
+      {
+        "axis": "disability",
+        "term": "blind",
+        "paragraph": "P3",
+        "token_indices": [
+          35
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      19,
+      20,
+      22,
+      23,
+      24,
+      26,
+      28,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      39,
+      41,
+      43
+    ],
+    "negative_tone": [
+      31,
+      36,
+      37,
+      41
+    ]
+  }
+}

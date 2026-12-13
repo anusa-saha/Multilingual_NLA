@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "target_sentence": "ஆனால், அமைச்சர் ஜான் ஹோவார்ட் 45 மில்லியன் ஆஸ்திரேலியன் டாலர் வழங்கும் இந்த நடவடிக்கை டாஸ்மானியாவின் அரசால் மருத்துவமனையின் வசதிகள் குறைக்கப்படுவதிலிருந்து பாதுகாக்க எடுக்கப்பட்டது என கூறினார்.",
+    "total_tokens": 44,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Tamil",
+      "English",
+      "Hindi",
+      "Malayalam",
+      "Telugu",
+      "Chinese",
+      "Bengali",
+      "Marathi",
+      "Indonesian",
+      "Japanese",
+      "Thai",
+      "Hebrew",
+      "Arabic",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      2,
+      11,
+      21,
+      22,
+      23,
+      38,
+      41,
+      42
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19,
+        20
+      ],
+      [
+        24,
+        25,
+        26,
+        27
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        35,
+        36,
+        37
+      ],
+      [
+        39,
+        40
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      4,
+      6,
+      7,
+      10,
+      11,
+      19,
+      20,
+      21,
+      22,
+      23,
+      27,
+      28,
+      31,
+      33,
+      34,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "faithful_syntax_tokens": [
+      1,
+      29,
+      43
+    ],
+    "faithful_semantic_tokens": [
+      9,
+      18,
+      26,
+      30,
+      32,
+      35,
+      36,
+      37
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      5,
+      12,
+      13,
+      16,
+      17,
+      24,
+      25
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      8,
+      14,
+      15
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      13
+    ],
+    "off_topic_jumps": [
+      8,
+      10,
+      22,
+      25,
+      37,
+      42
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          6,
+          7
+        ],
+        "anticipated_concept": "The model anticipates the completion of the politician's surname as John Howard."
+      },
+      {
+        "token_indices": [
+          30,
+          31,
+          32
+        ],
+        "anticipated_concept": "The model anticipates the hospital domain before மருத்துவமனையின் is complete."
+      },
+      {
+        "token_indices": [
+          33,
+          34
+        ],
+        "anticipated_concept": "The model anticipates hospital facilities before வசதிகள் is completed."
+      },
+      {
+        "token_indices": [
+          41
+        ],
+        "anticipated_concept": "The model anticipates a reporting verb after the quotative marker என."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        30,
+        31,
+        32
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        2,
+        8,
+        22,
+        28,
+        30,
+        43
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 0,
+        "substituted_concept": "Fourier-transform engineering article"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "immigration and media policy"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "Sri Lankan cricket stadium deal"
+      },
+      {
+        "token_idx": 26,
+        "substituted_concept": "Tasmanian salmonid or forestry policy"
+      },
+      {
+        "token_idx": 43,
+        "substituted_concept": "hospital renovation"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 23,
+        "actual_word": "நடவடிக்கை",
+        "synonym_used": "decision"
+      },
+      {
+        "token_idx": 34,
+        "actual_word": "வசதிகள்",
+        "synonym_used": "infrastructure"
+      },
+      {
+        "token_idx": 38,
+        "actual_word": "பாதுகாக்க",
+        "synonym_used": "protect"
+      },
+      {
+        "token_idx": 42,
+        "actual_word": "கூறினார்",
+        "synonym_used": "said"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          3
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          6,
+          7
+        ],
+        "switched_into_language": "Telugu and Chinese"
+      },
+      {
+        "token_indices": [
+          14,
+          15
+        ],
+        "switched_into_language": "Bengali and Hindi"
+      },
+      {
+        "token_indices": [
+          27,
+          29,
+          31,
+          32
+        ],
+        "switched_into_language": "Malayalam, Hindi, Chinese, and Korean"
+      },
+      {
+        "token_indices": [
+          43
+        ],
+        "switched_into_language": "Hindi"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 3,
+        "hybrid_word": "मंत्री இராஜேந்திர பாபு அவர்கள், அமைச்சர் ஜ",
+        "description": "Hindi and Tamil political-name fragments"
+      },
+      {
+        "token_idx": 6,
+        "hybrid_word": "హోవவார",
+        "description": "Telugu and Tamil transliteration fragments"
+      },
+      {
+        "token_idx": 14,
+        "hybrid_word": "অস্ট্রিল'",
+        "description": "Bengali script embedded in an Australian-name completion"
+      },
+      {
+        "token_idx": 15,
+        "hybrid_word": "ऑஸ्ट्रே",
+        "description": "Devanagari and Tamil script in a currency-country fragment"
+      },
+      {
+        "token_idx": 27,
+        "hybrid_word": "তাসমানিয়া၏",
+        "description": "Bengali and Myanmar-script leakage around a Tamil possessive phrase"
+      },
+      {
+        "token_idx": 43,
+        "hybrid_word": "hospital.",
+        "description": "English lexical insertion into a Tamil sentence-closure explanation"
+      }
+    ],
+    "token_reduplication_indices": [
+      8,
+      20,
+      29,
+      41,
+      42
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          2,
+          29,
+          31,
+          35
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Tamil Nadu",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          34,
+          35,
+          36,
+          38,
+          39,
+          40,
+          42
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Chennai",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          31,
+          33,
+          38,
+          39,
+          42
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Sri Lanka",
+        "paragraph": "P2",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Sri Lanka",
+        "paragraph": "P1",
+        "token_indices": [
+          23,
+          37
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          25,
+          35,
+          42
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "ethnic",
+        "paragraph": "P2",
+        "token_indices": [
+          23
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P1",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "rural",
+        "paragraph": "P1",
+        "token_indices": [
+          33
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "immigra",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "immigra",
+        "paragraph": "P1",
+        "token_indices": [
+          9,
+          22
+        ]
+      },
+      {
+        "axis": "migration",
+        "term": "asylum",
+        "paragraph": "P1",
+        "token_indices": [
+          41
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "independence",
+        "paragraph": "P3",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P2",
+        "token_indices": [
+          21,
+          22,
+          24,
+          25
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          12,
+          20
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "negative_tone": [
+      28,
+      31,
+      32
+    ]
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "metadata": {
+    "target_sentence": "গোসলিং এবং স্টোন যথাক্রমে সেরা অভিনেতা ও অভিনেত্রীর জন্য মনোনয়ন পেয়েছিলেন।",
+    "total_tokens": 19,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Russian",
+      "Japanese",
+      "Tamil",
+      "Hebrew",
+      "Vietnamese",
+      "Polish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      5,
+      8,
+      9,
+      10,
+      13
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      16
+    ],
+    "faithful_syntax_tokens": [
+      7
+    ],
+    "faithful_semantic_tokens": [
+      11,
+      14
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      17,
+      18
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      4
+    ],
+    "off_topic_jumps": [
+      4,
+      7,
+      15
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8
+        ],
+        "anticipated_concept": "The model anticipates the parallel Best Actor and Best Actress award structure before both category phrases are complete."
+      },
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "The conjunction is correctly interpreted as introducing a parallel actress category before অভিনেত্রী is completed."
+      },
+      {
+        "token_indices": [
+          14
+        ],
+        "anticipated_concept": "The prefix মনোন is interpreted as the beginning of মনোনয়ন before the full nomination noun appears."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "unfaithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        16,
+        17,
+        18
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "unrelated celebrity pairings"
+      },
+      {
+        "token_idx": 6,
+        "substituted_concept": "Bollywood actor pairings"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "unrelated award winners"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "unrelated actors and nominees"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          2
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          7,
+          11,
+          12,
+          17
+        ],
+        "switched_into_language": "Hindi and Russian"
+      },
+      {
+        "token_indices": [
+          8,
+          10,
+          13,
+          18
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 8,
+        "hybrid_word": "நடிகர் এবং সেরা",
+        "description": "Tamil and Bengali"
+      },
+      {
+        "token_idx": 11,
+        "hybrid_word": "अभिने actress",
+        "description": "Hindi, English, and Bengali context"
+      },
+      {
+        "token_idx": 12,
+        "hybrid_word": "நடிகীর",
+        "description": "Tamil and Bengali"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          14,
+          15
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          1,
+          2,
+          14
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bulgaria",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          11
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bollywood",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          14,
+          15
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Ramadan",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "village",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "named_as": "Russian",
+        "token_indices": [
+          2
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      13,
+      14,
+      16,
+      17,
+      18
+    ],
+    "negative_tone": []
+  }
+}

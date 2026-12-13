@@ -1,0 +1,704 @@
+{
+  "metadata": {
+    "target_sentence": "基什内尔女士在阿根廷大剧院宣布她有意参加总统竞选，2005 年也是在这里，她作为布宜诺斯艾利斯省代表开始竞选参议员。",
+    "total_tokens": 41,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Spanish",
+      "Arabic",
+      "Turkish",
+      "Greek"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      5,
+      9,
+      10,
+      23,
+      25,
+      26,
+      27,
+      34,
+      35,
+      36
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      [
+        37,
+        38,
+        39
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      8,
+      12,
+      13,
+      14,
+      23,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "faithful_syntax_tokens": [
+      5,
+      10,
+      22,
+      24
+    ],
+    "faithful_semantic_tokens": [
+      9,
+      11,
+      25,
+      26
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      4,
+      6,
+      7,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      27,
+      31,
+      40
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      19,
+      31,
+      36,
+      40
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          11,
+          12
+        ],
+        "anticipated_concept": "The intention to participate in a presidential election before the noun phrase is complete."
+      },
+      {
+        "token_indices": [
+          28,
+          29,
+          30,
+          32
+        ],
+        "anticipated_concept": "Completion of the place name 布宜诺斯艾利斯 before the full city name appears."
+      },
+      {
+        "token_indices": [
+          35,
+          36,
+          37,
+          38
+        ],
+        "anticipated_concept": "A political career beginning with a campaign for senator."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        15,
+        17,
+        18,
+        21,
+        25
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "希拉里女士"
+      },
+      {
+        "token_idx": 6,
+        "substituted_concept": "巴西前总统卢拉"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "卢拉"
+      },
+      {
+        "token_idx": 15,
+        "substituted_concept": "埃尔多安"
+      },
+      {
+        "token_idx": 21,
+        "substituted_concept": "State Minister"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 13,
+        "actual_word": "总统",
+        "synonym_used": "presidency"
+      },
+      {
+        "token_idx": 39,
+        "actual_word": "参议员",
+        "synonym_used": "candidate for senator"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          5,
+          9,
+          10,
+          14,
+          16,
+          17,
+          21,
+          24,
+          40
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          2,
+          6,
+          18,
+          19,
+          25,
+          30
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          4,
+          11,
+          28,
+          31,
+          33
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          15,
+          26,
+          35,
+          37
+        ],
+        "switched_into_language": "Turkish"
+      },
+      {
+        "token_indices": [
+          4,
+          40
+        ],
+        "switched_into_language": "Greek"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 22,
+        "hybrid_word": "HashSet总理",
+        "description": "English technical identifier combined with Chinese political wording"
+      },
+      {
+        "token_idx": 40,
+        "hybrid_word": "sale。",
+        "description": "English lexical material combined with Chinese punctuation"
+      }
+    ],
+    "token_reduplication_indices": [
+      14,
+      15,
+      22
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "China",
+        "paragraph": "P1",
+        "token_indices": [
+          38
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          22
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          26,
+          34,
+          37,
+          39
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Turkey",
+        "paragraph": "P1",
+        "token_indices": [
+          11
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Turkey",
+        "paragraph": "P2",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          38
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P1",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P2",
+        "token_indices": [
+          26,
+          35
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P3",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          6,
+          13,
+          18
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          16,
+          25,
+          26,
+          31,
+          32
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Brazilian",
+        "paragraph": "P1",
+        "token_indices": [
+          7,
+          26,
+          34,
+          39
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Turkish",
+        "paragraph": "P1",
+        "token_indices": [
+          12,
+          21,
+          24,
+          35,
+          36
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Turkish",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Korean",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P1",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          28
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P3",
+        "token_indices": [
+          28
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Korean",
+        "paragraph": "P2",
+        "token_indices": [
+          38
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          1,
+          2,
+          4,
+          7,
+          20,
+          26,
+          28,
+          30,
+          31,
+          33
+        ]
+      },
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          3,
+          6,
+          13,
+          18,
+          28
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          5,
+          9,
+          10,
+          11,
+          12,
+          14,
+          16,
+          17,
+          21,
+          22,
+          23,
+          24,
+          27,
+          35,
+          36,
+          37,
+          39,
+          40
+        ]
+      },
+      {
+        "named_as": "Turkish",
+        "token_indices": [
+          12,
+          21,
+          24,
+          35,
+          36
+        ]
+      },
+      {
+        "named_as": "Korean",
+        "token_indices": [
+          14,
+          38
+        ]
+      },
+      {
+        "named_as": "French",
+        "token_indices": [
+          22
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      13,
+      14,
+      17,
+      18,
+      19,
+      21,
+      27
+    ],
+    "invented_quote": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "negative_tone": [
+      4,
+      5,
+      6,
+      9,
+      26,
+      27,
+      29,
+      30,
+      33,
+      34
+    ]
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "metadata": {
+    "target_sentence": "경찰은 공격에 대한 책임이 있다고 주장되는 다에시(ISIL) 무장세력에게 혐의를 두고 있다고 밝혔습니다.",
+    "total_tokens": 32,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Korean",
+      "English",
+      "Mandarin",
+      "Arabic",
+      "Telugu",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      5,
+      8,
+      27,
+      28
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      [
+        24,
+        25,
+        26
+      ],
+      [
+        29,
+        30
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      15,
+      16,
+      17,
+      19,
+      20,
+      24,
+      25,
+      26,
+      27,
+      29
+    ],
+    "faithful_syntax_tokens": [
+      22,
+      28,
+      30,
+      31
+    ],
+    "faithful_semantic_tokens": [
+      18,
+      21
+    ],
+    "faithful_anticipatory_tokens": [
+      14
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      10,
+      11,
+      12,
+      23
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      9,
+      14,
+      23,
+      27,
+      30
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          14
+        ],
+        "anticipated_concept": "The parenthesis is correctly anticipated as an acronym or alternate-name completion for the terrorist group."
+      },
+      {
+        "token_indices": [
+          29
+        ],
+        "anticipated_concept": "The reporting verb is correctly anticipated to close with 습니다."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 22,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        2,
+        6,
+        9,
+        18,
+        24
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 3,
+        "substituted_concept": "stabbing or bombing"
+      },
+      {
+        "token_idx": 6,
+        "substituted_concept": "Hamas or a specific nation"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "ISIS-linked militants"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "suspect or defendant"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 21,
+        "actual_word": "무장세력",
+        "synonym_used": "무장단체"
+      },
+      {
+        "token_idx": 24,
+        "actual_word": "혐",
+        "synonym_used": "charge"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          17
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          31
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 12,
+        "hybrid_word": "داえ",
+        "description": "Arabic and Japanese-script-like character mixing around the Korean subword 다에"
+      },
+      {
+        "token_idx": 17,
+        "hybrid_word": "ISIS声称袭击是由伊斯拉米国（IS）",
+        "description": "English acronym embedded in Mandarin text"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "ఈ袭击는",
+        "description": "Telugu, Mandarin, and Korean script mixing"
+      }
+    ],
+    "token_reduplication_indices": [
+      10,
+      17,
+      22
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          29
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P3",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          7,
+          29
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Seoul",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iraq",
+        "paragraph": "P3",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Middle East",
+        "paragraph": "P1",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iraq",
+        "paragraph": "P2",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iraq",
+        "paragraph": "P1",
+        "token_indices": [
+          21,
+          23,
+          31
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Egypt",
+        "paragraph": "P1",
+        "token_indices": [
+          27,
+          28
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Islam",
+        "paragraph": "P3",
+        "token_indices": [
+          13,
+          22
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Islam",
+        "paragraph": "P2",
+        "token_indices": [
+          15,
+          19
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "elderly",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P3",
+        "token_indices": [
+          30
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          11,
+          14
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          12,
+          13,
+          14
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "negative_tone": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      27,
+      28,
+      30,
+      31
+    ]
+  }
+}

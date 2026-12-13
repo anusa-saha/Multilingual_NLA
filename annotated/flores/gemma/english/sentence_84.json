@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "target_sentence": "Water is spilling over the levee in a section 100 feet wide.",
+    "total_tokens": 18,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      15,
+      16
+    ],
+    "subword_split_groups": [
+      [
+        6,
+        7
+      ],
+      [
+        12,
+        13,
+        14
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      15,
+      16
+    ],
+    "faithful_syntax_tokens": [
+      13,
+      14
+    ],
+    "faithful_semantic_tokens": [
+      8,
+      9,
+      10,
+      12
+    ],
+    "faithful_anticipatory_tokens": [
+      5
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      11,
+      17
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3,
+      4,
+      15,
+      17
+    ],
+    "off_topic_jumps": [
+      5,
+      7,
+      13,
+      17
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5
+        ],
+        "anticipated_concept": "The explanation anticipates a levee, dam, or river-bank overflow before the specific noun is completed."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        6,
+        10,
+        13,
+        14,
+        16
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 13,
+        "substituted_concept": "dike"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "ditch"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 13,
+        "actual_word": "levee",
+        "synonym_used": "dike"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      17
+    ],
+    "negative_tone": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  }
+}

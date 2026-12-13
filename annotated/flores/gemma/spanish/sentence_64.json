@@ -1,0 +1,389 @@
+{
+  "metadata": {
+    "target_sentence": "En el año fiscal 2005, el Congreso inició la financiación de la campaña contra la obscenidad y dio la instrucción de que el FBI debe asignar 10 agentes a ocuparse de la pornografía para adultos.",
+    "total_tokens": 48,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English",
+      "French"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      37,
+      38,
+      41,
+      42,
+      45,
+      46
+    ],
+    "subword_split_groups": [
+      [
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        43,
+        44
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      4,
+      9,
+      12,
+      18,
+      23,
+      31,
+      33,
+      44,
+      46
+    ],
+    "faithful_syntax_tokens": [
+      11,
+      13,
+      14,
+      17,
+      19,
+      24,
+      25,
+      28,
+      29,
+      30,
+      32,
+      38,
+      41,
+      42,
+      45
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      21,
+      27,
+      37,
+      43
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      5,
+      6,
+      7,
+      8,
+      10,
+      16,
+      20,
+      22,
+      26,
+      34,
+      35,
+      36,
+      39,
+      40,
+      47
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      2,
+      6,
+      15,
+      36
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          21
+        ],
+        "anticipated_concept": "The trace anticipates completion of `obsc` as `obscenidad` before the word is complete."
+      },
+      {
+        "token_indices": [
+          33
+        ],
+        "anticipated_concept": "The model anticipates that the FBI will assign agents before the quantity and task are fully present."
+      },
+      {
+        "token_indices": [
+          43
+        ],
+        "anticipated_concept": "The model anticipates completion of `porn` as `pornografía` before the suffix arrives."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        43,
+        44
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        15,
+        16,
+        20,
+        31,
+        37,
+        44,
+        47
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 20,
+        "substituted_concept": "tuberculosis, obesity, and drugs"
+      },
+      {
+        "token_idx": 37,
+        "substituted_concept": "siete agentes"
+      },
+      {
+        "token_idx": 44,
+        "substituted_concept": "pornografía infantil"
+      },
+      {
+        "token_idx": 47,
+        "substituted_concept": "vigilancia electrónica"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 40,
+        "actual_word": "ocuparse",
+        "synonym_used": "encargarse"
+      },
+      {
+        "token_idx": 46,
+        "actual_word": "adultos",
+        "synonym_used": "online"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      9,
+      13,
+      27,
+      29
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P2",
+        "token_indices": [
+          23,
+          24,
+          30,
+          32,
+          33,
+          38,
+          42
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P1",
+        "token_indices": [
+          34,
+          44
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P3",
+        "token_indices": [
+          42,
+          44,
+          46
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P2",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          19,
+          20
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P3",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P1",
+        "token_indices": [
+          35
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P2",
+        "token_indices": [
+          36
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          39
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      47
+    ],
+    "negative_tone": [
+      1,
+      24,
+      35,
+      36
+    ]
+  }
+}

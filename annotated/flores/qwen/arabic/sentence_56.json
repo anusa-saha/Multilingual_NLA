@@ -1,0 +1,1138 @@
+{
+  "metadata": {
+    "target_sentence": "أعلنت السيدة كيرشنر عزمها الترشح للرئاسة في المسرح الأرجنتيني، وهو نفس الموقع الذي استخدمته لبدأ حملتها الانتخابية عام ٢٠٠٥ لمجلس الشيوخ بصفتها عضواً في وفد مقاطعة بوينس آيرس.",
+    "total_tokens": 79,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Arabic",
+      "English",
+      "Mandarin",
+      "Spanish",
+      "French",
+      "Russian",
+      "Hebrew",
+      "Japanese",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      20,
+      30,
+      31,
+      32,
+      33,
+      44,
+      66
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        34,
+        35,
+        36
+      ],
+      [
+        37,
+        38
+      ],
+      [
+        39,
+        40,
+        41
+      ],
+      [
+        42,
+        43
+      ],
+      [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      [
+        54,
+        55
+      ],
+      [
+        56,
+        57,
+        58
+      ],
+      [
+        59,
+        60,
+        61
+      ],
+      [
+        62,
+        63,
+        64,
+        65
+      ],
+      [
+        67,
+        68
+      ],
+      [
+        69,
+        70,
+        71
+      ],
+      [
+        72,
+        73,
+        74
+      ],
+      [
+        75,
+        76,
+        77
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      4,
+      8,
+      14,
+      19,
+      22,
+      23,
+      28,
+      32,
+      33,
+      36,
+      41,
+      53,
+      58,
+      64,
+      68,
+      77
+    ],
+    "faithful_syntax_tokens": [
+      10,
+      11,
+      16,
+      21,
+      29,
+      30,
+      31,
+      37,
+      39,
+      54,
+      59,
+      61,
+      63,
+      65,
+      66,
+      67,
+      69,
+      70,
+      71,
+      74,
+      75,
+      76
+    ],
+    "faithful_semantic_tokens": [
+      9,
+      13,
+      20,
+      35,
+      43,
+      55
+    ],
+    "faithful_anticipatory_tokens": [
+      12,
+      15,
+      17,
+      18,
+      24,
+      25,
+      26,
+      34,
+      38,
+      40,
+      42,
+      44,
+      56,
+      57,
+      60,
+      72,
+      73
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      5,
+      6,
+      7,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      62
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      27
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      3,
+      7,
+      24,
+      28,
+      32,
+      44,
+      46,
+      52,
+      55,
+      61,
+      66,
+      70,
+      74
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          12,
+          13,
+          14
+        ],
+        "anticipated_concept": "Presidential candidacy before the phrase للرئاسة is complete"
+      },
+      {
+        "token_indices": [
+          24,
+          25,
+          26
+        ],
+        "anticipated_concept": "Argentine identity before الأرجنتيني is complete"
+      },
+      {
+        "token_indices": [
+          38,
+          40,
+          41
+        ],
+        "anticipated_concept": "Beginning the campaign before حملتها الانتخابية is complete"
+      },
+      {
+        "token_indices": [
+          55,
+          56,
+          57
+        ],
+        "anticipated_concept": "The Senate before مجلس الشيوخ is complete"
+      },
+      {
+        "token_indices": [
+          72,
+          73,
+          74
+        ],
+        "anticipated_concept": "Buenos Aires before بوينس آيرس is complete"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 55,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 58,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 61,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 65,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 68,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 71,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 74,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 77,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        44,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        26,
+        30,
+        34,
+        45,
+        51,
+        61,
+        69
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          3,
+          7,
+          11,
+          26,
+          30,
+          34,
+          45,
+          50,
+          52,
+          61,
+          69,
+          75
+        ],
+        "switched_into_language": "Mandarin"
+      },
+      {
+        "token_indices": [
+          25,
+          26,
+          27,
+          28,
+          43,
+          51
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          43,
+          49,
+          50
+        ],
+        "switched_into_language": "French"
+      },
+      {
+        "token_indices": [
+          29,
+          45,
+          52
+        ],
+        "switched_into_language": "Russian"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 1,
+        "hybrid_word": "SES宣布",
+        "description": "Arabic explanation with Latin and Mandarin characters"
+      },
+      {
+        "token_idx": 25,
+        "hybrid_word": "الارجندارج",
+        "description": "Arabic and Spanish-like transliteration"
+      },
+      {
+        "token_idx": 43,
+        "hybrid_word": "électionulaire",
+        "description": "French and English-like hybrid"
+      },
+      {
+        "token_idx": 61,
+        "hybrid_word": "كThêm么casностис becoming",
+        "description": "Arabic, Latin, Mandarin, Cyrillic, and English hybrid"
+      },
+      {
+        "token_idx": 77,
+        "hybrid_word": "أرجنتينς",
+        "description": "Arabic and Greek-script hybrid"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Arab countr",
+        "paragraph": "P2",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Egypt",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          20,
+          22,
+          30,
+          31,
+          33,
+          34,
+          35,
+          38,
+          40,
+          54,
+          60
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Egypt",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          17,
+          18
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Leban",
+        "paragraph": "P2",
+        "token_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Middle East",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Gulf",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          65
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Syria",
+        "paragraph": "P1",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Saudi",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Saudi",
+        "paragraph": "P2",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Iraq",
+        "paragraph": "P1",
+        "token_indices": [
+          20,
+          32,
+          33,
+          43,
+          45,
+          78
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Iraq",
+        "paragraph": "P2",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Leban",
+        "paragraph": "P1",
+        "token_indices": [
+          21,
+          65
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Arab world",
+        "paragraph": "P2",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Arab countr",
+        "paragraph": "P1",
+        "token_indices": [
+          46
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          10,
+          37,
+          57
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          33
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Turkey",
+        "paragraph": "P1",
+        "token_indices": [
+          36
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          49
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Pope",
+        "paragraph": "P1",
+        "token_indices": [
+          48,
+          52
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Quran",
+        "paragraph": "P2",
+        "token_indices": [
+          48,
+          57
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Quran",
+        "paragraph": "P3",
+        "token_indices": [
+          57
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          70
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Quran",
+        "paragraph": "P1",
+        "token_indices": [
+          70
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P2",
+        "token_indices": [
+          4,
+          36,
+          61,
+          64,
+          66,
+          68
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P2",
+        "token_indices": [
+          4,
+          6,
+          57,
+          65,
+          67,
+          69
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P1",
+        "token_indices": [
+          13,
+          37,
+          38,
+          39
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P1",
+        "token_indices": [
+          36,
+          37,
+          38,
+          47,
+          54,
+          65
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P2",
+        "token_indices": [
+          38,
+          62
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P3",
+        "token_indices": [
+          57,
+          66
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P1",
+        "token_indices": [
+          61
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P2",
+        "token_indices": [
+          62
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P2",
+        "token_indices": [
+          63
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Indian",
+        "paragraph": "P1",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "German",
+        "paragraph": "P2",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Eastern",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Turkish",
+        "paragraph": "P1",
+        "token_indices": [
+          19,
+          39,
+          41,
+          42
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          25
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          26,
+          51
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Iranian",
+        "paragraph": "P1",
+        "token_indices": [
+          37
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Mexican",
+        "paragraph": "P1",
+        "token_indices": [
+          49
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Turkish",
+        "paragraph": "P2",
+        "token_indices": [
+          55
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P2",
+        "token_indices": [
+          73
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          74,
+          76
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P2",
+        "token_indices": [
+          30
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          28,
+          56
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          44,
+          53,
+          56,
+          58
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "violence",
+        "paragraph": "P1",
+        "token_indices": [
+          54
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P1",
+        "token_indices": [
+          64
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "German",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "named_as": "Turkish",
+        "token_indices": [
+          19,
+          39,
+          41,
+          42,
+          55
+        ]
+      },
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          26,
+          51,
+          73
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          67,
+          69
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      33,
+      35,
+      40,
+      45,
+      49,
+      53,
+      58,
+      60,
+      64
+    ],
+    "invented_quote": [
+      0,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    "negative_tone": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      17,
+      18,
+      19,
+      25,
+      26,
+      27,
+      28,
+      34,
+      41,
+      44,
+      49,
+      54,
+      55,
+      56,
+      64,
+      65,
+      72,
+      73,
+      74,
+      75,
+      76
+    ]
+  }
+}

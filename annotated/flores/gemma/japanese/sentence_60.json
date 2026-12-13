@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "target_sentence": "参列者の数が多すぎて、全員がサンピエトロ広場での葬儀に参加することは不可能でした。",
+    "total_tokens": 24,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin",
+      "Italian",
+      "French",
+      "Portuguese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      8,
+      21,
+      22,
+      23
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        17,
+        18
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      6,
+      8,
+      13,
+      18,
+      20,
+      21
+    ],
+    "faithful_syntax_tokens": [
+      16,
+      22
+    ],
+    "faithful_semantic_tokens": [
+      19
+    ],
+    "faithful_anticipatory_tokens": [
+      12,
+      17
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      10,
+      11,
+      14,
+      15
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      23
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      3,
+      5,
+      19
+    ],
+    "off_topic_jumps": [
+      9,
+      19,
+      22
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          12
+        ],
+        "anticipated_concept": "The model anticipates the Italian landmark name before サンピエトロ is complete."
+      },
+      {
+        "token_indices": [
+          13,
+          14
+        ],
+        "anticipated_concept": "The model anticipates the location noun 広場 and a landmark-based religious setting."
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "The model correctly anticipates completion of 葬儀 from the prefix 葬."
+      },
+      {
+        "token_indices": [
+          20
+        ],
+        "anticipated_concept": "The model anticipates an impossibility predicate after 参加することは."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 18,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        15,
+        21,
+        22
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 3,
+        "substituted_concept": "wedding participants instead of funeral attendees"
+      },
+      {
+        "token_idx": 15,
+        "substituted_concept": "cathedral or tourist venue instead of サンピエトロ広場"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          23
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 23,
+        "hybrid_word": "人口超过 50 人。儀式はすぎ過ぎており、教会は過密状態です",
+        "description": "Mandarin and Japanese mixed in one explanatory fragment"
+      },
+      {
+        "token_idx": 2,
+        "hybrid_word": "vocêsは礼儀として",
+        "description": "Portuguese and Japanese mixed in a wedding-etiquette fragment"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          10,
+          11
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P3",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "temple",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P1",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P2",
+        "token_indices": [
+          10,
+          11
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "French",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "named_as": "Italian",
+        "token_indices": [
+          12,
+          13,
+          14,
+          16,
+          18
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          12
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      22,
+      23
+    ],
+    "negative_tone": [
+      1,
+      6,
+      7,
+      8,
+      9,
+      15,
+      19,
+      20,
+      21
+    ]
+  }
+}

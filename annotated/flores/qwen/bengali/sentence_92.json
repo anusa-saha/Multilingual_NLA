@@ -1,0 +1,1291 @@
+{
+  "metadata": {
+    "target_sentence": "এই তত্ত্ব মতে একটি ছায়াপথের চারপাশের ডার্ক ম্যাটার ছায়াপথের চারপাশে এক ধরণের বর্ণবলয় হয়ে অবস্থান করে এবং যা অসংখ্য ছোট ছোট কণা দিয়ে গঠিত।",
+    "total_tokens": 152,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Mandarin",
+      "Japanese",
+      "Greek",
+      "Russian",
+      "Turkish",
+      "Chinese",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      [
+        71,
+        72,
+        73
+      ],
+      [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      [
+        104,
+        105,
+        106,
+        107
+      ],
+      [
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      [
+        113,
+        114,
+        115
+      ],
+      [
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      [
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      [
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      [
+        134,
+        135,
+        136,
+        137
+      ],
+      [
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      [
+        145,
+        146,
+        147,
+        148,
+        149,
+        150
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      8,
+      16,
+      17,
+      26,
+      35,
+      51,
+      60,
+      89,
+      136,
+      150
+    ],
+    "faithful_syntax_tokens": [
+      12,
+      70,
+      107,
+      112
+    ],
+    "faithful_semantic_tokens": [
+      123
+    ],
+    "faithful_anticipatory_tokens": [
+      88,
+      124,
+      144
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      108,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      145,
+      146,
+      147,
+      148,
+      149,
+      151
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      4,
+      6,
+      22,
+      24,
+      39,
+      41,
+      79,
+      83,
+      92,
+      97,
+      102,
+      108,
+      110,
+      112,
+      113,
+      116,
+      117,
+      118,
+      129,
+      141,
+      150
+    ],
+    "off_topic_jumps": [
+      11,
+      20,
+      32,
+      40,
+      45,
+      48,
+      53,
+      55,
+      57,
+      63,
+      66,
+      69,
+      74,
+      77,
+      82,
+      84,
+      89,
+      92,
+      100,
+      104,
+      107,
+      109,
+      113,
+      121,
+      125,
+      132,
+      142,
+      146
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          39,
+          43,
+          45
+        ],
+        "anticipated_concept": "Dark matter and black-hole or dark-energy physics before the scientific phrase is fully completed"
+      },
+      {
+        "token_indices": [
+          88
+        ],
+        "anticipated_concept": "A surrounding dark-matter shell or halo before বর্ণবলয় is complete"
+      },
+      {
+        "token_indices": [
+          123,
+          124
+        ],
+        "anticipated_concept": "A large number of particles or objects before the final particle sequence is complete"
+      },
+      {
+        "token_indices": [
+          144
+        ],
+        "anticipated_concept": "Composition from particles before গঠিত is complete"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 70,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 73,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 79,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 89,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 95,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 103,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 107,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 112,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 115,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 123,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 128,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 133,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 137,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 144,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 150,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      [
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        19,
+        24,
+        45,
+        70,
+        96,
+        124,
+        149
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 24,
+        "substituted_concept": "shadow"
+      },
+      {
+        "token_idx": 45,
+        "substituted_concept": "black hole"
+      },
+      {
+        "token_idx": 70,
+        "substituted_concept": "energy field"
+      },
+      {
+        "token_idx": 89,
+        "substituted_concept": "coloured veil"
+      },
+      {
+        "token_idx": 124,
+        "substituted_concept": "many cosmic objects"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 89,
+        "actual_word": "বর্ণবলয়",
+        "synonym_used": "coloured veil"
+      },
+      {
+        "token_idx": 136,
+        "actual_word": "কণা",
+        "synonym_used": "particles"
+      },
+      {
+        "token_idx": 150,
+        "actual_word": "গঠিত",
+        "synonym_used": "composed"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          10,
+          11,
+          24,
+          32,
+          43,
+          49,
+          50
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          17
+        ],
+        "switched_into_language": "Sinhala"
+      },
+      {
+        "token_indices": [
+          70
+        ],
+        "switched_into_language": "Turkish"
+      },
+      {
+        "token_indices": [
+          121,
+          127
+        ],
+        "switched_into_language": "Hindi"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 42,
+        "hybrid_word": "ডার্ক্স",
+        "description": "Bengali script with English-derived dark terminology"
+      },
+      {
+        "token_idx": 48,
+        "hybrid_word": "dark mā",
+        "description": "English and Latin transliteration"
+      },
+      {
+        "token_idx": 49,
+        "hybrid_word": "dark مات",
+        "description": "English with Arabic-script material"
+      },
+      {
+        "token_idx": 58,
+        "hybrid_word": "শADOW",
+        "description": "Bengali script with English uppercase letters"
+      }
+    ],
+    "token_reduplication_indices": [
+      113,
+      132,
+      133,
+      134
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          8,
+          11,
+          12,
+          16,
+          22,
+          35,
+          36,
+          38,
+          119,
+          134,
+          138,
+          150,
+          151
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          29
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          2,
+          4,
+          22,
+          100,
+          119
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          16,
+          25,
+          30,
+          31,
+          34,
+          40,
+          83,
+          119,
+          126
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          14,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          51,
+          52,
+          53,
+          54,
+          55,
+          57,
+          58,
+          59,
+          60,
+          61,
+          64,
+          65,
+          66,
+          67,
+          68,
+          70,
+          72,
+          73,
+          75,
+          76,
+          77,
+          78,
+          79,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          89,
+          90,
+          91,
+          92,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          105,
+          106,
+          107,
+          108,
+          109,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          139,
+          140,
+          141,
+          143,
+          146,
+          147,
+          148,
+          149,
+          150
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Russia",
+        "paragraph": "P3",
+        "token_indices": [
+          49
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          64
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          11,
+          33,
+          101,
+          102,
+          138
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          13,
+          34,
+          86,
+          99,
+          136
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "scripture",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "temple",
+        "paragraph": "P1",
+        "token_indices": [
+          33,
+          34
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "child",
+        "paragraph": "P3",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "children",
+        "paragraph": "P2",
+        "token_indices": [
+          132
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "children",
+        "paragraph": "P3",
+        "token_indices": [
+          132
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "rural",
+        "paragraph": "P1",
+        "token_indices": [
+          132
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "student",
+        "paragraph": "P3",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Russian",
+        "paragraph": "P3",
+        "token_indices": [
+          49
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          5,
+          6,
+          10,
+          12,
+          20,
+          24,
+          26,
+          32,
+          39,
+          45,
+          66,
+          67,
+          72,
+          76,
+          78,
+          82,
+          84,
+          89,
+          91,
+          94,
+          95,
+          96,
+          99,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          109,
+          117,
+          127,
+          128,
+          131,
+          132,
+          133,
+          137,
+          139,
+          140,
+          143,
+          146,
+          148,
+          149
+        ]
+      },
+      {
+        "named_as": "Sanskrit",
+        "token_indices": [
+          5,
+          7,
+          85,
+          87,
+          119,
+          149
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          10,
+          29,
+          42,
+          51,
+          66,
+          71,
+          82,
+          85,
+          123,
+          124,
+          129,
+          131,
+          134
+        ]
+      },
+      {
+        "named_as": "Sinhala",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          37
+        ]
+      },
+      {
+        "named_as": "Russian",
+        "token_indices": [
+          49
+        ]
+      },
+      {
+        "named_as": "Greek",
+        "token_indices": [
+          50
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      5,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151
+    ],
+    "negative_tone": []
+  }
+}

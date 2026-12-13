@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "target_sentence": "其他提名包括最佳影片、最佳导演、最佳摄影、最佳服装设计、最佳电影剪辑、最佳原创配乐、最佳艺术指导、最佳音效剪辑、最佳混音和最佳原创剧本。",
+    "total_tokens": 46,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      17,
+      21,
+      26,
+      30,
+      36,
+      40,
+      45
+    ],
+    "subword_split_groups": [
+      [
+        14,
+        15
+      ],
+      [
+        18,
+        19,
+        20
+      ],
+      [
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        27,
+        28,
+        29
+      ],
+      [
+        31,
+        32,
+        33
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        37,
+        38,
+        39
+      ],
+      [
+        41,
+        42,
+        43,
+        44
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      3,
+      5,
+      8,
+      11,
+      15,
+      20,
+      25,
+      29,
+      33,
+      35,
+      39,
+      44,
+      45
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13,
+      16,
+      17,
+      18,
+      21,
+      22,
+      26,
+      27,
+      30,
+      31,
+      36,
+      37,
+      40,
+      41
+    ],
+    "faithful_semantic_tokens": [
+      14,
+      19,
+      23,
+      24,
+      28,
+      32,
+      34,
+      38
+    ],
+    "faithful_anticipatory_tokens": [
+      42,
+      43
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          14
+        ],
+        "anticipated_concept": "Completion of the costume-design category"
+      },
+      {
+        "token_indices": [
+          19
+        ],
+        "anticipated_concept": "Completion of the film-editing compound"
+      },
+      {
+        "token_indices": [
+          23,
+          24
+        ],
+        "anticipated_concept": "Completion of the original-score category"
+      },
+      {
+        "token_indices": [
+          28
+        ],
+        "anticipated_concept": "Completion of the art-direction category"
+      },
+      {
+        "token_indices": [
+          32,
+          34,
+          38
+        ],
+        "anticipated_concept": "Completion of successive sound-production categories"
+      },
+      {
+        "token_indices": [
+          42,
+          43
+        ],
+        "anticipated_concept": "Completion of the original-screenplay category"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 44,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      22,
+      23,
+      26,
+      31,
+      42,
+      45
+    ],
+    "negative_tone": []
+  }
+}

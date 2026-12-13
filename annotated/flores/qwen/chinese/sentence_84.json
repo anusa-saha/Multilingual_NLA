@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "target_sentence": "在一处 100 英尺宽的河段，水即将溢出堤坝。",
+    "total_tokens": 21,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Arabic"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      9,
+      13,
+      14,
+      15,
+      20
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      8,
+      9,
+      12,
+      15,
+      17,
+      19
+    ],
+    "faithful_syntax_tokens": [
+      10,
+      11,
+      13,
+      14,
+      20
+    ],
+    "faithful_semantic_tokens": [
+      5,
+      6,
+      7
+    ],
+    "faithful_anticipatory_tokens": [
+      16,
+      18
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      4
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      2,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      20
+    ],
+    "off_topic_jumps": [
+      13,
+      17
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "Overflow is anticipated before the compound is fully completed."
+      },
+      {
+        "token_indices": [
+          18
+        ],
+        "anticipated_concept": "An embankment or dam structure is anticipated before `坝` completes `堤坝`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 17,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          2
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          16,
+          18
+        ],
+        "switched_into_language": "English"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 0,
+        "hybrid_word": "åľ¨",
+        "description": "Malformed Latin-script rendering of a Chinese token"
+      },
+      {
+        "token_idx": 6,
+        "hybrid_word": "Ġèĭ",
+        "description": "Malformed Latin-script and tokenizer-marker rendering of Chinese text"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          15,
+          16,
+          17,
+          18
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      9,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "negative_tone": [
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  }
+}

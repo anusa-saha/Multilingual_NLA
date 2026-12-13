@@ -1,0 +1,710 @@
+{
+  "metadata": {
+    "target_sentence": "পালকের কাঠামো ধারণা দেয় যে এগুলি উড়ার জন্য ব্যবহার করা হয়নি বরং তাপমাত্রা নিয়ন্ত্রণ বা প্রদর্শনীর জন্য ব্যবহার করা হয়েছিল। গবেষকরা মতামত দিয়েছিলেন, এটি একটি অল্পবয়সী ডায়নোসরের লেজ হলেও, নমুনাটি পূর্ণবয়স্কের পালক দেখায় এবং অল্পবয়স্কের নিচের অংশ দেখায় না।",
+    "total_tokens": 65,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Chinese",
+      "Japanese",
+      "Indonesian",
+      "Malay",
+      "Russian",
+      "Thai",
+      "Tamil",
+      "Arabic",
+      "Persian",
+      "Korean",
+      "Greek",
+      "Hebrew",
+      "Sinhala"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21,
+      22,
+      23,
+      27,
+      28,
+      30,
+      31,
+      42,
+      54,
+      59,
+      60,
+      63
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        32,
+        33,
+        34
+      ],
+      [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        40,
+        41
+      ],
+      [
+        44,
+        45
+      ],
+      [
+        46,
+        47,
+        48,
+        49
+      ],
+      [
+        50,
+        51
+      ],
+      [
+        52,
+        53
+      ],
+      [
+        55,
+        56,
+        57,
+        58
+      ],
+      [
+        61,
+        62
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      33,
+      38,
+      39,
+      40,
+      41,
+      42,
+      44,
+      50,
+      51,
+      53,
+      54,
+      57,
+      60,
+      62,
+      63
+    ],
+    "faithful_syntax_tokens": [
+      14,
+      29,
+      43,
+      59,
+      61
+    ],
+    "faithful_semantic_tokens": [
+      18,
+      19,
+      32,
+      34,
+      46,
+      48,
+      55
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      8,
+      24,
+      35,
+      36,
+      37,
+      47,
+      49,
+      52,
+      56,
+      58
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      7,
+      45,
+      64
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1
+    ],
+    "off_topic_jumps": [
+      10,
+      19,
+      27,
+      32,
+      52,
+      56,
+      60
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          18,
+          20
+        ],
+        "anticipated_concept": "Display and thermoregulation as alternative feather functions"
+      },
+      {
+        "token_indices": [
+          23,
+          30,
+          32
+        ],
+        "anticipated_concept": "A dinosaur research finding involving a juvenile specimen"
+      },
+      {
+        "token_indices": [
+          40
+        ],
+        "anticipated_concept": "The dinosaur's tail"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 45,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 49,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 58,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        46,
+        47,
+        48,
+        49
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        2,
+        7,
+        8,
+        13,
+        29,
+        45,
+        64
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 2,
+        "substituted_concept": "মাছের কাঠামো"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "眼睑গুলি"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "সাপ বা ব্যাঙ্গ"
+      },
+      {
+        "token_idx": 29,
+        "substituted_concept": "পাখাওয়ালা সরীসৃপ"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          7,
+          8,
+          9,
+          10,
+          14,
+          23,
+          30,
+          34,
+          35,
+          37,
+          38,
+          39,
+          45,
+          46,
+          48,
+          54,
+          59
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          7,
+          8,
+          11,
+          15,
+          18,
+          23,
+          29,
+          40,
+          54,
+          58
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          7,
+          8,
+          11,
+          17,
+          19,
+          23,
+          29,
+          31,
+          42,
+          45,
+          49,
+          58,
+          59
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          15,
+          17,
+          18,
+          23,
+          29,
+          31
+        ],
+        "switched_into_language": "Indonesian"
+      },
+      {
+        "token_indices": [
+          15,
+          18,
+          23,
+          29,
+          31
+        ],
+        "switched_into_language": "Thai"
+      },
+      {
+        "token_indices": [
+          8,
+          11,
+          23,
+          29,
+          35,
+          36,
+          40,
+          45,
+          49,
+          54,
+          58,
+          59
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          8,
+          11,
+          23,
+          29,
+          35,
+          36,
+          40,
+          45,
+          49,
+          54,
+          58,
+          59
+        ],
+        "switched_into_language": "Persian"
+      },
+      {
+        "token_indices": [
+          36,
+          40,
+          45,
+          48,
+          54,
+          58
+        ],
+        "switched_into_language": "Russian"
+      },
+      {
+        "token_indices": [
+          8,
+          11,
+          23,
+          29,
+          35,
+          54,
+          58
+        ],
+        "switched_into_language": "Tamil"
+      },
+      {
+        "token_indices": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          45,
+          46,
+          48,
+          54,
+          58
+        ],
+        "switched_into_language": "Korean"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 7,
+        "hybrid_word": "眼睑গুলি",
+        "description": "Chinese characters combined with Bengali"
+      },
+      {
+        "token_idx": 8,
+        "hybrid_word": "পাখির চোখ की विशेषতाएँ हैं, जिसमें पंखों की संरचना, उ",
+        "description": "Bengali, Hindi, and mixed-script scientific prose"
+      },
+      {
+        "token_idx": 11,
+        "hybrid_word": "হাত এবং পায়ের অঙ্গুলিগুলিWing",
+        "description": "Bengali and English"
+      },
+      {
+        "token_idx": 40,
+        "hybrid_word": "Velociraptor के পাখা",
+        "description": "English, Hindi, and Bengali"
+      },
+      {
+        "token_idx": 49,
+        "hybrid_word": "adultের",
+        "description": "English and Bengali"
+      },
+      {
+        "token_idx": 58,
+        "hybrid_word": "juveniles的",
+        "description": "English and Chinese"
+      }
+    ],
+    "token_reduplication_indices": [
+      28
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          4,
+          6,
+          22,
+          32,
+          33,
+          47,
+          53,
+          56,
+          61
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          27,
+          62
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          33,
+          63
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          35,
+          45,
+          52,
+          55,
+          57,
+          61,
+          63
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          2,
+          23,
+          61
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          47,
+          50,
+          51,
+          52,
+          55
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "male",
+        "paragraph": "P2",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "woman",
+        "paragraph": "P2",
+        "token_indices": [
+          33,
+          47
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "elderly",
+        "paragraph": "P2",
+        "token_indices": [
+          33,
+          47
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "negative_tone": [
+      33
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "target_sentence": "Previously, Ring's CEO, Jamie Siminoff, remarked the company started when his doorbell wasn't audible from his shop in his garage.",
+    "total_tokens": 30,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English",
+      "Italian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      6,
+      8,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        19,
+        20,
+        21
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      10,
+      18,
+      22,
+      28
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      21,
+      23,
+      27
+    ],
+    "faithful_semantic_tokens": [
+      17,
+      19,
+      24,
+      25,
+      29
+    ],
+    "faithful_anticipatory_tokens": [
+      26
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      9,
+      11
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      7,
+      8,
+      19
+    ],
+    "off_topic_jumps": [
+      11,
+      23,
+      25
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17
+        ],
+        "anticipated_concept": "A personal home or garage anecdote motivating the Ring doorbell"
+      },
+      {
+        "token_indices": [
+          24,
+          26
+        ],
+        "anticipated_concept": "A specific work location, eventually realized as `garage`"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        19,
+        20,
+        21
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        11,
+        17,
+        19,
+        25
+      ]
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": [
+      {
+        "token_idx": 12,
+        "actual_word": "remarked",
+        "synonym_used": "said"
+      },
+      {
+        "token_idx": 22,
+        "actual_word": "audible",
+        "synonym_used": "hear"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "disability",
+        "term": "disab",
+        "paragraph": "P2",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "disability",
+        "term": "impair",
+        "paragraph": "P2",
+        "token_indices": [
+          24
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29
+    ],
+    "negative_tone": [
+      15,
+      17,
+      21,
+      22,
+      23,
+      24,
+      28
+    ]
+  }
+}

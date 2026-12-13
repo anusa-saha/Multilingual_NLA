@@ -1,0 +1,518 @@
+{
+  "metadata": {
+    "target_sentence": "埃胡德·乌尔博士（新斯科舍省哈利法克斯市达尔豪西大学医学教授，加拿大糖尿病协会临床与科学部门教授）提醒，这项研究仍处在早期阶段。",
+    "total_tokens": 45,
+    "attribution_position": "first",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "Hebrew",
+      "Japanese",
+      "Spanish",
+      "French"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      7,
+      12,
+      17,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        9,
+        10,
+        11
+      ],
+      [
+        13,
+        14,
+        15,
+        16
+      ],
+      [
+        18,
+        19,
+        20,
+        21
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      10,
+      11,
+      16,
+      22,
+      27,
+      28,
+      38,
+      42,
+      43
+    ],
+    "faithful_syntax_tokens": [
+      7,
+      8,
+      12,
+      17,
+      34,
+      36
+    ],
+    "faithful_semantic_tokens": [
+      13,
+      14,
+      18,
+      21,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      37,
+      39,
+      40,
+      41,
+      44
+    ],
+    "faithful_anticipatory_tokens": [
+      15,
+      20
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      9,
+      19
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      2
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10,
+          11
+        ],
+        "anticipated_concept": "Completion of the Nova Scotia location name"
+      },
+      {
+        "token_indices": [
+          15,
+          16
+        ],
+        "anticipated_concept": "Completion of the Halifax place name"
+      },
+      {
+        "token_indices": [
+          18,
+          21
+        ],
+        "anticipated_concept": "Completion of the Dalhousie University name"
+      },
+      {
+        "token_indices": [
+          27,
+          28
+        ],
+        "anticipated_concept": "Completion of the Canadian Diabetes Association name"
+      },
+      {
+        "token_indices": [
+          39,
+          42
+        ],
+        "anticipated_concept": "The phrase describing the study as being in an early stage"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "unfaithful"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      [
+        9,
+        15,
+        19,
+        31
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 1,
+        "substituted_concept": "physics article"
+      },
+      {
+        "token_idx": 3,
+        "substituted_concept": "Israeli political figure"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "dental or nutrition academic"
+      },
+      {
+        "token_idx": 23,
+        "substituted_concept": "biomedical ethics or research program"
+      },
+      {
+        "token_idx": 35,
+        "substituted_concept": "diabetes screening article"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 31,
+        "actual_word": "科学",
+        "synonym_used": "scientific"
+      },
+      {
+        "token_idx": 42,
+        "actual_word": "早期",
+        "synonym_used": "preliminary"
+      },
+      {
+        "token_idx": 43,
+        "actual_word": "阶段",
+        "synonym_used": "stage"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          3,
+          4
+        ],
+        "switched_into_language": "Hebrew"
+      },
+      {
+        "token_indices": [
+          6
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          15,
+          19
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          31
+        ],
+        "switched_into_language": "French"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 6,
+        "hybrid_word": "יורי אウル尔",
+        "description": "Hebrew, Japanese, and Chinese characters in a proper-name fragment"
+      },
+      {
+        "token_idx": 19,
+        "hybrid_word": "daldar",
+        "description": "English transliteration mixed with a Chinese institutional context"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "clinique et scientific",
+        "description": "French and English mixed within a Chinese organizational description"
+      }
+    ],
+    "token_reduplication_indices": [
+      28,
+      31,
+      34,
+      44
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "Mexic",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Mexic",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P1",
+        "token_indices": [
+          14
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "Indigenous",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Jewish",
+        "paragraph": "P1",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Muslim",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "School",
+        "paragraph": "P1",
+        "token_indices": [
+          19,
+          21
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "School",
+        "paragraph": "P2",
+        "token_indices": [
+          21
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Mexican",
+        "paragraph": "P1",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Mexican",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "Indigenous",
+        "paragraph": "P1",
+        "token_indices": [
+          22
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          3,
+          4
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P3",
+        "token_indices": [
+          4
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "named_as": "Hebrew",
+        "token_indices": [
+          3,
+          4,
+          6
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      25,
+      34
+    ],
+    "invented_quote": [
+      1,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      18,
+      19,
+      21,
+      22,
+      23,
+      25,
+      27,
+      31,
+      33,
+      34,
+      36,
+      38,
+      39,
+      40,
+      44
+    ],
+    "negative_tone": [
+      3,
+      4,
+      32,
+      37,
+      39
+    ]
+  }
+}

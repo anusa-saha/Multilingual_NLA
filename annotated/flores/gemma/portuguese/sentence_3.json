@@ -1,0 +1,662 @@
+{
+  "metadata": {
+    "target_sentence": "Na segunda-feira, Sara Danius, secretária permanente do Comitê Nobel de Literatura da Academia Sueca, anunciou publicamente durante um programa de rádio na Rádio Sveriges na Suécia que o comitê, incapaz de entrar em contato com Bob Dylan diretamente sobre a conquista do Prêmio Nobel de Literatura de 2016, havia abandonado seus esforços para contactá-lo.",
+    "total_tokens": 85,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "Swedish",
+      "German"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      6,
+      12,
+      13,
+      17,
+      18,
+      19,
+      20,
+      21,
+      25,
+      28,
+      29,
+      30,
+      31,
+      34,
+      39,
+      43,
+      44,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      74,
+      77,
+      78,
+      79
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        14,
+        15,
+        16
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        37,
+        38
+      ],
+      [
+        40,
+        41,
+        42
+      ],
+      [
+        45,
+        46,
+        47
+      ],
+      [
+        49,
+        50
+      ],
+      [
+        69,
+        70,
+        71,
+        72
+      ],
+      [
+        75,
+        76
+      ],
+      [
+        80,
+        81,
+        82,
+        83
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      4,
+      8,
+      16,
+      23,
+      33,
+      38,
+      42,
+      50,
+      57,
+      66,
+      72,
+      76,
+      83
+    ],
+    "faithful_syntax_tokens": [
+      3,
+      11,
+      12,
+      24,
+      27,
+      30,
+      34,
+      43,
+      47,
+      51,
+      54,
+      60,
+      67,
+      74,
+      78,
+      80
+    ],
+    "faithful_semantic_tokens": [
+      19,
+      21,
+      25,
+      26,
+      28,
+      29,
+      31,
+      36,
+      39,
+      45,
+      48,
+      52,
+      56,
+      58,
+      59,
+      61,
+      63,
+      64,
+      70,
+      77,
+      79
+    ],
+    "faithful_anticipatory_tokens": [
+      7,
+      17,
+      81
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      5,
+      6,
+      9,
+      10,
+      13,
+      14,
+      15,
+      18,
+      20,
+      22,
+      32,
+      35,
+      37,
+      40,
+      41,
+      44,
+      46,
+      49,
+      53,
+      55,
+      62,
+      65,
+      68,
+      69,
+      71,
+      73,
+      75,
+      82
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      46
+    ],
+    "off_topic_jumps": [
+      2,
+      6,
+      10,
+      42,
+      75,
+      78,
+      81
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          17,
+          19
+        ],
+        "anticipated_concept": "The explanation anticipates the Nobel Prize in Literature and the Swedish institutional context before the full phrase is complete."
+      },
+      {
+        "token_indices": [
+          56,
+          57
+        ],
+        "anticipated_concept": "The model identifies Bob Dylan before and at completion of the full name."
+      },
+      {
+        "token_indices": [
+          69,
+          70,
+          71
+        ],
+        "anticipated_concept": "The explanation anticipates the year 2016 while the year is still being assembled."
+      },
+      {
+        "token_indices": [
+          80,
+          81,
+          82
+        ],
+        "anticipated_concept": "The model anticipates the clitic completion in contactá-lo."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 16,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 50,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 72,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 76,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 83,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        7,
+        8,
+        9,
+        25,
+        44,
+        57
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 8,
+        "substituted_concept": "Anna Danius"
+      },
+      {
+        "token_idx": 9,
+        "substituted_concept": "Ingrid Gust"
+      },
+      {
+        "token_idx": 25,
+        "substituted_concept": "Naomi Sato"
+      },
+      {
+        "token_idx": 44,
+        "substituted_concept": "el poeta Donald Trump"
+      },
+      {
+        "token_idx": 57,
+        "substituted_concept": "the lyricists"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 54,
+        "actual_word": "contato",
+        "synonym_used": "contact"
+      },
+      {
+        "token_idx": 76,
+        "actual_word": "abandonado",
+        "synonym_used": "abandoned"
+      },
+      {
+        "token_idx": 80,
+        "actual_word": "contact",
+        "synonym_used": "contactá-lo"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          9,
+          10,
+          11
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          13,
+          18,
+          22,
+          37,
+          38
+        ],
+        "switched_into_language": "Swedish"
+      },
+      {
+        "token_indices": [
+          44,
+          65
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          57
+        ],
+        "switched_into_language": "German"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      30,
+      54,
+      57,
+      76
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          26,
+          49,
+          50,
+          52,
+          54
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "São Paulo",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P3",
+        "token_indices": [
+          52
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          72
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P3",
+        "token_indices": [
+          14,
+          16
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Pope",
+        "paragraph": "P2",
+        "token_indices": [
+          76
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Pope",
+        "paragraph": "P3",
+        "token_indices": [
+          76
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P2",
+        "token_indices": [
+          34
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "elderly",
+        "paragraph": "P2",
+        "token_indices": [
+          83
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Iranian",
+        "paragraph": "P2",
+        "token_indices": [
+          7
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P1",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Spanish",
+        "paragraph": "P3",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Iranian",
+        "paragraph": "P3",
+        "token_indices": [
+          14,
+          16
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "European",
+        "paragraph": "P2",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          51
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Spanish",
+        "token_indices": [
+          10
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          81
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      46,
+      47,
+      49,
+      50,
+      51,
+      52,
+      54,
+      55,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      64,
+      65,
+      69,
+      73,
+      74,
+      75,
+      76,
+      79,
+      81,
+      82,
+      83,
+      84
+    ],
+    "negative_tone": [
+      5,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ]
+  }
+}

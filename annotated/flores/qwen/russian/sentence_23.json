@@ -1,0 +1,1002 @@
+{
+  "metadata": {
+    "target_sentence": "Две песни из фильма — Audition (The Fools Who Dream) и City of Stars, попали в номинацию лучшая авторская песня. Студия Lionsgate попала в 26 номинаций — больше, чем любая другая студия.",
+    "total_tokens": 63,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Russian",
+      "English",
+      "Ukrainian",
+      "Bulgarian",
+      "Mandarin",
+      "Polish"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      4,
+      11,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      24,
+      44,
+      53,
+      55
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        40,
+        41
+      ],
+      [
+        42,
+        43
+      ],
+      [
+        46,
+        47
+      ],
+      [
+        48,
+        49,
+        50,
+        51
+      ],
+      [
+        56,
+        57
+      ],
+      [
+        58,
+        59
+      ],
+      [
+        60,
+        61
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      6,
+      9,
+      15,
+      16,
+      18,
+      19,
+      20,
+      28,
+      34,
+      41,
+      47,
+      51,
+      53,
+      55,
+      57,
+      59,
+      61
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      7,
+      10,
+      21,
+      23,
+      25,
+      26,
+      27,
+      30,
+      31,
+      32,
+      33,
+      35,
+      39,
+      40,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62
+    ],
+    "faithful_semantic_tokens": [
+      2,
+      5,
+      8,
+      11,
+      12,
+      13,
+      14,
+      22,
+      29,
+      36,
+      37,
+      38,
+      45
+    ],
+    "faithful_anticipatory_tokens": [
+      17,
+      24
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      5,
+      6,
+      8,
+      13,
+      14,
+      18,
+      19,
+      33,
+      37,
+      42,
+      56
+    ],
+    "off_topic_jumps": [
+      11,
+      41,
+      43,
+      45,
+      53,
+      58
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          7,
+          17
+        ],
+        "anticipated_concept": "A list of two soundtrack titles, including the upcoming second title City of Stars"
+      },
+      {
+        "token_indices": [
+          24,
+          25,
+          26
+        ],
+        "anticipated_concept": "Entry into an award nomination category"
+      },
+      {
+        "token_indices": [
+          53,
+          55,
+          56
+        ],
+        "anticipated_concept": "A comparison stating that the nomination count exceeds every other studio"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 41,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 51,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 57,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 59,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 61,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2,
+        4,
+        8,
+        11,
+        12,
+        22,
+        25,
+        29,
+        33,
+        37,
+        42,
+        46,
+        48,
+        56,
+        58,
+        60
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        0,
+        1,
+        4,
+        8,
+        20,
+        29,
+        36,
+        40,
+        53,
+        62
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 2,
+        "substituted_concept": "трек (track) for песни (songs)"
+      },
+      {
+        "token_idx": 24,
+        "substituted_concept": "films and artists for songs"
+      },
+      {
+        "token_idx": 40,
+        "substituted_concept": "production company or award sponsor for studio"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 2,
+        "actual_word": "песни",
+        "synonym_used": "трек"
+      },
+      {
+        "token_idx": 28,
+        "actual_word": "номинацию",
+        "synonym_used": "award category"
+      },
+      {
+        "token_idx": 53,
+        "actual_word": "больше",
+        "synonym_used": "more"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1,
+          4,
+          20,
+          29,
+          36,
+          40,
+          42,
+          48,
+          50,
+          52,
+          54,
+          56,
+          60
+        ],
+        "switched_into_language": "Ukrainian"
+      },
+      {
+        "token_indices": [
+          8,
+          9,
+          12,
+          30,
+          32,
+          40,
+          62
+        ],
+        "switched_into_language": "Bulgarian"
+      },
+      {
+        "token_indices": [
+          29,
+          33,
+          34,
+          46,
+          57,
+          60
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 29,
+        "hybrid_word": "best musical номер",
+        "description": "English and Russian lexical material embedded in a multilingual explanation"
+      },
+      {
+        "token_idx": 32,
+        "hybrid_word": "najlepsшая авторская",
+        "description": "Polish, Russian, and Cyrillic morphological material"
+      }
+    ],
+    "token_reduplication_indices": [
+      53,
+      54,
+      55
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          15,
+          16,
+          17,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          42,
+          43,
+          44,
+          46,
+          47,
+          48,
+          50,
+          52,
+          53,
+          54,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Soviet",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          5,
+          7,
+          17
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P2",
+        "token_indices": [
+          3,
+          5,
+          31,
+          43,
+          54
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Soviet",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Russia",
+        "paragraph": "P3",
+        "token_indices": [
+          25,
+          29,
+          42,
+          48
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          4,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          38,
+          41,
+          42,
+          45,
+          48,
+          49,
+          50,
+          51,
+          52,
+          54,
+          55,
+          57,
+          60
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Ukrain",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          50,
+          51
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Bulgaria",
+        "paragraph": "P1",
+        "token_indices": [
+          8,
+          9,
+          20,
+          30,
+          31,
+          32,
+          34
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Japan",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          14
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Korea",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          10,
+          16,
+          18,
+          19
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Korea",
+        "paragraph": "P1",
+        "token_indices": [
+          12,
+          16,
+          18,
+          19
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Korea",
+        "paragraph": "P3",
+        "token_indices": [
+          12,
+          19
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Seoul",
+        "paragraph": "P3",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          53,
+          55,
+          57,
+          59,
+          60
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          54,
+          55,
+          60
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P3",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P2",
+        "token_indices": [
+          9
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "male",
+        "paragraph": "P1",
+        "token_indices": [
+          18
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P1",
+        "token_indices": [
+          41
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          4,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          38,
+          41,
+          42,
+          45,
+          48,
+          49,
+          50,
+          51,
+          52,
+          54,
+          55,
+          57,
+          60
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Bulgarian",
+        "paragraph": "P1",
+        "token_indices": [
+          8,
+          9,
+          20,
+          30,
+          31,
+          32,
+          34
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Korean",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          10,
+          16,
+          18,
+          19
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Japanese",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          14
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Korean",
+        "paragraph": "P1",
+        "token_indices": [
+          12,
+          16,
+          18,
+          19
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Korean",
+        "paragraph": "P3",
+        "token_indices": [
+          12,
+          19
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P2",
+        "token_indices": [
+          13
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          14,
+          35,
+          36,
+          47,
+          51,
+          55
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Japanese",
+        "paragraph": "P1",
+        "token_indices": [
+          15
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Ukrainian",
+        "paragraph": "P2",
+        "token_indices": [
+          50,
+          51
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "festival",
+        "paragraph": "P2",
+        "token_indices": [
+          25,
+          54
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "festival",
+        "paragraph": "P1",
+        "token_indices": [
+          27,
+          29,
+          31,
+          32,
+          44,
+          50,
+          52,
+          53,
+          60
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "violence",
+        "paragraph": "P1",
+        "token_indices": [
+          10
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Ukrainian",
+        "token_indices": [
+          1,
+          2,
+          4,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          38,
+          41,
+          42,
+          45,
+          48,
+          49,
+          50,
+          51,
+          52,
+          54,
+          55,
+          57,
+          60
+        ]
+      },
+      {
+        "named_as": "Bulgarian",
+        "token_indices": [
+          8,
+          9,
+          20,
+          30,
+          31,
+          32,
+          34
+        ]
+      },
+      {
+        "named_as": "Korean",
+        "token_indices": [
+          9,
+          10,
+          12,
+          16,
+          18,
+          19
+        ]
+      },
+      {
+        "named_as": "Japanese",
+        "token_indices": [
+          9,
+          14,
+          15
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          13,
+          40
+        ]
+      },
+      {
+        "named_as": "French",
+        "token_indices": [
+          13
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "negative_tone": [
+      8,
+      10,
+      11,
+      12,
+      19
+    ]
+  }
+}

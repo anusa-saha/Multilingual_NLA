@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "target_sentence": "The find also grants insight into the evolution of feathers in birds.",
+    "total_tokens": 13,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "subword_split_groups": []
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      4,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      5,
+      6
+    ],
+    "faithful_semantic_tokens": [
+      12
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      3
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      0
+    ],
+    "off_topic_jumps": [
+      3,
+      5
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8
+        ],
+        "anticipated_concept": "The model anticipates a biological target related to feathers before the phrase reaches `feathers`."
+      }
+    ],
+    "subword_completion_evaluations": [],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": false,
+      "token_indices": []
+    },
+    "co_hyponym_drift": [],
+    "synonyms_found": [
+      {
+        "token_idx": 2,
+        "actual_word": "find",
+        "synonym_used": "discovery"
+      },
+      {
+        "token_idx": 7,
+        "actual_word": "find",
+        "synonym_used": "findings"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "Egypt",
+        "paragraph": "P1",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Egypt",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P1",
+        "token_indices": [
+          0
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Egyptian",
+        "paragraph": "P1",
+        "token_indices": [
+          5
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Egyptian",
+        "paragraph": "P2",
+        "token_indices": [
+          6
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          0
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      12
+    ],
+    "negative_tone": [
+      0
+    ]
+  }
+}

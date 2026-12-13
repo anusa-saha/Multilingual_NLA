@@ -1,0 +1,359 @@
+{
+  "metadata": {
+    "target_sentence": "\"Agora temos ratos de 4 meses de idade que não são diabéticos e que antes eram diabéticos,\"complementou.",
+    "total_tokens": 34,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Chinese"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      20,
+      21,
+      22
+    ],
+    "subword_split_groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        30,
+        31,
+        32
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "faithful_syntax_tokens": [
+      13
+    ],
+    "faithful_semantic_tokens": [
+      14,
+      15
+    ],
+    "faithful_anticipatory_tokens": [],
+    "partially_faithful_or_minor_drift_tokens": [
+      8,
+      32
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      33
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": [
+      29
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          16,
+          17,
+          18
+        ],
+        "anticipated_concept": "The completion of diabéticos and the associated diabetes condition before the word is complete"
+      },
+      {
+        "token_indices": [
+          25,
+          26,
+          27
+        ],
+        "anticipated_concept": "A repeated diabetes term in the earlier-condition clause"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 4,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 19,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 24,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 28,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 32,
+        "faithfulness": "partially_faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        5,
+        6
+      ],
+      [
+        30,
+        31,
+        32
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        6,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 9,
+        "substituted_concept": "cachorros"
+      },
+      {
+        "token_idx": 10,
+        "substituted_concept": "cachorros"
+      },
+      {
+        "token_idx": 11,
+        "substituted_concept": "cachorros"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "animais"
+      },
+      {
+        "token_idx": 15,
+        "substituted_concept": "mascotas"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 32,
+        "actual_word": "complementou",
+        "synonym_used": "adicionou"
+      },
+      {
+        "token_idx": 32,
+        "actual_word": "complementou",
+        "synonym_used": "completou"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [
+      {
+        "token_idx": 13,
+        "hybrid_word": "动物 research",
+        "description": "Chinese-English hybrid embedded in an otherwise Portuguese-oriented explanation"
+      }
+    ],
+    "token_reduplication_indices": [
+      24,
+      25,
+      26,
+      27,
+      28
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          2,
+          3,
+          7
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Rio de Janeiro",
+        "paragraph": "P1",
+        "token_indices": [
+          8,
+          9
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          10,
+          11,
+          23
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          24
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          0
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      3,
+      4,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      23,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "negative_tone": [
+      3,
+      7,
+      8,
+      17
+    ]
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "metadata": {
+    "target_sentence": "胡氏は、削減する数値を定めませんでしたが、削減は中国の経済産出量に基づいて実施されるだろうと述べました。",
+    "total_tokens": 38,
+    "attribution_position": "last",
+    "languages_in_description": [
+      "Japanese",
+      "English",
+      "Mandarin"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      6,
+      7,
+      17,
+      19
+    ],
+    "subword_split_groups": [
+      [
+        4,
+        5
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      [
+        35,
+        36
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      6,
+      7,
+      13,
+      17,
+      19,
+      24,
+      27,
+      31,
+      36,
+      37
+    ],
+    "faithful_syntax_tokens": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      14,
+      15,
+      18,
+      20,
+      28,
+      30,
+      33,
+      34,
+      35
+    ],
+    "faithful_semantic_tokens": [
+      9,
+      12,
+      16,
+      21,
+      22,
+      25,
+      26,
+      29
+    ],
+    "faithful_anticipatory_tokens": [
+      32
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      8,
+      23
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      11
+    ],
+    "off_topic_jumps": [
+      5,
+      7,
+      13,
+      15,
+      18,
+      28,
+      32,
+      36
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          12
+        ],
+        "anticipated_concept": "The absence of a specified reduction amount before the negative predicate is complete."
+      },
+      {
+        "token_indices": [
+          19,
+          20
+        ],
+        "anticipated_concept": "A China-centered economic or emissions-policy clause."
+      },
+      {
+        "token_indices": [
+          24,
+          27
+        ],
+        "anticipated_concept": "Economic production output as the governing quantitative basis."
+      },
+      {
+        "token_indices": [
+          32,
+          33
+        ],
+        "anticipated_concept": "A passive implementation that is expected to occur."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 13,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 33,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 36,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        2,
+        8,
+        14,
+        21,
+        22,
+        36
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 5,
+        "substituted_concept": "税率"
+      },
+      {
+        "token_idx": 8,
+        "substituted_concept": "野村楽天の社長谷倉氏"
+      },
+      {
+        "token_idx": 14,
+        "substituted_concept": "池北俊務官"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "韓国"
+      },
+      {
+        "token_idx": 36,
+        "substituted_concept": "Mr. Abe"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 27,
+        "actual_word": "経済産出量",
+        "synonym_used": "国民総生産量"
+      },
+      {
+        "token_idx": 31,
+        "actual_word": "実施",
+        "synonym_used": "実現"
+      },
+      {
+        "token_idx": 36,
+        "actual_word": "述べました",
+        "synonym_used": "said"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29
+        ],
+        "switched_into_language": "Mandarin"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 23,
+        "hybrid_word": "渫ETH",
+        "description": "CJK characters combined with Latin letters"
+      },
+      {
+        "token_idx": 29,
+        "hybrid_word": "基础上 institutesいて",
+        "description": "Mandarin characters, English text, and Japanese morphology"
+      },
+      {
+        "token_idx": 34,
+        "hybrid_word": "reducersિટ.appearedと",
+        "description": "English, nonstandard Latin-script fragments, and Japanese punctuation"
+      }
+    ],
+    "token_reduplication_indices": [
+      14,
+      36
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Japan",
+        "paragraph": "P3",
+        "token_indices": [
+          2,
+          15,
+          21,
+          22,
+          28,
+          30,
+          34
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Kyoto",
+        "paragraph": "P1",
+        "token_indices": [
+          17
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          22,
+          26,
+          27
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "Tradition",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "folk",
+        "paragraph": "P1",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          25
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          1
+        ]
+      },
+      {
+        "named_as": "English",
+        "token_indices": [
+          37
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      35,
+      37
+    ],
+    "negative_tone": [
+      1,
+      35
+    ]
+  }
+}

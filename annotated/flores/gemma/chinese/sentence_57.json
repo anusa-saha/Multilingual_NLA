@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "target_sentence": "这场辩论是因为对卡特里娜飓风后的救济和重建支出有争议而开始的；一些财政保守派幽默地将其称为“布什的新（奥尔良）政”。",
+    "total_tokens": 44,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Chinese",
+      "English",
+      "French",
+      "Russian"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      4,
+      5,
+      12,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      31,
+      32,
+      33,
+      36,
+      37,
+      41
+    ],
+    "subword_split_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        25,
+        26,
+        27
+      ],
+      [
+        28,
+        29,
+        30
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        38,
+        39,
+        40
+      ],
+      [
+        42,
+        43
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      3,
+      9,
+      11,
+      14,
+      21,
+      27,
+      29,
+      30,
+      35,
+      40,
+      43
+    ],
+    "faithful_syntax_tokens": [
+      4,
+      12,
+      15,
+      18,
+      20,
+      22,
+      23,
+      24,
+      31,
+      33,
+      37,
+      41
+    ],
+    "faithful_semantic_tokens": [
+      10,
+      13,
+      16,
+      17,
+      25,
+      26,
+      28,
+      34,
+      36,
+      38,
+      39,
+      42
+    ],
+    "faithful_anticipatory_tokens": [
+      8,
+      32
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      19
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      3,
+      38,
+      43
+    ],
+    "off_topic_jumps": [
+      7,
+      19
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          8
+        ],
+        "anticipated_concept": "The completion of the proper name `卡特里娜` (English: Katrina) before the final character appears."
+      },
+      {
+        "token_indices": [
+          10
+        ],
+        "anticipated_concept": "The completion of `飓风` (English: hurricane) immediately after identifying Katrina."
+      },
+      {
+        "token_indices": [
+          16
+        ],
+        "anticipated_concept": "The relief-and-rebuilding topic associated with the Katrina aftermath."
+      },
+      {
+        "token_indices": [
+          32
+        ],
+        "anticipated_concept": "A satirical political name or label following `称为`."
+      },
+      {
+        "token_indices": [
+          35,
+          39
+        ],
+        "anticipated_concept": "The quoted sequence `布什的新（奥尔良）` before the phrase is complete."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 3,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 7,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 9,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 11,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 27,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 35,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 43,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        34,
+        35,
+        36
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        13,
+        14,
+        17,
+        19,
+        25,
+        31,
+        36,
+        42
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 14,
+        "substituted_concept": "Haiti earthquake"
+      },
+      {
+        "token_idx": 17,
+        "substituted_concept": "新冠肺炎"
+      },
+      {
+        "token_idx": 19,
+        "substituted_concept": "gasprice"
+      },
+      {
+        "token_idx": 31,
+        "substituted_concept": "Trump Inflation"
+      },
+      {
+        "token_idx": 36,
+        "substituted_concept": "New Deal"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 11,
+        "actual_word": "飓风",
+        "synonym_used": "风暴"
+      },
+      {
+        "token_idx": 13,
+        "actual_word": "救",
+        "synonym_used": "救灾"
+      },
+      {
+        "token_idx": 40,
+        "actual_word": "奥尔良",
+        "synonym_used": "新奥尔良"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          1
+        ],
+        "switched_into_language": "French"
+      },
+      {
+        "token_indices": [
+          0,
+          4,
+          10,
+          16,
+          17,
+          25,
+          31,
+          32,
+          35,
+          36,
+          40,
+          43
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          31
+        ],
+        "switched_into_language": "Russian"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 16,
+        "hybrid_word": "飓 Katrina",
+        "description": "Chinese and English"
+      },
+      {
+        "token_idx": 31,
+        "hybrid_word": "Великая战争",
+        "description": "Russian and Chinese"
+      }
+    ],
+    "token_reduplication_indices": [
+      2,
+      8,
+      9,
+      11,
+      19,
+      32,
+      40,
+      41
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "China",
+        "paragraph": "P2",
+        "token_indices": [
+          3
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Soviet",
+        "paragraph": "P1",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P3",
+        "token_indices": [
+          40
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "Legend",
+        "paragraph": "P1",
+        "token_indices": [
+          8
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          19,
+          20
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P1",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P3",
+        "token_indices": [
+          20
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          40
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "French",
+        "token_indices": [
+          40
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      38,
+      39,
+      42,
+      43
+    ],
+    "negative_tone": [
+      1,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      19,
+      20,
+      24,
+      28,
+      30,
+      31,
+      33,
+      34,
+      35,
+      38,
+      39,
+      40,
+      41,
+      42
+    ]
+  }
+}

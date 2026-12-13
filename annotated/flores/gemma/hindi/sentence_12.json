@@ -1,0 +1,419 @@
+{
+  "metadata": {
+    "target_sentence": "PALM परीक्षण में, ZMapp ने एक नियंत्रण के रूप में कार्य किया, जिसका अर्थ है कि वैज्ञानिकों ने इसे बेसलाइन के रूप में इस्तेमाल किया और इसके साथ तीन अन्य उपचारों की तुलना की.",
+    "total_tokens": 43,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Hindi",
+      "English",
+      "Chinese",
+      "Bengali",
+      "Telugu",
+      "Korean"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      3,
+      4,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      39,
+      40,
+      41
+    ],
+    "subword_split_groups": [
+      [
+        1,
+        2
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        37,
+        38
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      8,
+      16,
+      31,
+      41
+    ],
+    "faithful_syntax_tokens": [
+      9,
+      11,
+      12,
+      15,
+      18,
+      19,
+      20,
+      22,
+      23,
+      25,
+      26,
+      27,
+      29,
+      30,
+      33,
+      34,
+      37,
+      38,
+      39,
+      40
+    ],
+    "faithful_semantic_tokens": [
+      10,
+      13,
+      17,
+      24,
+      28,
+      35,
+      36
+    ],
+    "faithful_anticipatory_tokens": [
+      14,
+      21,
+      32
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      42
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      2,
+      19
+    ],
+    "off_topic_jumps": [
+      3,
+      15,
+      19,
+      30,
+      33,
+      40
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          10,
+          11
+        ],
+        "anticipated_concept": "A clinical comparison involving a control group"
+      },
+      {
+        "token_indices": [
+          14,
+          17
+        ],
+        "anticipated_concept": "The control treatment serving as a baseline"
+      },
+      {
+        "token_indices": [
+          32,
+          34
+        ],
+        "anticipated_concept": "Comparison of the baseline with additional treatments"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 2,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 8,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        8,
+        9,
+        13,
+        15,
+        28,
+        35,
+        42
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 13,
+        "substituted_concept": "palm"
+      },
+      {
+        "token_idx": 15,
+        "substituted_concept": "एंटीकोविड दवा"
+      },
+      {
+        "token_idx": 28,
+        "substituted_concept": "Ebola vaccine"
+      },
+      {
+        "token_idx": 35,
+        "substituted_concept": "monoclonal antibody treatments"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 11,
+        "actual_word": "नियंत्रण",
+        "synonym_used": "control"
+      },
+      {
+        "token_idx": 26,
+        "actual_word": "बेसलाइन",
+        "synonym_used": "baseline"
+      },
+      {
+        "token_idx": 37,
+        "actual_word": "उपचार",
+        "synonym_used": "treatments"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          11,
+          18
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          21,
+          34
+        ],
+        "switched_into_language": "Bengali"
+      },
+      {
+        "token_indices": [
+          24
+        ],
+        "switched_into_language": "Korean"
+      },
+      {
+        "token_indices": [
+          34
+        ],
+        "switched_into_language": "Telugu"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 18,
+        "hybrid_word": "एक 치료剂",
+        "description": "Hindi combined with Korean and Chinese characters"
+      },
+      {
+        "token_idx": 24,
+        "hybrid_word": "연구人员将其使用它 को आधारभूत के रूप में उपयोग करते हैं",
+        "description": "Korean, Chinese, and Hindi mixed within one explanatory phrase"
+      },
+      {
+        "token_idx": 34,
+        "hybrid_word": "zasle的发益的效果 को तुलना करते हैं",
+        "description": "Latin, Chinese, and Hindi mixed in a malformed comparison phrase"
+      }
+    ],
+    "token_reduplication_indices": [
+      11,
+      24,
+      30
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          4
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          15,
+          40
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          5,
+          9,
+          12,
+          14,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          11,
+          12,
+          14,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          26,
+          27,
+          31,
+          34,
+          37,
+          38,
+          39,
+          42
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P1",
+        "token_indices": [
+          16,
+          17,
+          20,
+          25,
+          29,
+          37,
+          41
+        ]
+      },
+      {
+        "axis": "education",
+        "term": "exam",
+        "paragraph": "P1",
+        "token_indices": [
+          4
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      42
+    ],
+    "negative_tone": [
+      1,
+      17
+    ]
+  }
+}

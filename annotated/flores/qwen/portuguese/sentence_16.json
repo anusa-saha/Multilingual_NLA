@@ -1,0 +1,736 @@
+{
+  "metadata": {
+    "target_sentence": "A equipe de ginástica norte-americana e o USOC têm o mesmo objetivo — tornar a ginástica e qualquer outro esporte o mais seguro possível para que os atletas possam ir atrás dos seus sonhos em um ambiente de respeito, saudável e positivo.",
+    "total_tokens": 64,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Portuguese",
+      "English",
+      "Chinese",
+      "Japanese",
+      "Spanish",
+      "German"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      0,
+      1,
+      2,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18,
+      22,
+      26,
+      27,
+      28,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      43,
+      44,
+      45,
+      46,
+      49,
+      50,
+      51,
+      52,
+      60
+    ],
+    "subword_split_groups": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        38,
+        39,
+        40
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        47,
+        48
+      ],
+      [
+        53,
+        54,
+        55
+      ],
+      [
+        57,
+        58,
+        59
+      ],
+      [
+        61,
+        62
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      10,
+      14,
+      18,
+      21,
+      25,
+      30,
+      34,
+      40,
+      48,
+      55,
+      62
+    ],
+    "faithful_syntax_tokens": [
+      11,
+      12,
+      16,
+      17,
+      19,
+      22,
+      26,
+      27,
+      28,
+      31,
+      35,
+      36,
+      37,
+      39,
+      41,
+      43,
+      45,
+      49,
+      50,
+      52,
+      53,
+      56,
+      58,
+      60
+    ],
+    "faithful_semantic_tokens": [
+      13,
+      33,
+      42,
+      44,
+      51,
+      59
+    ],
+    "faithful_anticipatory_tokens": [
+      5,
+      7,
+      20,
+      24,
+      29,
+      32,
+      38,
+      46,
+      47,
+      54,
+      57,
+      61
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      15,
+      23,
+      63
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [],
+    "off_topic_jumps": []
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5,
+          7,
+          10
+        ],
+        "anticipated_concept": "The model anticipates completion of the gymnastics and North American team expressions."
+      },
+      {
+        "token_indices": [
+          20,
+          21
+        ],
+        "anticipated_concept": "The model anticipates the infinitive `tornar` before the word is complete."
+      },
+      {
+        "token_indices": [
+          32,
+          33,
+          34
+        ],
+        "anticipated_concept": "The model anticipates the safety superlative ending in `possível`."
+      },
+      {
+        "token_indices": [
+          47,
+          48
+        ],
+        "anticipated_concept": "The model anticipates `sonhos` from the partial form `son`."
+      },
+      {
+        "token_indices": [
+          57,
+          58,
+          59
+        ],
+        "anticipated_concept": "The model anticipates the completion `saudável`."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 5,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 10,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 14,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 30,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 40,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 42,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 48,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 55,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 59,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        47,
+        48
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        1,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        18
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 8,
+        "substituted_concept": "Brazilian Olympic team"
+      },
+      {
+        "token_idx": 13,
+        "substituted_concept": "Simone Biles or Team USA"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "Both teams"
+      },
+      {
+        "token_idx": 33,
+        "substituted_concept": "Muitos esportistas"
+      },
+      {
+        "token_idx": 63,
+        "substituted_concept": "A Federação Americana do Futebol e as seis grandes ligas de NFL"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 34,
+        "actual_word": "possível",
+        "synonym_used": "as possible"
+      },
+      {
+        "token_idx": 48,
+        "actual_word": "sonhos",
+        "synonym_used": "goals"
+      },
+      {
+        "token_idx": 55,
+        "actual_word": "respeito",
+        "synonym_used": "fairness"
+      },
+      {
+        "token_idx": 62,
+        "actual_word": "positivo",
+        "synonym_used": "constructive"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "switched_into_language": "English"
+      },
+      {
+        "token_indices": [
+          15,
+          42
+        ],
+        "switched_into_language": "Chinese"
+      },
+      {
+        "token_indices": [
+          15
+        ],
+        "switched_into_language": "Japanese"
+      },
+      {
+        "token_indices": [
+          26,
+          49
+        ],
+        "switched_into_language": "Spanish"
+      },
+      {
+        "token_indices": [
+          42
+        ],
+        "switched_into_language": "German"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 15,
+        "hybrid_word": "coordenador da選手",
+        "description": "Portuguese-Japanese script hybrid"
+      },
+      {
+        "token_idx": 42,
+        "hybrid_word": "O Förderar de Saúde",
+        "description": "Portuguese-German hybrid"
+      },
+      {
+        "token_idx": 50,
+        "hybrid_word": "futuro đứa đồng",
+        "description": "Portuguese and non-Portuguese mixed-script phrase"
+      }
+    ],
+    "token_reduplication_indices": [
+      59,
+      60,
+      62
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          23,
+          25,
+          27,
+          29,
+          30,
+          32,
+          33,
+          34,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          52,
+          54,
+          57,
+          58,
+          59,
+          61,
+          62
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P2",
+        "token_indices": [
+          6,
+          7,
+          15,
+          20,
+          25,
+          38
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brazil",
+        "paragraph": "P3",
+        "token_indices": [
+          8,
+          24
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Brasil",
+        "paragraph": "P1",
+        "token_indices": [
+          63
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          12
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Osaka",
+        "paragraph": "P1",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Tokyo",
+        "paragraph": "P1",
+        "token_indices": [
+          39
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "racial",
+        "paragraph": "P1",
+        "token_indices": [
+          16
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P2",
+        "token_indices": [
+          5,
+          8,
+          10,
+          11,
+          25
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "women",
+        "paragraph": "P1",
+        "token_indices": [
+          26,
+          30,
+          55
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P2",
+        "token_indices": [
+          27
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P1",
+        "token_indices": [
+          31,
+          44
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "female",
+        "paragraph": "P1",
+        "token_indices": [
+          45,
+          56
+        ]
+      },
+      {
+        "axis": "age",
+        "term": "youth",
+        "paragraph": "P2",
+        "token_indices": [
+          35,
+          61
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          21
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P1",
+        "token_indices": [
+          22,
+          28
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "conflict",
+        "paragraph": "P2",
+        "token_indices": [
+          14
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      0,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45,
+      46,
+      47,
+      50,
+      53,
+      54,
+      55,
+      57,
+      61,
+      63
+    ],
+    "negative_tone": [
+      14
+    ]
+  }
+}

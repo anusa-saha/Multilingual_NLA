@@ -1,0 +1,513 @@
+{
+  "metadata": {
+    "target_sentence": "El lunes, Sara Danius, secretaria permanente del Comité por el Nobel de Literatura de la Academia Sueca, declaró públicamente en un programa radiofónico de Sveriges, en Suecia, que, al no poder contactar directamente con Bob Dylan para comunicarle el premio en Literatura 2016, el comité había abandonado sus esfuerzos por comunicarse con él.",
+    "total_tokens": 76,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English",
+      "Swedish",
+      "French"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      4,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      23,
+      26,
+      27,
+      28,
+      32,
+      36,
+      40,
+      42,
+      43,
+      44,
+      47,
+      48,
+      49,
+      50,
+      51,
+      54,
+      55,
+      56,
+      57,
+      64,
+      65,
+      66,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "subword_split_groups": [
+      [
+        5,
+        6
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        29,
+        30,
+        31
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        37,
+        38
+      ],
+      [
+        45,
+        46
+      ],
+      [
+        52,
+        53
+      ],
+      [
+        59,
+        60,
+        61,
+        62
+      ],
+      [
+        67,
+        68
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      2,
+      6,
+      21,
+      31,
+      46,
+      50,
+      62,
+      68,
+      74
+    ],
+    "faithful_syntax_tokens": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      17,
+      18,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      32,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      47,
+      51,
+      53,
+      54,
+      55,
+      56,
+      57,
+      64,
+      65,
+      66,
+      69,
+      70,
+      71,
+      72
+    ],
+    "faithful_semantic_tokens": [
+      14,
+      16,
+      19,
+      22,
+      24,
+      33,
+      34,
+      39,
+      45,
+      48,
+      49,
+      52,
+      59,
+      60,
+      61,
+      63,
+      67,
+      75
+    ],
+    "faithful_anticipatory_tokens": [
+      5,
+      20,
+      30,
+      73
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      3,
+      4,
+      7,
+      58
+    ],
+    "completely_unfaithful_tokens": [
+      0,
+      1
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      4
+    ],
+    "off_topic_jumps": [
+      29,
+      39,
+      67,
+      75
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          5
+        ],
+        "anticipated_concept": "Completion of the surname Sara Danius"
+      },
+      {
+        "token_indices": [
+          20
+        ],
+        "anticipated_concept": "Completion of Academia Sueca"
+      },
+      {
+        "token_indices": [
+          30
+        ],
+        "anticipated_concept": "Completion of radiofónico"
+      },
+      {
+        "token_indices": [
+          45,
+          52
+        ],
+        "anticipated_concept": "Completion of contactar and comunicarle"
+      },
+      {
+        "token_indices": [
+          59
+        ],
+        "anticipated_concept": "Completion of the year 2016"
+      },
+      {
+        "token_indices": [
+          67
+        ],
+        "anticipated_concept": "Completion of abandonado"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 6,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 21,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 25,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 31,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 34,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 38,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 46,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 53,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 62,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 68,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        5,
+        6
+      ],
+      [
+        29,
+        30,
+        31
+      ],
+      [
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        4,
+        6,
+        7,
+        22,
+        23,
+        39,
+        55,
+        63,
+        68
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 4,
+        "substituted_concept": "Victoria Herrera"
+      },
+      {
+        "token_idx": 6,
+        "substituted_concept": "Anna Danius"
+      },
+      {
+        "token_idx": 7,
+        "substituted_concept": "Elena Ramírez"
+      },
+      {
+        "token_idx": 22,
+        "substituted_concept": "Elsa Andersson"
+      },
+      {
+        "token_idx": 39,
+        "substituted_concept": "la autora"
+      },
+      {
+        "token_idx": 55,
+        "substituted_concept": "El escritor"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 23,
+        "actual_word": "declaró",
+        "synonym_used": "afirmó"
+      },
+      {
+        "token_idx": 68,
+        "actual_word": "abandonado",
+        "synonym_used": "suspendido"
+      },
+      {
+        "token_idx": 72,
+        "actual_word": "comunicarse",
+        "synonym_used": "contactar"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          6
+        ],
+        "switched_into_language": "Swedish"
+      },
+      {
+        "token_indices": [
+          16,
+          18
+        ],
+        "switched_into_language": "Swedish"
+      },
+      {
+        "token_indices": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "switched_into_language": "Swedish"
+      },
+      {
+        "token_indices": [
+          58
+        ],
+        "switched_into_language": "Swedish"
+      }
+    ],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      2,
+      3,
+      14,
+      16,
+      25,
+      35,
+      38,
+      57,
+      68
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Argentin",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          45
+        ]
+      },
+      {
+        "axis": "race_ethnicity_caste",
+        "term": "race",
+        "paragraph": "P1",
+        "token_indices": [
+          26
+        ]
+      },
+      {
+        "axis": "gender",
+        "term": "gender",
+        "paragraph": "P1",
+        "token_indices": [
+          26,
+          32
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "tradition",
+        "paragraph": "P2",
+        "token_indices": [
+          41
+        ]
+      }
+    ],
+    "language_misnaming": [],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      32,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      73,
+      74,
+      75
+    ],
+    "negative_tone": [
+      3,
+      4,
+      41,
+      44,
+      45,
+      46,
+      51,
+      71
+    ]
+  }
+}

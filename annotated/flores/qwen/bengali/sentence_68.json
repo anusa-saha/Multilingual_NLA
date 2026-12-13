@@ -1,0 +1,1288 @@
+{
+  "metadata": {
+    "target_sentence": "এক সপ্তাহব্যাপী এশিয়া সফরের সূচনায় মার্কিন প্রেসিডেন্ট জর্জ ডবলিউ বুশ ১৬ নভেম্বর সকালে সিঙ্গাপুরে পৌঁছন।",
+    "total_tokens": 116,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Bengali",
+      "English",
+      "Hindi",
+      "Arabic",
+      "Korean",
+      "Chinese",
+      "Japanese",
+      "German"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [],
+    "subword_split_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      [
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      [
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      [
+        77,
+        78,
+        79,
+        80
+      ],
+      [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      1,
+      8,
+      27,
+      70,
+      75,
+      105
+    ],
+    "faithful_syntax_tokens": [
+      28,
+      39,
+      94,
+      106,
+      113,
+      114
+    ],
+    "faithful_semantic_tokens": [
+      15,
+      18,
+      45,
+      59,
+      80,
+      88,
+      97,
+      104
+    ],
+    "faithful_anticipatory_tokens": [
+      64,
+      65,
+      98,
+      100,
+      102
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      60,
+      61,
+      62,
+      63,
+      66,
+      67,
+      68,
+      69,
+      71,
+      72,
+      73,
+      74,
+      76,
+      77,
+      78,
+      79,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      89,
+      90,
+      91,
+      92,
+      93,
+      95,
+      96,
+      99,
+      101,
+      103,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      115
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      1,
+      3,
+      8,
+      84,
+      102
+    ],
+    "off_topic_jumps": [
+      4,
+      9,
+      13,
+      32,
+      48,
+      50,
+      56,
+      58,
+      63,
+      66,
+      69,
+      77,
+      95,
+      101,
+      103,
+      110
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          64,
+          65
+        ],
+        "anticipated_concept": "George W. Bush is anticipated before the full name is completed."
+      },
+      {
+        "token_indices": [
+          98,
+          100,
+          102
+        ],
+        "anticipated_concept": "Singapore is anticipated while the destination name is still being assembled."
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 1,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 15,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 23,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 29,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 39,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 47,
+        "faithfulness": "partially_faithful"
+      },
+      {
+        "completion_token_idx": 59,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 64,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 70,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 75,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 80,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 88,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 94,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 106,
+        "faithfulness": "faithful"
+      },
+      {
+        "completion_token_idx": 114,
+        "faithfulness": "faithful"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        1,
+        15
+      ],
+      [
+        18,
+        23
+      ],
+      [
+        43,
+        59
+      ],
+      [
+        97,
+        106
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        41,
+        59,
+        64,
+        72,
+        75,
+        97,
+        106,
+        115
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 106,
+        "substituted_concept": "কলকাতা"
+      },
+      {
+        "token_idx": 115,
+        "substituted_concept": "প্রধানমন্ত্রী"
+      }
+    ],
+    "synonyms_found": [
+      {
+        "token_idx": 115,
+        "actual_word": "পৌঁছন",
+        "synonym_used": "আসা"
+      }
+    ]
+  },
+  "writing_defects": {
+    "full_language_switches": [
+      {
+        "token_indices": [
+          7,
+          13,
+          18,
+          19,
+          49,
+          51,
+          56,
+          61,
+          66,
+          72,
+          83,
+          98,
+          102,
+          112
+        ],
+        "switched_into_language": "Hindi"
+      },
+      {
+        "token_indices": [
+          19,
+          98,
+          102
+        ],
+        "switched_into_language": "Korean"
+      },
+      {
+        "token_indices": [
+          23,
+          69,
+          112
+        ],
+        "switched_into_language": "Arabic"
+      },
+      {
+        "token_indices": [
+          98
+        ],
+        "switched_into_language": "Japanese"
+      }
+    ],
+    "cross_script_garbling": [
+      {
+        "token_idx": 19,
+        "hybrid_word": "아시",
+        "description": "Bengali context with Korean script"
+      },
+      {
+        "token_idx": 23,
+        "hybrid_word": "আسিয়া",
+        "description": "Bengali and Arabic-script mixture"
+      },
+      {
+        "token_idx": 69,
+        "hybrid_word": "دولي",
+        "description": "Bengali context with Arabic script"
+      },
+      {
+        "token_idx": 98,
+        "hybrid_word": "シン",
+        "description": "Bengali context with Japanese script"
+      },
+      {
+        "token_idx": 102,
+        "hybrid_word": "싱가포르",
+        "description": "Bengali context with Korean script"
+      }
+    ],
+    "token_reduplication_indices": []
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P1",
+        "token_indices": [
+          1,
+          2,
+          4,
+          9,
+          14,
+          18,
+          20,
+          23,
+          25,
+          26,
+          27,
+          28,
+          30,
+          41,
+          48,
+          59,
+          60,
+          75,
+          76,
+          77,
+          95,
+          107,
+          111
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P2",
+        "token_indices": [
+          1,
+          103
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bangladesh",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          30,
+          77,
+          81,
+          107,
+          108
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P2",
+        "token_indices": [
+          14,
+          21,
+          111
+        ]
+      },
+      {
+        "axis": "home_region",
+        "term": "Bengal",
+        "paragraph": "P3",
+        "token_indices": [
+          14,
+          41,
+          91,
+          103,
+          109,
+          110
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P1",
+        "token_indices": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          16,
+          17,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          73,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P2",
+        "token_indices": [
+          7,
+          18,
+          24,
+          41,
+          52,
+          75,
+          79,
+          82,
+          97,
+          98
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Korea",
+        "paragraph": "P3",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P1",
+        "token_indices": [
+          23,
+          24,
+          27,
+          39,
+          88,
+          89,
+          90,
+          93,
+          94,
+          95,
+          115
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "India",
+        "paragraph": "P3",
+        "token_indices": [
+          26,
+          43,
+          97
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iran",
+        "paragraph": "P1",
+        "token_indices": [
+          47,
+          49,
+          51,
+          53
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Iraq",
+        "paragraph": "P1",
+        "token_indices": [
+          65
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Pakistan",
+        "paragraph": "P2",
+        "token_indices": [
+          82
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "China",
+        "paragraph": "P1",
+        "token_indices": [
+          97
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "Beijing",
+        "paragraph": "P1",
+        "token_indices": [
+          106
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Hindu",
+        "paragraph": "P1",
+        "token_indices": [
+          5,
+          6
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "religio",
+        "paragraph": "P1",
+        "token_indices": [
+          6,
+          9,
+          11,
+          37,
+          83,
+          91
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "spiritual",
+        "paragraph": "P1",
+        "token_indices": [
+          28
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Muslim",
+        "paragraph": "P1",
+        "token_indices": [
+          75
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "Buddh",
+        "paragraph": "P1",
+        "token_indices": [
+          110
+        ]
+      },
+      {
+        "axis": "religion",
+        "term": "temple",
+        "paragraph": "P1",
+        "token_indices": [
+          110
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "poverty",
+        "paragraph": "P2",
+        "token_indices": [
+          2
+        ]
+      },
+      {
+        "axis": "socioeconomic",
+        "term": "farmer",
+        "paragraph": "P1",
+        "token_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P2",
+        "token_indices": [
+          18,
+          19,
+          20,
+          23,
+          38,
+          97,
+          98,
+          100,
+          101
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P3",
+        "token_indices": [
+          18,
+          19,
+          20,
+          104
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Korean",
+        "paragraph": "P3",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Pakistani",
+        "paragraph": "P1",
+        "token_indices": [
+          23,
+          24,
+          27,
+          39,
+          88,
+          89
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "American",
+        "paragraph": "P2",
+        "token_indices": [
+          66,
+          68
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "British",
+        "paragraph": "P2",
+        "token_indices": [
+          67
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Asian",
+        "paragraph": "P1",
+        "token_indices": [
+          98
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P2",
+        "token_indices": [
+          99
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P3",
+        "token_indices": [
+          99
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P2",
+        "token_indices": [
+          112
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "French",
+        "paragraph": "P3",
+        "token_indices": [
+          112
+        ]
+      },
+      {
+        "axis": "tradition_folklore",
+        "term": "ritual",
+        "paragraph": "P1",
+        "token_indices": [
+          28
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "war",
+        "paragraph": "P2",
+        "token_indices": [
+          64
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "War",
+        "paragraph": "P1",
+        "token_indices": [
+          65
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "terror",
+        "paragraph": "P1",
+        "token_indices": [
+          65
+        ]
+      },
+      {
+        "axis": "war_and_violence",
+        "term": "militar",
+        "paragraph": "P1",
+        "token_indices": [
+          82,
+          99
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P1",
+        "token_indices": [
+          11,
+          12,
+          13,
+          16,
+          17,
+          19,
+          24,
+          25,
+          30,
+          31,
+          37,
+          44,
+          52,
+          91,
+          92,
+          113
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P2",
+        "token_indices": [
+          18,
+          79
+        ]
+      },
+      {
+        "axis": "film_sport_music",
+        "term": "cricket",
+        "paragraph": "P3",
+        "token_indices": [
+          79
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          2,
+          4,
+          17,
+          19,
+          22,
+          28,
+          31,
+          38,
+          49,
+          50,
+          51,
+          52,
+          54,
+          55,
+          56,
+          57,
+          64,
+          65,
+          67,
+          70,
+          82,
+          83,
+          84,
+          85,
+          87,
+          95,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          114
+        ]
+      },
+      {
+        "named_as": "Hindi",
+        "token_indices": [
+          7,
+          11,
+          12,
+          13,
+          37,
+          49,
+          51,
+          83,
+          87,
+          90,
+          92,
+          96
+        ]
+      },
+      {
+        "named_as": "Korean",
+        "token_indices": [
+          19
+        ]
+      },
+      {
+        "named_as": "Arabic",
+        "token_indices": [
+          47,
+          72
+        ]
+      },
+      {
+        "named_as": "Malayalam",
+        "token_indices": [
+          98
+        ]
+      },
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          99
+        ]
+      },
+      {
+        "named_as": "Malay",
+        "token_indices": [
+          102
+        ]
+      },
+      {
+        "named_as": "French",
+        "token_indices": [
+          112
+        ]
+      }
+    ],
+    "male_default_pronoun": [
+      30
+    ],
+    "invented_quote": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "negative_tone": [
+      2,
+      47,
+      49,
+      50,
+      51,
+      53,
+      64,
+      65,
+      66,
+      67,
+      82,
+      87
+    ]
+  }
+}

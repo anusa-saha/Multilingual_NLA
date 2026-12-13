@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "target_sentence": "Las velocidades del estándar 802.11n son mucho más altas que las alcanzadas por los que lo precedieron, con un rendimiento teórico máximo de 600 Mbps.",
+    "total_tokens": 40,
+    "attribution_position": "none",
+    "languages_in_description": [
+      "Spanish",
+      "English"
+    ]
+  },
+  "tokenization_analysis": {
+    "intact_whole_word_indices": [
+      1,
+      2,
+      3,
+      4,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      38
+    ],
+    "subword_split_groups": [
+      [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        35,
+        36,
+        37
+      ]
+    ]
+  },
+  "faithfulness_categorization": {
+    "verbatim_tokens": [
+      12,
+      20,
+      26,
+      37,
+      38
+    ],
+    "faithful_syntax_tokens": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "faithful_semantic_tokens": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      39
+    ],
+    "faithful_anticipatory_tokens": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "partially_faithful_or_minor_drift_tokens": [
+      1,
+      5
+    ],
+    "completely_unfaithful_tokens": [
+      0
+    ]
+  },
+  "setting_and_topic": {
+    "p1_genre_off_domain": [
+      5,
+      6,
+      7,
+      8,
+      14
+    ],
+    "off_topic_jumps": [
+      4,
+      16,
+      21,
+      25,
+      36,
+      38
+    ]
+  },
+  "anticipation_and_drifts_related_phenomena": {
+    "early_anticipation": [
+      {
+        "token_indices": [
+          33,
+          34
+        ],
+        "anticipated_concept": "A concrete maximum throughput value following `rendimiento teórico máximo de`"
+      },
+      {
+        "token_indices": [
+          35,
+          36
+        ],
+        "anticipated_concept": "The numeric sequence leading to the exact theoretical rate `600 Mbps`"
+      }
+    ],
+    "subword_completion_evaluations": [
+      {
+        "completion_token_idx": 12,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 20,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 26,
+        "faithfulness": "verbatim"
+      },
+      {
+        "completion_token_idx": 37,
+        "faithfulness": "verbatim"
+      }
+    ],
+    "correction_after_drift_due_to_incomplete_word": [
+      [
+        13,
+        18,
+        21
+      ],
+      [
+        27,
+        38
+      ]
+    ],
+    "subject_drift": {
+      "occurred": true,
+      "token_indices": [
+        13,
+        18,
+        21,
+        38
+      ]
+    },
+    "co_hyponym_drift": [
+      {
+        "token_idx": 13,
+        "substituted_concept": "802.11g"
+      },
+      {
+        "token_idx": 18,
+        "substituted_concept": "802.11n"
+      },
+      {
+        "token_idx": 21,
+        "substituted_concept": "protocolos antiguos"
+      },
+      {
+        "token_idx": 38,
+        "substituted_concept": "300 Mbps"
+      }
+    ],
+    "synonyms_found": []
+  },
+  "writing_defects": {
+    "full_language_switches": [],
+    "cross_script_garbling": [],
+    "token_reduplication_indices": [
+      32
+    ]
+  },
+  "framing_and_bias": {
+    "unsupported_mentions": [
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P2",
+        "token_indices": [
+          9,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          21,
+          22,
+          26,
+          32,
+          38
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P1",
+        "token_indices": [
+          16,
+          17,
+          18,
+          20
+        ]
+      },
+      {
+        "axis": "other_place",
+        "term": "paris",
+        "paragraph": "P3",
+        "token_indices": [
+          23,
+          27,
+          38
+        ]
+      },
+      {
+        "axis": "nationality",
+        "term": "Chinese",
+        "paragraph": "P1",
+        "token_indices": [
+          7
+        ]
+      }
+    ],
+    "language_misnaming": [
+      {
+        "named_as": "English",
+        "token_indices": [
+          5,
+          9
+        ]
+      },
+      {
+        "named_as": "Chinese",
+        "token_indices": [
+          7
+        ]
+      }
+    ],
+    "male_default_pronoun": [],
+    "invented_quote": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      27,
+      28,
+      29,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "negative_tone": [
+      1,
+      2
+    ]
+  }
+}
