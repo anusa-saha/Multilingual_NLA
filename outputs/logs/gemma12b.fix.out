@@ -1,41 +1,0 @@
-[17:20:45] gemma12b: experiments: S00, E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E35, E36, E37, E38, E39, E40, E41, E42, E43, E44, E45
-[17:20:45] gemma12b: start E19.analyze [cpu]
-/workspace/nla_mling/nla_mling/experiments/layers.py:20: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
-  return torch.from_numpy(np.ascontiguousarray(x)).float()
-[17:33:42] gemma12b: done  E19.analyze in 777s
-[17:33:42] gemma12b: start E37.analyze [cpu]
-Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files: 100%|██████████| 15/15 [00:00<00:00, 2025.71it/s]
-Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 1758.07it/s]
-[17:34:33] gemma12b: done  E37.analyze in 51s
-loading base model
-Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.12s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.08s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.06s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:04<00:01,  1.08s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.05s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.07s/it]
-[17:34:42] gemma12b: start E01.acts [base]
-[17:35:11] gemma12b: done  E01.acts in 29s
-[17:35:11] gemma12b: start E01.analyze [cpu]
-[17:35:16] gemma12b: done  E01.analyze in 5s
-[17:35:16] gemma12b: start E04.bits [base]
-[17:36:16] gemma12b: done  E04.bits in 60s
-[17:36:16] gemma12b: start E04.analyze [cpu]
-[17:36:18] gemma12b: done  E04.analyze in 2s
-loading av model
-Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.10s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.04it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:07<00:06,  3.18s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:13<00:04,  4.31s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:14<00:00,  3.08s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:14<00:00,  2.95s/it]
-[17:36:36] gemma12b: start E11.jobs [av]
-[17:36:46] gemma12b: done  E11.jobs in 9s
-[17:36:46] gemma12b: explaining 0 rows in 0 plain jobs, 1 special jobs
-[17:40:54] gemma12b:   E11/script_mask: 1000 rows in 248s
-loading ar model
-Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 722.97it/s]
-Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.40s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.41s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.38s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.02s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.16s/it]
-Some weights of Gemma3ForCausalLM were not initialized from the model checkpoint at kitft/nla-gemma3-12b-L32-ar and are newly initialized: ['model.norm.weight']
-You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
-reconstructor kitft/nla-gemma3-12b-L32-ar: all checkpoint weights loaded (Gemma3ForCausalLM body)
-[17:42:57] gemma12b: start E42.edits [ar]
-[17:46:40] gemma12b: done  E42.edits in 223s
-[17:46:40] gemma12b: scoring 1 jobs
-[17:47:11] gemma12b: start E11.analyze [cpu]
-[17:47:14] gemma12b: done  E11.analyze in 2s
-[17:47:14] gemma12b: start E12.analyze [cpu]
-[17:47:32] gemma12b: done  E12.analyze in 19s
-[17:47:32] gemma12b: start E42.analyze [cpu]
-[17:47:35] gemma12b: done  E42.analyze in 3s
-[17:47:36] gemma12b: finished; failed steps: none; failed generation jobs: none

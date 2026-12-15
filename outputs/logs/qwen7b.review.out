@@ -1,24 +1,0 @@
-[13:10:44] qwen7b: experiments: S00, E01, E04, E08, E09, E10, E11, E12, E19, E21, E37
-[13:10:44] qwen7b: start E11.analyze [cpu]
-[13:10:47] qwen7b: done  E11.analyze in 3s
-[13:10:47] qwen7b: start E12.analyze [cpu]
-[13:10:53] qwen7b: done  E12.analyze in 6s
-[13:10:53] qwen7b: start E19.analyze [cpu]
-/workspace/nla_mling/nla_mling/experiments/layers.py:20: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
-  return torch.from_numpy(np.ascontiguousarray(x)).float()
-[13:59:32] qwen7b: done  E19.analyze in 2919s
-[13:59:32] qwen7b: start E37.analyze [cpu]
-Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 96.59it/s]
-Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 2283.55it/s]
-[14:01:09] qwen7b: done  E37.analyze in 97s
-loading base model
-Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:06<00:19,  6.40s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:12<00:12,  6.28s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:22<00:07,  7.71s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:25<00:00,  6.17s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:25<00:00,  6.46s/it]
-[14:01:41] qwen7b: start E01.acts [base]
-[14:02:22] qwen7b: done  E01.acts in 42s
-[14:02:22] qwen7b: start E01.analyze [cpu]
-[14:02:54] qwen7b: done  E01.analyze in 31s
-[14:02:54] qwen7b: start E04.bits [base]
-[14:05:04] qwen7b: done  E04.bits in 131s
-[14:05:04] qwen7b: start E04.analyze [cpu]
-[14:05:06] qwen7b: done  E04.analyze in 2s
-[14:05:06] qwen7b: finished; failed steps: none; failed generation jobs: none

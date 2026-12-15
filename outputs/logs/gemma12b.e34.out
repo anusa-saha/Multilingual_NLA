@@ -1,16 +1,0 @@
-[17:35:36] gemma12b: experiments: S00, E34
-loading av model
-Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.13it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.08s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.00s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.03it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.15it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.08it/s]
-[17:35:45] gemma12b: start E34.feature_attr [av]
-[17:35:55] gemma12b: done  E34.feature_attr in 10s
-[17:35:55] gemma12b: start E34.analyze_features [cpu]
-[17:35:56] gemma12b: done  E34.analyze_features in 1s
-loading tracer model
-Fetching 48 files:   0%|          | 0/48 [00:00<?, ?it/s]Fetching 48 files: 100%|██████████| 48/48 [00:00<00:00, 3067.46it/s]
-Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:33,  8.48s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:13<00:18,  6.20s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:14<00:07,  3.87s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:15<00:03,  3.03s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:16<00:00,  2.31s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:16<00:00,  3.39s/it]
-Device set to use cuda:0
-[17:36:22] gemma12b: start E34.graphs [tracer]
-[18:18:57] gemma12b: done  E34.graphs in 2555s
-[18:18:57] gemma12b: start E34.analyze_graphs [cpu]
-[18:19:02] gemma12b: done  E34.analyze_graphs in 5s
-[18:19:02] gemma12b: finished; failed steps: none; failed generation jobs: none
