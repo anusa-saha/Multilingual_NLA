@@ -1,4 +1,4 @@
-# Lost in Translation: Measuring Cross-Lingual Semantic Degradation in Natural Language Autoencoders
+# Cultural Framing and Cross-Lingual Defects in Natural Language Autoencoders
 
 Natural language autoencoders (NLAs) describe a language model's residual-stream activations in English (activation verbalizer, AV) and rebuild the activation from that description (activation reconstructor, AR). This repository tests the released NLAs of **Qwen2.5-7B**, **Gemma-3-12B** and **Llama-3.3-70B** on parallel text in up to 31 language variants (Belebele) and 13 languages (FLORES+). It contains:
 
